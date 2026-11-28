@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-11-28T11:09:08.901Z",
+  "publishedAt": "2026-11-28T19:20:50.066Z",
   "itemsFr": [
+    {
+      "title": "Une journée à faire les courses avec les clients d’Auchan Valenciennes Petite Forêt (59)",
+      "excerpt": "Ça fait partie de mes p’tits plaisirs. Un samedi en hyper, quelque part en région, pour accompagner les clients. Expliquer la conso, répondre à leurs…",
+      "link": "https://www.olivierdauvers.fr/2026/11/28/une-journee-a-faire-les-courses-avec-les-clients-dauchan-valenciennes-petite-foret-59/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-11-28T17:08:35.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
     {
       "title": "La ville la moins stressante du monde est à 5 heures de Paris et elle a une soucoupe volante, découvrez la",
       "excerpt": "Une étude réalisée par Remitly compare plus de 170 villes selon différents critères. Plusieurs destinations sont proches de la France.",
@@ -17,15 +26,6 @@
       "link": "https://www.olivierdauvers.fr/2026/11/28/samedi-conso-mon-carnet-retail-mais-pas-que-de-la-semaine-390/",
       "source": "Olivier Dauvers",
       "pubDate": "2026-11-28T01:48:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "La MINUTE RETAIL / Thierry Cotillard : décryptage d’un plébiscite annoncé",
-      "excerpt": "A la une cette semaine : le congrès des Mousquetaires, Porte de Versailles à Paris. Parmi les moments forts : les 3 000 adhérents debout lorsque…",
-      "link": "https://www.olivierdauvers.fr/2026/11/27/la-minute-retail-thierry-cotillard-decryptage-dun-plebiscite-annonce/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-11-27T15:52:08.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -86,12 +86,48 @@
   ],
   "itemsEn": [
     {
+      "title": "Winners and losers of Black Friday 2026",
+      "excerpt": "It took some steep discounts and special doorbusters to get people through the door this year, but shoppers made purchases — and had fun.",
+      "link": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
+      "source": "Retail Dive",
+      "pubDate": "2026-11-28T18:26:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
       "excerpt": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of…",
       "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
       "source": "TechCrunch",
       "pubDate": "2026-11-26T16:00:00.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Sainsbury's makes AI self-checkout prompts convenient",
+      "excerpt": "Camera-based prompts let self-checkout customers correct missed scans as the grocer extends the technology to its convenience estate",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8815/sainsburys-makes-ai-self-checkout-prompts-convenient/",
+      "source": "Retail Technology",
+      "pubDate": "2026-11-26T11:12:32.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "AI is creating a retail skills paradox",
+      "excerpt": "Retailers have spent years looking for ways to take friction out of customer service. And AI is accelerating this effort handling routine inquiries…",
+      "link": "https://www.retailcustomerexperience.com/blogs/ai-is-creating-a-retail-skills-paradox/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-11-26T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "AS Watson transforms with AI and robotics",
+      "excerpt": "Health and beauty retailer AS Watson Group is accelerating its global supply chain transformation through AI, robotics and automation",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8813/as-watson-transforms-with-ai-and-robotics/",
+      "source": "Retail Technology",
+      "pubDate": "2026-11-26T00:00:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -122,15 +158,6 @@
       "pinned": false
     },
     {
-      "title": "Shein to pay $100M in FTC settlement over deceptive practices claims",
-      "excerpt": "The e-commerce company faced allegations from the federal agency over its fast shipping promises, the way it posted product reviews online and more.",
-      "link": "https://www.retaildive.com/news/shein-to-pay-100m-in-ftc-settlement-over-deceptive-practices-claims/875748/",
-      "source": "Retail Dive",
-      "pubDate": "2026-11-25T16:25:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "McCormick proposes Colman’s mustard sale to resolve UK concerns over Unilever deal",
       "excerpt": "A market regulator previously warned the transaction risks harming competitors in dry ingredients and sauces.",
       "link": "https://www.fooddive.com/news/Mccormick-unilever-merger-antitrust-regulator/875743/",
@@ -154,6 +181,15 @@
       "link": "https://www.grocerydive.com/news/glp1-usage-grocery-spending-fresh-products-dunnhumby/875684/",
       "source": "Grocery Dive",
       "pubDate": "2026-11-25T15:06:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Small retailers not retreating on investing",
+      "excerpt": "Nearly half of small and midsize retailers (49%) plan to expand over the next 12 months, and 58% expect revenue to rise, according to Bank of…",
+      "link": "https://www.retailcustomerexperience.com/news/small-retailers-not-retreating-on-investing/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-11-25T11:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     }
