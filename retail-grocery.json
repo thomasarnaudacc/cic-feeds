@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-11-29T11:14:58.557Z",
+  "publishedAt": "2026-11-29T19:42:55.407Z",
   "itemsFr": [
+    {
+      "title": "Bonnes idées / Bonnes pratiques (121) : Les aspérités d’assortiment (Auchan Petite-Forêt)",
+      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
+      "link": "https://www.olivierdauvers.fr/2026/11/29/bonnes-idees-bonnes-pratiques-121-les-asperites-dassortiment-auchan-petite-foret/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-11-29T12:03:18.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "Le fisc va réclamer 638 euros à de nombreux contribuables, voici comment ne pas tomber dans le piège",
       "excerpt": "9 millions de contribuables vont recevoir un virement des impôts en janvier 2027. Certains foyers fiscaux devront rembourser cette somme, sauf s'ils…",
@@ -26,15 +35,6 @@
       "link": "https://www.journaldunet.com/magazine/1558415-rv1-ville-la-moins-stressante-du-monde/",
       "source": "Journal du Net",
       "pubDate": "2026-11-28T05:55:01.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "SAMEDI CONSO : mon carnet (retail mais pas que…) de la semaine",
-      "excerpt": "SAMEDI Le Granola chez Carrefour ? En (fond de) rayon : le x 1 et le x 2. En TG : le x 3, x 4, x 6. Au niveau choix, on est bien ! Peut-être trop…",
-      "link": "https://www.olivierdauvers.fr/2026/11/28/samedi-conso-mon-carnet-retail-mais-pas-que-de-la-semaine-390/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-11-28T01:48:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -140,15 +140,6 @@
       "pinned": false
     },
     {
-      "title": "McCormick proposes Colman’s mustard sale to resolve UK concerns over Unilever deal",
-      "excerpt": "A market regulator previously warned the transaction risks harming competitors in dry ingredients and sauces.",
-      "link": "https://www.fooddive.com/news/Mccormick-unilever-merger-antitrust-regulator/875743/",
-      "source": "Food Dive",
-      "pubDate": "2026-11-25T16:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "US Foods to test inventory-scanning robots at 6 more warehouses",
       "excerpt": "The food service distributor plans to begin piloting the technology in each of the facilities by year-end, CEO David Flitman told investors.",
       "link": "https://www.grocerydive.com/news/us-foods-tests-inventory-scanning-robots/875705/",
@@ -164,6 +155,15 @@
       "source": "Grocery Dive",
       "pubDate": "2026-11-25T15:06:00.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "PepsiCo called out for animal abuse by PETA, shareholders",
+      "excerpt": "The activist group is urging the food and beverage giant to be more transparent about the treatment of animals across its supply chain.",
+      "link": "https://www.fooddive.com/news/pepsico-shareholders-peta-call-out-animal-abuse-across-beverage-makers-supply-chain/875653/",
+      "source": "Food Dive",
+      "pubDate": "2026-11-25T14:33:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
