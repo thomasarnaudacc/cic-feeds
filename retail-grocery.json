@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-11-28T19:20:50.066Z",
+  "publishedAt": "2026-11-29T01:45:46.639Z",
   "itemsFr": [
     {
       "title": "Une journée à faire les courses avec les clients d’Auchan Valenciennes Petite Forêt (59)",
@@ -86,6 +86,15 @@
   ],
   "itemsEn": [
     {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch",
+      "pubDate": "2026-11-28T20:45:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
       "title": "Winners and losers of Black Friday 2026",
       "excerpt": "It took some steep discounts and special doorbusters to get people through the door this year, but shoppers made purchases — and had fun.",
       "link": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
@@ -140,15 +149,6 @@
       "pinned": false
     },
     {
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "excerpt": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "source": "TechCrunch",
-      "pubDate": "2026-11-25T19:54:57.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
       "title": "Dole Packaged Foods to lay off over 400 workers amid plant closures",
       "excerpt": "The company, owned by Japan-based Itochu, said shuttering two California facilities will streamline its supply chain and ensure \"long-term…",
       "link": "https://www.fooddive.com/news/Dole-closing-plants-california-fruit-layoffs/875787/",
@@ -185,12 +185,12 @@
       "pinned": false
     },
     {
-      "title": "Small retailers not retreating on investing",
-      "excerpt": "Nearly half of small and midsize retailers (49%) plan to expand over the next 12 months, and 58% expect revenue to rise, according to Bank of…",
-      "link": "https://www.retailcustomerexperience.com/news/small-retailers-not-retreating-on-investing/",
+      "title": "Vintage photo booths, novelty vending focus of city's retail pop-up",
+      "excerpt": "Photo Magic Vend-O-Rama is bringing vintage-inspired photo booths and unconventional vending machines to downtown Portland, Oregon, as part of the…",
+      "link": "https://www.retailcustomerexperience.com/news/vintage-photo-booths-novelty-vending-focus-of-citys-retail-pop-up/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-11-25T11:00:00.000Z",
-      "category": "GRAND ANGLE",
+      "category": "MAGASIN & EXPÉRIENCE",
       "pinned": false
     }
   ]
