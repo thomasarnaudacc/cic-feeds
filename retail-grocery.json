@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-11-29T01:45:46.639Z",
+  "publishedAt": "2026-11-29T11:14:58.557Z",
   "itemsFr": [
+    {
+      "title": "Le fisc va réclamer 638 euros à de nombreux contribuables, voici comment ne pas tomber dans le piège",
+      "excerpt": "9 millions de contribuables vont recevoir un virement des impôts en janvier 2027. Certains foyers fiscaux devront rembourser cette somme, sauf s'ils…",
+      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559193-hf1-credit-impot-avance/",
+      "source": "Journal du Net",
+      "pubDate": "2026-11-29T05:55:02.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
     {
       "title": "Une journée à faire les courses avec les clients d’Auchan Valenciennes Petite Forêt (59)",
       "excerpt": "Ça fait partie de mes p’tits plaisirs. Un samedi en hyper, quelque part en région, pour accompagner les clients. Expliquer la conso, répondre à leurs…",
@@ -26,15 +35,6 @@
       "link": "https://www.olivierdauvers.fr/2026/11/28/samedi-conso-mon-carnet-retail-mais-pas-que-de-la-semaine-390/",
       "source": "Olivier Dauvers",
       "pubDate": "2026-11-28T01:48:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "La différenciation ou comment se réinventer en période de crises",
-      "excerpt": "Les besoins des consommateurs et des clients ne disparaissent pas pendant la crise. Ils s'expriment autrement.",
-      "link": "https://www.journaldunet.com/martech/1558329-la-differenciation-ou-comment-se-reinventer-en-periode-de-crises/",
-      "source": "Journal du Net",
-      "pubDate": "2026-11-27T15:08:21.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -113,30 +113,12 @@
       "pinned": false
     },
     {
-      "title": "Sainsbury's makes AI self-checkout prompts convenient",
-      "excerpt": "Camera-based prompts let self-checkout customers correct missed scans as the grocer extends the technology to its convenience estate",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8815/sainsburys-makes-ai-self-checkout-prompts-convenient/",
-      "source": "Retail Technology",
-      "pubDate": "2026-11-26T11:12:32.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
       "title": "AI is creating a retail skills paradox",
       "excerpt": "Retailers have spent years looking for ways to take friction out of customer service. And AI is accelerating this effort handling routine inquiries…",
       "link": "https://www.retailcustomerexperience.com/blogs/ai-is-creating-a-retail-skills-paradox/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-11-26T11:00:00.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "AS Watson transforms with AI and robotics",
-      "excerpt": "Health and beauty retailer AS Watson Group is accelerating its global supply chain transformation through AI, robotics and automation",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8813/as-watson-transforms-with-ai-and-robotics/",
-      "source": "Retail Technology",
-      "pubDate": "2026-11-26T00:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
