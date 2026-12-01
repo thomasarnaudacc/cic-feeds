@@ -1,7 +1,52 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-11-30T12:39:59.481Z",
+  "publishedAt": "2026-12-01T05:19:26.290Z",
   "itemsFr": [
+    {
+      "title": "IA : Photoroom accélère dans la vidéo en pleine révolution du commerce agentique",
+      "excerpt": "L’article IA : Photoroom accélère dans la vidéo en pleine révolution du commerce agentique est apparu en premier sur Maddyness - Le média pour…",
+      "link": "https://www.maddyness.com/2026/11/30/ia-photoroom-accelere-dans-la-video-en-pleine-revolution-du-commerce-agentique/",
+      "source": "Maddyness",
+      "pubDate": "2026-11-30T19:00:31.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Black Friday : le trafic IA continue sa progression chez les enseignes de la famille Mulliez",
+      "excerpt": "Les visites issues des assistants conversationnels d'IA, mesuré par Valiuz, a connu un boost à l'occasion du Black Friday. Un bond supérieur à celui…",
+      "link": "https://www.journaldunet.com/retail/1559429-black-friday-le-trafic-ia-continue-sa-progression-chez-les-enseignes-de-la-famille-mulliez/",
+      "source": "Journal du Net",
+      "pubDate": "2026-11-30T18:22:12.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Cybersécurité : les leçons de l'affaire Binance",
+      "excerpt": "Ce que veulent détruire les cryptocriminels, c'est la confiance. En changeant d'approche sur l'appréhension et la gestion du risque cyber, nous…",
+      "link": "https://www.journaldunet.com/cybersecurite/1559267-cybersecurite-les-lecons-de-l-affaire-binance/",
+      "source": "Journal du Net",
+      "pubDate": "2026-11-30T17:59:41.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Tech For Retail – Guillaume Darrasse (Auchan) : « L’hypermarché n’est pas mort, il fallait le réinventer »",
+      "excerpt": "L’hypermarché est-il mort ? Certainement pas, à condition de se réinventer. C’est le message porté par Auchan Retail, Accenture et Vusion lors de…",
+      "link": "https://www.ecommercemag.fr/retail-1220/tech-for-retail-guillaume-darrasse-auchan-lhypermarche-nest-pas-mort-il-fallait-le-reinventer-61434",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-11-30T16:50:33.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Tech For Retail – Alexandre Bompard : « Les distributeurs doivent gagner la bataille des cas d’usage de l’IA »",
+      "excerpt": "À l'occasion de Tech For Retail, les 30 novembre et 1er décembre à Paris, Alexandre Bompard, PDG de Carrefour, a livré sa vision des mutations qui…",
+      "link": "https://www.ecommercemag.fr/retail-1220/tech-for-retail-alexandre-bompard-les-distributeurs-doivent-gagner-la-bataille-des-cas-dusage-de-lia-61416",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-11-30T13:21:31.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Vers le retour de la shrinkflation ? L’exemple de Lay’s…",
       "excerpt": "“Nouveau look, même recette”. Le visuel diffusé par Lay’s (pour les sites drive) a manifestement oublié un point de détail : le prix. Le nouveau pack…",
@@ -12,38 +57,11 @@
       "pinned": false
     },
     {
-      "title": "L'Unedic révèle que 78% des Français nés en 1978 ont connu le chômage",
-      "excerpt": "Une étude de l'Unedic montre que l'expérience du chômage est quasi universelle pour la génération 1978, avec des écarts selon l'âge et le sexe.",
-      "link": "https://www.journaldunet.com/business/action-publique/1559283-l-unedic-indique-que-78-des-francais-nes-en-1978-ont-connu-le-chomage/",
-      "source": "Journal du Net",
-      "pubDate": "2026-11-30T11:13:30.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "L'Opep+ repousse la fixation des quotas de production",
-      "excerpt": "L'OPEP+ reporte la fixation de nouveaux quotas de production sur fond d'incertitudes géopolitiques. Le marché du pétrole devrait rester volatil.",
-      "link": "https://www.journaldunet.com/economie/industrie/1559281-l-opep-repousse-la-fixation-des-quotas-de-production/",
-      "source": "Journal du Net",
-      "pubDate": "2026-11-30T11:01:14.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Après 11 ans chez Amazon, Frédéric Duval rejoint Agryco",
-      "excerpt": "Après onze ans à la tête d'Amazon France, Frédéric Duval prend la présidence du comité stratégique d'Agryco. La plateforme française de distribution…",
-      "link": "https://www.ecommercemag.fr/retail-1220/apres-11-ans-chez-amazon-frederic-duval-rejoint-agryco-61417",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-11-30T10:57:21.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[AI for Business] Comment faire de l’IA un véritable levier de performance pour le retail ?",
-      "excerpt": "De l’optimisation des parcours d’achat à la gestion des stocks, en passant par la personnalisation de l’offre et la productivité opérationnelle…",
-      "link": "https://www.ecommercemag.fr/techno-ux-1226/solutions-2189/ai-for-business-comment-faire-de-lia-un-veritable-levier-de-performance-pour-le-retail-61411",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-11-30T09:23:46.000Z",
+      "title": "Décode, MediaDays, Imagine Summit : les 27 rendez-vous tech de décembre 2026",
+      "excerpt": "IN THE LOOP · La rédaction · 30/11/2026 Le 15 décembre, deux rendez-vous à destination des équipes marketing et des éditeurs pour 2027. Avec DÉCODE…",
+      "link": "https://www.frenchweb.fr/decode-mediadays-imagine-summit-les-27-rendez-vous-tech-de-decembre-2026/900000077?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-11-30T10:24:07.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -64,34 +82,70 @@
       "pubDate": "2026-11-29T12:03:18.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
-    },
-    {
-      "title": "Korben lève 10 millions d’euros pour devenir le «cerveau» européen de la robotique",
-      "excerpt": "L’article Korben lève 10 millions d’euros pour devenir le «cerveau» européen de la robotique est apparu en premier sur Maddyness - Le média pour…",
-      "link": "https://www.maddyness.com/2026/11/26/korben-leve-10-millions-deuros-pour-devenir-le-cerveau-europeen-de-la-robotique/",
-      "source": "Maddyness",
-      "pubDate": "2026-11-26T12:13:56.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "KORBEN lève 10,2 millions d’euros pour piloter des robots de service de différentes marques",
-      "excerpt": "ROBOTIC LOOP · La rédaction · 26/11/2026 KORBEN fournit des robots qui nettoient les sols, transportent du matériel ou accueillent les visiteurs. La…",
-      "link": "https://www.frenchweb.fr/korben-leve-10-2-millions-d-euros-pour-piloter-des-robots-de-service-de-differentes-marques/900000072?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-11-26T09:18:16.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
     }
   ],
   "itemsEn": [
     {
-      "title": "AI gift ideas just as valued as a friend’s recommendation",
-      "excerpt": "AI is now as popular as recommendations from friends and family for gift ideas, according to a Zeta Global survey that polled 2,000 Americans. A good…",
-      "link": "https://www.retailcustomerexperience.com/news/ai-gift-ideas-just-as-valued-as-a-friends-recommendation/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-11-30T11:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "title": "Exclusive: Kraft Heinz builds readability into pack design",
+      "excerpt": "Kraft Heinz is designing hero images and packs for every shelf from the start, Miya Knights, Retail Technology Publisher, discovers",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8814/exclusive:-kraft-heinz-builds-readability-into-pack-design/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-01T00:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "excerpt": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "source": "TechCrunch",
+      "pubDate": "2026-11-30T23:27:25.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "As Petsense shutters some stores, Pet Supplies Plus takes over",
+      "excerpt": "The retailer is converting nine former Petsense stores into its own brand and eyeing more opportunities as its rival closes 75 locations.",
+      "link": "https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879/",
+      "source": "Retail Dive",
+      "pubDate": "2026-11-30T18:02:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "BJ’s launches first wave of SKU reset",
+      "excerpt": "The retailer is removing redundant stock while also reallocating space to “create room for innovation,” according to CEO Bob Eddy.",
+      "link": "https://www.retaildive.com/news/bjs-wholesale-club-launches-sku-reset/875886/",
+      "source": "Retail Dive",
+      "pubDate": "2026-11-30T17:18:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "excerpt": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend…",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch",
+      "pubDate": "2026-11-30T17:00:00.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "Meat sales decline in October amid continued inflation",
+      "excerpt": "Shoppers spent $10.5 billion on meat last month, down almost 2% year over year, according to Circana statistics published by 210 Analytics.",
+      "link": "https://www.grocerydive.com/news/meat-sales-fall-october-circana-210-analytics/875859/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-11-30T16:31:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "What grocers need to know in the wake of cyberattacks",
+      "excerpt": "If recent incidents involving Ahold Delhaize and European supermarkets have taught the industry anything, it’s that cyber maintenance can’t be an…",
+      "link": "https://www.grocerydive.com/news/cybersecurity-what-grocers-need-to-know-cyber-attacks-IT-OT/875714/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-11-30T15:44:02.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -104,21 +158,21 @@
       "pinned": false
     },
     {
-      "title": "Cross border done right: The payment infrastructure behind global retail growth",
-      "excerpt": "Does your business have plans to enter new markets? Your domestic payment setup may not be ready.",
-      "link": "https://www.retaildive.com/spons/cross-border-done-right-the-payment-infrastructure-behind-global-retail-gr/875756/",
-      "source": "Retail Dive",
-      "pubDate": "2026-11-30T10:00:00.000Z",
-      "category": "GRAND ANGLE",
+      "title": "AI gift ideas just as valued as a friend’s recommendation",
+      "excerpt": "AI is now as popular as recommendations from friends and family for gift ideas, according to a Zeta Global survey that polled 2,000 Americans. A good…",
+      "link": "https://www.retailcustomerexperience.com/news/ai-gift-ideas-just-as-valued-as-a-friends-recommendation/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-11-30T11:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
-      "title": "The scarcity of quality: Why retailers are competing for the best mall locations",
-      "excerpt": "The best mall locations are in high demand, and new space is hard to come by. Here's why the wait list is real.",
-      "link": "https://www.retaildive.com/spons/the-scarcity-of-quality-why-retailers-are-competing-for-the-best-mall-loca/875702/",
-      "source": "Retail Dive",
+      "title": "There’s a playbook to win on the agentic shelf. Most CPG brands aren’t following it.",
+      "excerpt": "Shoppers are asking AI, not browsing aisles. Jessie Wright reveals how CPG brands can win.",
+      "link": "https://www.fooddive.com/spons/theres-a-playbook-to-win-on-the-agentic-shelf-most-cpg-brands-arent-foll/873831/",
+      "source": "Food Dive",
       "pubDate": "2026-11-30T10:00:00.000Z",
-      "category": "GRAND ANGLE",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
@@ -131,65 +185,11 @@
       "pinned": false
     },
     {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "excerpt": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "source": "TechCrunch",
-      "pubDate": "2026-11-28T20:45:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
       "title": "ThredUp goes live on TikTok Shop",
       "excerpt": "Marketplace ThredUp has launched livestream shopping on TikTok Shop",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8816/thredup-goes-live-on-tiktok-shop/",
       "source": "Retail Technology",
       "pubDate": "2026-11-30T00:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "excerpt": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of…",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch",
-      "pubDate": "2026-11-26T16:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Sainsbury's makes AI self-checkout prompts convenient",
-      "excerpt": "Camera-based prompts let self-checkout customers correct missed scans as the grocer extends the technology to its convenience estate",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8815/sainsburys-makes-ai-self-checkout-prompts-convenient/",
-      "source": "Retail Technology",
-      "pubDate": "2026-11-26T11:12:32.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
-      "title": "Dole Packaged Foods to lay off over 400 workers amid plant closures",
-      "excerpt": "The company, owned by Japan-based Itochu, said shuttering two California facilities will streamline its supply chain and ensure \"long-term…",
-      "link": "https://www.fooddive.com/news/Dole-closing-plants-california-fruit-layoffs/875787/",
-      "source": "Food Dive",
-      "pubDate": "2026-11-25T16:49:39.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "US Foods to test inventory-scanning robots at 6 more warehouses",
-      "excerpt": "The food service distributor plans to begin piloting the technology in each of the facilities by year-end, CEO David Flitman told investors.",
-      "link": "https://www.grocerydive.com/news/us-foods-tests-inventory-scanning-robots/875705/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-11-25T15:36:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "GLP-1s shift entire household spending toward fresh products, research finds",
-      "excerpt": "Retailers can tap into the trend by using customer data to spot households with a GLP-1 user and provide them with lower-sugar, higher-protein…",
-      "link": "https://www.grocerydive.com/news/glp1-usage-grocery-spending-fresh-products-dunnhumby/875684/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-11-25T15:06:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     }
