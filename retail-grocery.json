@@ -1,7 +1,43 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-04T14:09:12.603Z",
+  "publishedAt": "2026-12-04T22:15:10.999Z",
   "itemsFr": [
+    {
+      "title": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann",
+      "excerpt": "L’article Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann est apparu en premier…",
+      "link": "https://www.maddyness.com/2026/12/04/presidentielle-2027-ce-quil-faut-retenir-du-debat-sur-lia-avec-le-pen-retailleau-attal-philippe-et-glucksmann/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-04T18:47:45.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "La MINUTE RETAIL / Le client attend toujours plus !",
+      "excerpt": "A la une cette semaine : le 3e palmarès Bonial / Ipsos des enseignes les plus attractives que j’ai dévoilé hier. Un palmarès en apparence sans…",
+      "link": "https://www.olivierdauvers.fr/2026/12/04/la-minute-retail-le-client-attend-toujours-plus/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-04T17:12:03.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Emploi des cadres : le \"marché caché\" est un mythe commode",
+      "excerpt": "Les \" 70 % de postes jamais publiés \" n'ont pas de source. Le vrai défaut du marché : l'annonce arrive en dernier, alors que les signes d'un…",
+      "link": "https://www.journaldunet.com/management/emploi-cadres/1559695-emploi-des-cadres-le-marche-cache-est-un-mythe-commode/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-04T16:00:16.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Ce que les assistants de code ont changé dans mes salles de formation",
+      "excerpt": "Un code qui tourne ne prouve plus qu'un apprenant sait coder. Avec les assistants de code, la difficulté a changé de place en formation, et la façon…",
+      "link": "https://www.journaldunet.com/management/formation/1559471-ce-que-les-assistants-de-code-ont-change-dans-mes-salles-de-formation/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-04T15:59:47.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
     {
       "title": "L’heure des « ruches » est-elle venue pour les (gros) drives ?",
       "excerpt": "Je vous ai montré ce matin en vidéo la spectaculaire automatisation du drive du Leclerc de Tourlaville (50). D’ici l’été, celui de Chaponnay près de…",
@@ -55,45 +91,54 @@
       "pubDate": "2026-12-04T08:30:17.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
-    },
+    }
+  ],
+  "itemsEn": [
     {
-      "title": "IA et GEO RH : Salaires : avant même la loi, les assistants d'IA ont déjà un chiffre",
-      "excerpt": "Quand on leur demande un salaire, les assistants d'IA donnent un montant plus de 9 fois sur 10, et le plus souvent un avis quand on demande si une…",
-      "link": "https://www.journaldunet.com/management/emploi-cadres/1559645-ia-et-geo-rh-salaires-avant-meme-la-loi-les-assistants-d-ia-ont-deja-un-chiffre/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-04T07:00:12.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "[ Les COULISSES de la CONSO ] Découvrez le Leclerc Drive automatisé de Cherbourg Tourlaville",
-      "excerpt": "Les COULISSES de la CONSO aujourd’hui à Leclerc Tourlaville dans la périphérie de Cherbourg dont le drive est passé en mode “automatisation” il y a…",
-      "link": "https://www.olivierdauvers.fr/2026/12/04/les-coulisses-de-la-conso-decouvrez-le-leclerc-drive-automatise-de-cherbourg-tourlaville/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-04T06:44:21.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
-      "title": "Cybersécurité : l'Europe n'a plus le temps d'attendre",
-      "excerpt": "L’article Cybersécurité : l'Europe n'a plus le temps d'attendre est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain.",
-      "link": "https://www.maddyness.com/2026/12/03/cybersecurite-leurope-na-plus-le-temps-dattendre/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-03T17:48:44.000Z",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "excerpt": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-04T20:51:06.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
-      "title": "Les compétences numériques d'aujourd'hui seront-elles le Pack Office de demain ?",
-      "excerpt": "Il existe une curieuse industrie qui vend aux individus la possibilité de se distinguer sur le marché du travail en leur enseignant à peu près tous…",
-      "link": "https://www.journaldunet.com/management/emploi-cadres/1559659-les-competences-numeriques-d-aujourd-hui-seront-elles-le-pack-office-de-demain/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-03T17:13:18.000Z",
+      "title": "Ulta inks multiyear partnership with NFL",
+      "excerpt": "The tie-up, which spans product, content and experiences, comes as the beauty retailer raised full-year guidance.",
+      "link": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-04T17:22:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
-    }
-  ],
-  "itemsEn": [
+    },
+    {
+      "title": "Will 2027 be Torrid’s year?",
+      "excerpt": "The plus retailer, pointing to improvements in an otherwise disappointing Q3 as proof its strategy is sound, says it will return to growth next year.",
+      "link": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-04T17:18:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "The Friday Checkout: Did focusing on price take air out of grocers’ Thanksgiving sales?",
+      "excerpt": "Almost all grocery formats saw fewer store visits in the days leading up to Thanksgiving than during the same period last year, data from Placer.ai…",
+      "link": "https://www.grocerydive.com/news/the-friday-checkout-thanksgiving-foot-traffic-grocery-supermarkets/876347/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-04T15:47:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Leftovers: Cheez-It merges with pretzels | Buldak spices up grocery store sushi",
+      "excerpt": "The Mars-owned brand is mashing up textures with its latest release, while Quest teams with Cinnabon on its first sweet protein chip.",
+      "link": "https://www.fooddive.com/news/cheezit-pretzel-buldak-sushi-quest-cinnabon-protein-chip/876426/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-04T15:44:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "The biggest obstacle to runaway AI is paying for compute",
       "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
@@ -101,6 +146,15 @@
       "source": "TechCrunch",
       "pubDate": "2026-12-04T13:00:00.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Ahold Delhaize invests in several more AI businesses",
+      "excerpt": "The grocery company’s latest investment through the W23 Global venture capital fund consists exclusively of businesses that offer back-end AI…",
+      "link": "https://www.grocerydive.com/news/ahold-delhaize-w23-global-AI-technology-investments/876412/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-04T15:37:35.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -118,51 +172,6 @@
       "link": "https://www.retailcustomerexperience.com/news/thanksgiving-holiday-weekend-sets-consumer-shopping-record/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-04T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "excerpt": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of…",
-      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-03T22:10:01.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
-      "excerpt": "Dave Potter, senior vice president of technology at DXL, said its plus-size shoppers are already asking AI “where to find clothes that fit.”",
-      "link": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-03T18:23:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Destination XL is confident in its strategy. It just needs shoppers to come through its doors",
-      "excerpt": "Meanwhile, executives declined to answer questions about FullBeauty after releasing the company’s financials on Wednesday.",
-      "link": "https://www.retaildive.com/news/destination-xl-fit-for-growth-strategy-fullbeauty/876263/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-03T17:48:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Lidl US looks to holiday markets to boost engagement",
-      "excerpt": "The discount grocer said the weekend-long events at six stores aim to show that “affordable shopping and an enjoyable customer experience go hand in…",
-      "link": "https://www.grocerydive.com/news/lidl-us-holiday-markets-grocery/876245/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-03T16:39:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "How Walmart is taking a bigger bite out of consumers’ meal spending",
-      "excerpt": "The retailer captures three to four meals per week among shoppers, but sees an opportunity to expand that with restaurant delivery, CEO and president…",
-      "link": "https://www.grocerydive.com/news/walmart-john-furner-grocery-shopping-restaurant-delivery/876055/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-03T15:01:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
