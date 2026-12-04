@@ -1,14 +1,77 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-04T03:44:07.873Z",
+  "publishedAt": "2026-12-04T14:09:12.603Z",
   "itemsFr": [
     {
-      "title": "[ RETAIL INSIDE ] Lidl a ouvert 2 outlets aujourd’hui",
-      "excerpt": "Niort le 26 novembre, Auxerre et Rennes aujourd’hui, Lidl multiplie les ouvertures d’outlets, ces derniers jours, près de 18 mois après le premier…",
-      "link": "https://www.olivierdauvers.fr/2026/12/03/lidl-a-ouvert-2-outlets-aujourdhui/",
+      "title": "L’heure des « ruches » est-elle venue pour les (gros) drives ?",
+      "excerpt": "Je vous ai montré ce matin en vidéo la spectaculaire automatisation du drive du Leclerc de Tourlaville (50). D’ici l’été, celui de Chaponnay près de…",
+      "link": "https://www.olivierdauvers.fr/2026/12/04/lheure-des-ruches-est-elle-venue-pour-les-gros-drives/",
       "source": "Olivier Dauvers",
-      "pubDate": "2026-12-03T19:30:48.000Z",
+      "pubDate": "2026-12-04T13:28:25.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
+      "excerpt": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
+      "link": "https://www.frenchweb.fr/breaking-news/cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appels-a-projets/f36faa49-273f-4db6-841d-962489ef7026?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-04T11:53:23.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité",
+      "excerpt": "L’article Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité est apparu en premier sur Maddyness - Le média pour…",
+      "link": "https://www.maddyness.com/2026/12/04/le-potentiel-de-lia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-productivite/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-04T10:00:25.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "Carrefour : comment l’IA fait entrer la promotion personnalisée dans une nouvelle dimension",
+      "excerpt": "À l’occasion du salon Tech for Retail, le 1er décembre 2026, Carrefour et Eagle Eye ont dressé le bilan de huit années de collaboration autour du…",
+      "link": "https://www.ecommercemag.fr/marketing-1221/parcours-client-2171/carrefour-comment-lia-fait-entrer-la-promotion-personnalisee-dans-une-nouvelle-dimension-61622",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-04T08:43:33.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "AIKIDO SECURITY lève 342 millions d'euros : comment Gand a vu grandir un champion européen de la cybersécurité",
+      "excerpt": "ZERO TRUST ZONE · La rédaction · 04/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Avant d’attirer le fonds souverain d’Abou Dhabi et…",
+      "link": "https://www.frenchweb.fr/aikido-security-leve-342-millions-d-euros-comment-gand-a-vu-grandir-un-champion-europeen-de-la-cybersecurite/900000092?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-04T08:41:15.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Kiabi s’implante à Cité Europe avec l’ouverture d’un magasin de 1 300 m²",
+      "excerpt": "L'enseigne de prêt-à-porter Kiabi ouvrira un nouveau magasin dans le centre commercial Cité Europe à Coquelles (62), le samedi 5 décembre. Cette…",
+      "link": "https://www.ecommercemag.fr/retail-1220/kiabi-simplante-a-cite-europe-avec-louverture-dun-magasin-de-1-300-m%c2%b2-61615",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-04T08:30:17.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "IA et GEO RH : Salaires : avant même la loi, les assistants d'IA ont déjà un chiffre",
+      "excerpt": "Quand on leur demande un salaire, les assistants d'IA donnent un montant plus de 9 fois sur 10, et le plus souvent un avis quand on demande si une…",
+      "link": "https://www.journaldunet.com/management/emploi-cadres/1559645-ia-et-geo-rh-salaires-avant-meme-la-loi-les-assistants-d-ia-ont-deja-un-chiffre/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-04T07:00:12.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "[ Les COULISSES de la CONSO ] Découvrez le Leclerc Drive automatisé de Cherbourg Tourlaville",
+      "excerpt": "Les COULISSES de la CONSO aujourd’hui à Leclerc Tourlaville dans la périphérie de Cherbourg dont le drive est passé en mode “automatisation” il y a…",
+      "link": "https://www.olivierdauvers.fr/2026/12/04/les-coulisses-de-la-conso-decouvrez-le-leclerc-drive-automatise-de-cherbourg-tourlaville/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-04T06:44:21.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
       "pinned": false
     },
     {
@@ -28,72 +91,36 @@
       "pubDate": "2026-12-03T17:13:18.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
-    },
-    {
-      "title": "Le départ du responsable marketing : ce que perd vraiment une PME, et comment ne plus repartir de zéro",
-      "excerpt": "Accès, historique, raisons des choix : quand le responsable marketing part, une PME perd bien plus qu'un salarié. Ce qu'il faut organiser dès…",
-      "link": "https://www.journaldunet.com/management/direction-generale/1559421-le-depart-du-responsable-marketing-ce-que-perd-vraiment-une-pme-et-comment-ne-plus-repartir-de-zero/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-03T17:09:24.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[ EXCLU ] Quelles sont les enseignes les + attractives ?",
-      "excerpt": "Troisième édition de l’étude annuelle Ipsos / Bonial sur les enseignes les plus attractives. Une étude dont la force réside encore et toujours dans…",
-      "link": "https://www.olivierdauvers.fr/2026/12/03/exclu-quelles-sont-les-enseignes-les-attractives-3/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-03T16:25:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Emmanuel Macron à Adopt AI : «L’Europe n’a pas d’autre choix que d’être dans la course à l’IA»",
-      "excerpt": "L’article Emmanuel Macron à Adopt AI : «L’Europe n’a pas d’autre choix que d’être dans la course à l’IA» est apparu en premier sur Maddyness - Le…",
-      "link": "https://www.maddyness.com/2026/12/03/emmanuel-macron-a-adopt-ai-leurope-na-pas-dautre-choix-que-detre-dans-la-course-a-lia/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-03T14:23:12.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Comment les entreprises exploitent leurs données sur les paiements pour trouver de nouveaux marchés",
-      "excerpt": "PARTNER'S VOICE · Partner's Voice · 03/12/2026 Les couloirs commerciaux évoluent plus vite que ne peuvent le suivre les cycles stratégiques. Voici…",
-      "link": "https://www.frenchweb.fr/comment-les-entreprises-exploitent-leurs-donnees-sur-les-paiements-pour-trouver-de-nouveaux-marches/900000089?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-03T06:04:49.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Le Petit Magasin, un modèle de commerce solidaire qui ambitionne de doubler la taille de son réseau",
-      "excerpt": "Né d'une initiative de Kiabi et développé avec le groupe Vitamine D, spécialiste de d'insertion professionnelle, Le Petit Magasin entend réconcilier…",
-      "link": "https://www.ecommercemag.fr/uncategorized/le-petit-magasin-un-modele-de-commerce-solidaire-qui-ambitionne-de-doubler-la-taille-de-son-reseau-61562",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-02T17:37:46.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "ENCHANTED TOOLS annonce sa liquidation judiciaire et cherche un repreneur pour ses robots Mirokaï",
-      "excerpt": "ENCHANTED TOOLS annonce sa liquidation judiciaire et cherche un repreneur pour ses robots Mirokaï",
-      "link": "https://www.frenchweb.fr/breaking-news/enchanted-tools-annonce-sa-liquidation-judiciaire-et-cherche-un-repreneur-pour-ses-robots-mirokai/2050fca1-422e-4bfe-8120-69d45681840c?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-02T16:49:59.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Black Friday 2026 : derrière les records du e-commerce, un commerce à deux vitesses",
-      "excerpt": "Les ventes des marchands Shopify ont progressé de 24 % pendant le week-end du Black Friday, à 18,1 milliards de dollars. Aux États-Unis, Adobe mesure…",
-      "link": "https://www.ecommercemag.fr/paiements-1291/black-friday-2026-derriere-les-records-du-e-commerce-un-commerce-a-deux-vitesses-61557",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-02T15:04:35.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
     }
   ],
   "itemsEn": [
+    {
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-04T13:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Impulse buying part of holiday shopping experience",
+      "excerpt": "Nearly half of consumers and 57% of parents shopping for holiday gifts spend more on impulse purchases and while shoppers typically have a list, they…",
+      "link": "https://www.retailcustomerexperience.com/news/impulse-buying-part-of-holiday-shopping-experience/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-04T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Thanksgiving holiday weekend sets consumer shopping record",
+      "excerpt": "A record-setting 219.7 million consumers shopped during the five-day Thanksgiving holiday weekend, according to the National Retail Federation's…",
+      "link": "https://www.retailcustomerexperience.com/news/thanksgiving-holiday-weekend-sets-consumer-shopping-record/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-04T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
       "excerpt": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of…",
@@ -101,15 +128,6 @@
       "source": "TechCrunch",
       "pubDate": "2026-12-03T22:10:01.000Z",
       "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-03T19:59:55.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -145,24 +163,6 @@
       "link": "https://www.grocerydive.com/news/walmart-john-furner-grocery-shopping-restaurant-delivery/876055/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-03T15:01:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "What retailers can control when AI answers the shopping question",
-      "excerpt": "A shopper types \"best waterproof hiking boots for wide feet under $150\" into ChatGPT, Gemini or Google's AI Mode. They don't get 10 blue links. They…",
-      "link": "https://www.retailcustomerexperience.com/blogs/what-retailers-can-control-when-ai-answers-the-shopping-question/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-03T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Simbe’s Caitlin Allen promoted to CMO",
-      "excerpt": "Caitlin Allen, who was recently honored as winner of Connect Media's Top Women in Retail Technology Award, has been promoted to chief marking officer…",
-      "link": "https://www.retailcustomerexperience.com/news/simbes-caitlin-allen-promoted-to-cmo/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-03T11:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
