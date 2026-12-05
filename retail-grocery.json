@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-05T05:17:23.868Z",
+  "publishedAt": "2026-12-05T14:55:33.471Z",
   "itemsFr": [
+    {
+      "title": "SAMEDI CONSO : mon carnet (retail mais pas que…) de la semaine",
+      "excerpt": "« SAMEDI CONSO », la semaine retail (mais pas que) passée en revue. Comme toujours en totale liberté. Et tant pis si ça pique ! Âmes (trop) sensibles…",
+      "link": "https://www.olivierdauvers.fr/2026/12/05/samedi-conso-mon-carnet-retail-mais-pas-que-de-la-semaine-391/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-05T07:28:39.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann",
       "excerpt": "L’article Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann est apparu en premier…",
@@ -36,15 +45,6 @@
       "source": "Journal du Net",
       "pubDate": "2026-12-04T15:59:47.000Z",
       "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "L’heure des « ruches » est-elle venue pour les (gros) drives ?",
-      "excerpt": "Je vous ai montré ce matin en vidéo la spectaculaire automatisation du drive du Leclerc de Tourlaville (50). D’ici l’été, celui de Chaponnay près de…",
-      "link": "https://www.olivierdauvers.fr/2026/12/04/lheure-des-ruches-est-elle-venue-pour-les-gros-drives/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-04T13:28:25.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
       "pinned": false
     },
     {
