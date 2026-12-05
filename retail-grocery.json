@@ -1,31 +1,13 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-05T14:55:33.471Z",
+  "publishedAt": "2026-12-05T22:06:07.056Z",
   "itemsFr": [
-    {
-      "title": "SAMEDI CONSO : mon carnet (retail mais pas que…) de la semaine",
-      "excerpt": "« SAMEDI CONSO », la semaine retail (mais pas que) passée en revue. Comme toujours en totale liberté. Et tant pis si ça pique ! Âmes (trop) sensibles…",
-      "link": "https://www.olivierdauvers.fr/2026/12/05/samedi-conso-mon-carnet-retail-mais-pas-que-de-la-semaine-391/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-05T07:28:39.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
     {
       "title": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann",
       "excerpt": "L’article Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann est apparu en premier…",
       "link": "https://www.maddyness.com/2026/12/04/presidentielle-2027-ce-quil-faut-retenir-du-debat-sur-lia-avec-le-pen-retailleau-attal-philippe-et-glucksmann/",
       "source": "Maddyness",
       "pubDate": "2026-12-04T18:47:45.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "La MINUTE RETAIL / Le client attend toujours plus !",
-      "excerpt": "A la une cette semaine : le 3e palmarès Bonial / Ipsos des enseignes les plus attractives que j’ai dévoilé hier. Un palmarès en apparence sans…",
-      "link": "https://www.olivierdauvers.fr/2026/12/04/la-minute-retail-le-client-attend-toujours-plus/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-04T17:12:03.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -95,6 +77,15 @@
   ],
   "itemsEn": [
     {
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "excerpt": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-05T16:15:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
       "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
       "excerpt": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
       "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
@@ -137,15 +128,6 @@
       "source": "Food Dive",
       "pubDate": "2026-12-04T15:44:00.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-04T13:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
