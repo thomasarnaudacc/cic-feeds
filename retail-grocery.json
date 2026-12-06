@@ -1,7 +1,25 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-05T22:06:07.056Z",
+  "publishedAt": "2026-12-06T04:55:17.878Z",
   "itemsFr": [
+    {
+      "title": "[ PUB ] Découvrez le nouveau spot du Loup d’Intermarché",
+      "excerpt": "Thierry Cotillard, Mousquetaires-en-chef, l’avait annoncé pour aujourd’hui, c’est donc fait… Le retour du Loup ! Le second épisode de la saga est…",
+      "link": "https://www.olivierdauvers.fr/2026/12/05/pub-decouvrez-le-nouveau-spot-du-loup-dintermarche/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-05T19:09:23.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "SAMEDI CONSO : mon carnet (retail mais pas que…) de la semaine",
+      "excerpt": "« SAMEDI CONSO », la semaine retail (mais pas que) passée en revue. Comme toujours en totale liberté. Et tant pis si ça pique ! Âmes (trop) sensibles…",
+      "link": "https://www.olivierdauvers.fr/2026/12/05/samedi-conso-mon-carnet-retail-mais-pas-que-de-la-semaine-391/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-05T07:28:39.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann",
       "excerpt": "L’article Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann est apparu en premier…",
@@ -9,6 +27,24 @@
       "source": "Maddyness",
       "pubDate": "2026-12-04T18:47:45.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Il va inspecter les murs et la concentration de gaz nocifs : Hyundai déploie son robot modulaire MobED sur un site de déchets radioactifs",
+      "excerpt": "",
+      "link": "https://www.usine-digitale.fr/intelligence-artificielle/robotique/il-va-inspecter-les-murs-et-la-concentration-de-gaz-nocifs-hyundai-deploie-son-robot-modulaire-mobed-sur-un-site-de-dechets-radioactifs.D7WZEZ7YOJCERJTZ4GCVP4ZHXM.html",
+      "source": "L'Usine Digitale",
+      "pubDate": "2026-12-04T17:14:03.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Il fait le pari d’un modèle d’IA ouvert et économique : oubliez Nova, AWS revient dans la course aux modèles de frontière avec Ergo",
+      "excerpt": "",
+      "link": "https://www.usine-digitale.fr/informatique/cloud/aws/il-fait-le-pari-dun-modele-dia-ouvert-et-economique-oubliez-nova-aws-revient-dans-la-course-aux-modeles-de-frontiere-avec-ergo.PG7DTF4Q6ZFJJFP6USJNPXESFY.html",
+      "source": "L'Usine Digitale",
+      "pubDate": "2026-12-04T16:09:46.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
@@ -140,18 +176,18 @@
       "pinned": false
     },
     {
-      "title": "Thanksgiving holiday weekend sets consumer shopping record",
-      "excerpt": "A record-setting 219.7 million consumers shopped during the five-day Thanksgiving holiday weekend, according to the National Retail Federation's…",
-      "link": "https://www.retailcustomerexperience.com/news/thanksgiving-holiday-weekend-sets-consumer-shopping-record/",
+      "title": "Impulse buying part of holiday shopping experience",
+      "excerpt": "Nearly half of consumers and 57% of parents shopping for holiday gifts spend more on impulse purchases and while shoppers typically have a list, they…",
+      "link": "https://www.retailcustomerexperience.com/news/impulse-buying-part-of-holiday-shopping-experience/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-04T11:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Impulse buying part of holiday shopping experience",
-      "excerpt": "Nearly half of consumers and 57% of parents shopping for holiday gifts spend more on impulse purchases and while shoppers typically have a list, they…",
-      "link": "https://www.retailcustomerexperience.com/news/impulse-buying-part-of-holiday-shopping-experience/",
+      "title": "Thanksgiving holiday weekend sets consumer shopping record",
+      "excerpt": "A record-setting 219.7 million consumers shopped during the five-day Thanksgiving holiday weekend, according to the National Retail Federation's…",
+      "link": "https://www.retailcustomerexperience.com/news/thanksgiving-holiday-weekend-sets-consumer-shopping-record/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-04T11:00:00.000Z",
       "category": "GRAND ANGLE",
