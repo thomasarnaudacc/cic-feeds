@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-06T14:54:06.275Z",
+  "publishedAt": "2026-12-06T22:10:51.123Z",
   "itemsFr": [
+    {
+      "title": "Bonnes idées / Bonnes pratiques (122) : Prendre le contrepied des concurrents et le revendiquer (Leclerc Fécamp)",
+      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
+      "link": "https://www.olivierdauvers.fr/2026/12/06/bonnes-idees-bonnes-pratiques-122-prendre-le-contrepied-des-concurrents-et-le-revendiquer-leclerc-fecamp/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-06T18:40:37.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "Prix des carburants : une baisse XXL en un mois !",
       "excerpt": "DIMANCHE INFOGRAPHIE, suite. Et ce qu’aucun média ou presque ne chronique : la forte baisse des carburants depuis la libération des stocks…",
@@ -27,15 +36,6 @@
       "source": "Journal du Net",
       "pubDate": "2026-12-06T05:55:02.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "2027 : l’année où, sous la pression de l’inflation, le prix moyen de l’article passera les 3 € ?",
-      "excerpt": "DIMANCHE INFOGRAPHIE, on démarre avec le prix moyen d’un article qui passe en caisses. 2,89 € cette année selon NielsenIQ, un niveau quasi stable…",
-      "link": "https://www.olivierdauvers.fr/2026/12/06/2027-lannee-ou-sous-la-pression-de-linflation-le-prix-moyen-de-larticle-passera-les-3-e/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-06T05:49:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
@@ -95,21 +95,21 @@
   ],
   "itemsEn": [
     {
+      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+      "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-06T17:05:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
       "title": "Pebble’s $75 ring puts AI agents at your fingertips",
       "excerpt": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
       "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
       "source": "TechCrunch",
       "pubDate": "2026-12-05T16:15:00.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "excerpt": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-04T20:51:06.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
