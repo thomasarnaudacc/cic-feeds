@@ -1,22 +1,40 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-06T22:10:51.123Z",
+  "publishedAt": "2026-12-07T05:17:13.480Z",
   "itemsFr": [
+    {
+      "title": "« Le marché des PC IA va connaître une véritable accélération d’ici au second semestre 2027, » assure Ketan Patel, président de la division Personal Systems chez HP",
+      "excerpt": "",
+      "link": "https://www.usine-digitale.fr/hardware/constructeurs-it/hp-inc/le-marche-des-pc-ia-va-connaitre-une-veritable-acceleration-dici-au-second-semestre-2027-assure-ketan-patel-president-de-la-division-personal-systems-chez-hp.BA6RRWJAWNG45K2ZKXKFKVXKW4.html",
+      "source": "L'Usine Digitale",
+      "pubDate": "2026-12-07T05:00:01.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "[ EXCLU ] DISTRI PRIX Décembre : alerte pour Leclerc…",
+      "excerpt": "Nouvelle livraison de l’indice DISTRI PRIX (A3 Distrib / Ed. Dauvers) sur la base des prix observés en drives en novembre. Ce mois-ci, le début d’une…",
+      "link": "https://www.olivierdauvers.fr/2026/12/07/exclu-distri-prix-decembre-alerte-pour-leclerc/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-07T01:15:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "WPP Media augmente encore ses prévisions de croissance du marché publicitaire... sauf en France",
+      "excerpt": "Résolument optimiste, WPP Media revoit fortement à la hausse ses prévisions mondiales. Parmi les dix principaux marchés, seuls la France et le…",
+      "link": "https://www.journaldunet.com/adtech/1559681-les-investissements-publicitaires-en-hausse-de-11-en-2026-dans-le-monde-selon-wpp-media/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-07T00:01:01.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Bonnes idées / Bonnes pratiques (122) : Prendre le contrepied des concurrents et le revendiquer (Leclerc Fécamp)",
       "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
       "link": "https://www.olivierdauvers.fr/2026/12/06/bonnes-idees-bonnes-pratiques-122-prendre-le-contrepied-des-concurrents-et-le-revendiquer-leclerc-fecamp/",
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-06T18:40:37.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Prix des carburants : une baisse XXL en un mois !",
-      "excerpt": "DIMANCHE INFOGRAPHIE, suite. Et ce qu’aucun média ou presque ne chronique : la forte baisse des carburants depuis la libération des stocks…",
-      "link": "https://www.olivierdauvers.fr/2026/12/06/prix-des-carburants-une-baisse-xxl-en-un-mois/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-06T11:36:00.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
@@ -30,12 +48,12 @@
       "pinned": false
     },
     {
-      "title": "Les sénateurs ne veulent plus rembourser les Français tous les deux ans pour leurs lunettes, la mesure est votée",
-      "excerpt": "Le Sénat a voté, dans le projet de loi de financement de la sécurité sociale pour l'année 2027, des mesures relatives à la prise en charge des…",
-      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559541-rv1-lunettes-remboursement/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-06T05:55:02.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "title": "Discovery Loop lève 1,2 milliard de dollars pour décupler le rythme des découvertes scientifiques grâce à l’intelligence artificielle",
+      "excerpt": "",
+      "link": "https://www.usine-digitale.fr/intelligence-artificielle/ia-generative/discovery-loop-leve-12-milliard-de-dollars-pour-decupler-le-rythme-des-decouvertes-scientifiques-grace-a-lintelligence-artificielle.VB5WX3GWRFGRFH3ZWN4FPF4F7A.html",
+      "source": "L'Usine Digitale",
+      "pubDate": "2026-12-06T05:00:01.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -94,6 +112,15 @@
     }
   ],
   "itemsEn": [
+    {
+      "title": "Kash Retail tries in digital headsets",
+      "excerpt": "Kash Retail has added digital headsets by Quail Digital to its network of Nisa Local convenience stores",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8820/kash-retail-tries-in-digital-headsets/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
       "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
@@ -190,15 +217,6 @@
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8816/thredup-goes-live-on-tiktok-shop/",
       "source": "Retail Technology",
       "pubDate": "2026-12-02T00:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Exclusive: Kraft Heinz builds readability into pack design",
-      "excerpt": "Kraft Heinz is designing hero images and packs for every shelf from the start, Miya Knights, Retail Technology Publisher, discovers",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8814/exclusive:-kraft-heinz-builds-readability-into-pack-design/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-01T00:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     }
