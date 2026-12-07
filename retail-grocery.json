@@ -1,59 +1,68 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-07T05:17:13.480Z",
+  "publishedAt": "2026-12-07T17:55:07.928Z",
   "itemsFr": [
     {
-      "title": "« Le marché des PC IA va connaître une véritable accélération d’ici au second semestre 2027, » assure Ketan Patel, président de la division Personal Systems chez HP",
-      "excerpt": "",
-      "link": "https://www.usine-digitale.fr/hardware/constructeurs-it/hp-inc/le-marche-des-pc-ia-va-connaitre-une-veritable-acceleration-dici-au-second-semestre-2027-assure-ketan-patel-president-de-la-division-personal-systems-chez-hp.BA6RRWJAWNG45K2ZKXKFKVXKW4.html",
-      "source": "L'Usine Digitale",
-      "pubDate": "2026-12-07T05:00:01.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[ EXCLU ] DISTRI PRIX Décembre : alerte pour Leclerc…",
-      "excerpt": "Nouvelle livraison de l’indice DISTRI PRIX (A3 Distrib / Ed. Dauvers) sur la base des prix observés en drives en novembre. Ce mois-ci, le début d’une…",
-      "link": "https://www.olivierdauvers.fr/2026/12/07/exclu-distri-prix-decembre-alerte-pour-leclerc/",
+      "title": "[ EXCLU ] L’image prix des enseignes chahutée sur les réseaux en octobre",
+      "excerpt": "Nouvelle publication du baromètre exclusif de l’image prix dynamique de mes camarades de TBWA. Sur la base cette fois des conversations et…",
+      "link": "https://www.olivierdauvers.fr/2026/12/07/exclu-limage-prix-des-enseignes-chahutee-sur-les-reseaux-en-octobre/",
       "source": "Olivier Dauvers",
-      "pubDate": "2026-12-07T01:15:00.000Z",
+      "pubDate": "2026-12-07T16:13:00.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
-      "title": "WPP Media augmente encore ses prévisions de croissance du marché publicitaire... sauf en France",
-      "excerpt": "Résolument optimiste, WPP Media revoit fortement à la hausse ses prévisions mondiales. Parmi les dix principaux marchés, seuls la France et le…",
-      "link": "https://www.journaldunet.com/adtech/1559681-les-investissements-publicitaires-en-hausse-de-11-en-2026-dans-le-monde-selon-wpp-media/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-07T00:01:01.000Z",
+      "title": "Dots, Muse : Carrefour pied au plancher pour se préparer à la V2 du commerce agentique",
+      "excerpt": "La semaine dernière, ChatGPT lançait Dots en France. Aujourd’hui, Meta propose Muse dans l’Hexagone. À chaque fois, Carrefour annonce dans la foulée…",
+      "link": "https://www.olivierdauvers.fr/2026/12/07/dots-muse-carrefour-pied-au-plancher-pour-se-preparer-a-la-v2-du-commerce-agentique/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-07T15:31:08.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Carrefour devient le premier distributeur français disponible sur Muse",
+      "excerpt": "Dans un communiqué publié le 7 décembre 2026, Carrefour annonce son arrivée sur Muse, l’agent d’intelligence artificielle développé par Meta. Le…",
+      "link": "https://www.ecommercemag.fr/retail-1220/carrefour-devient-le-premier-distributeur-francais-disponible-sur-muse-61675",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-07T14:56:37.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Bonnes idées / Bonnes pratiques (122) : Prendre le contrepied des concurrents et le revendiquer (Leclerc Fécamp)",
-      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
-      "link": "https://www.olivierdauvers.fr/2026/12/06/bonnes-idees-bonnes-pratiques-122-prendre-le-contrepied-des-concurrents-et-le-revendiquer-leclerc-fecamp/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-06T18:40:37.000Z",
+      "title": "Cyberattaques : la grande distribution reste trop vulnérable aux droits d'accès",
+      "excerpt": "Des entrepôts à l'arrêt, des rayons vides, des commandes bloquées : dans le retail, une cyberattaque se voit très vite sur le terrain.",
+      "link": "https://www.journaldunet.com/cybersecurite/1559733-cyberattaques-la-grande-distribution-reste-trop-vulnerable-aux-droits-d-acces/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-07T14:31:12.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Proton VPN Plus en promotion : le budget à prévoir avant de partir travailler à l'étranger",
+      "excerpt": "Avec 70 % de réduction sur deux ans, Proton VPN Plus revient à 2,99 €/mois. Une offre à examiner avant de travailler depuis un hôtel, un café ou un…",
+      "link": "https://www.journaldunet.com/cybersecurite/vpn/1559913-proton-vpn-plus-en-promotion-le-budget-a-prevoir-avant-de-partir-travailler-a-l-etranger/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-07T14:00:03.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
-      "title": "Les banques vont être obligées de verser 120 euros en moyenne à plusieurs millions de Français dans quelques jours",
-      "excerpt": "Toutes les banques en France vont adresser un versement à l'ensemble des épargnants qui possèdent un livret d'épargne règlementé.",
-      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1559707-hf1-versement-banque-livret/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-06T06:05:03.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "title": "Marché du jouet : Cdiscount en croissance de 10 à 11 %, porté par les kidultes",
+      "excerpt": "Avec 2,4 millions de jouets vendus en 2025, en progression de 9,4 %, Cdiscount confirme la dynamique de son activité. Au premier semestre 2026, les…",
+      "link": "https://www.ecommercemag.fr/retail-1220/marche-du-jouet-cdiscount-en-croissance-de-10-a-11-porte-par-les-kidultes-61231",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-07T10:45:25.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Discovery Loop lève 1,2 milliard de dollars pour décupler le rythme des découvertes scientifiques grâce à l’intelligence artificielle",
-      "excerpt": "",
-      "link": "https://www.usine-digitale.fr/intelligence-artificielle/ia-generative/discovery-loop-leve-12-milliard-de-dollars-pour-decupler-le-rythme-des-decouvertes-scientifiques-grace-a-lintelligence-artificielle.VB5WX3GWRFGRFH3ZWN4FPF4F7A.html",
-      "source": "L'Usine Digitale",
-      "pubDate": "2026-12-06T05:00:01.000Z",
-      "category": "GRAND ANGLE",
+      "title": "SEO/GEO : Quand GOOGLE répond, que vaut encore le clic en 2027?",
+      "excerpt": "MARKETING IRL · Richard Menneveux · 07/12/2026 Les assistants IA peuvent faire entrer une marque dans la sélection d’un acheteur avant sa première…",
+      "link": "https://www.frenchweb.fr/seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027/900000095?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-07T08:01:14.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
@@ -82,36 +91,90 @@
       "pubDate": "2026-12-04T10:00:25.000Z",
       "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
-    },
-    {
-      "title": "Carrefour : comment l’IA fait entrer la promotion personnalisée dans une nouvelle dimension",
-      "excerpt": "À l’occasion du salon Tech for Retail, le 1er décembre 2026, Carrefour et Eagle Eye ont dressé le bilan de huit années de collaboration autour du…",
-      "link": "https://www.ecommercemag.fr/marketing-1221/parcours-client-2171/carrefour-comment-lia-fait-entrer-la-promotion-personnalisee-dans-une-nouvelle-dimension-61622",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-04T08:43:33.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "AIKIDO SECURITY lève 342 millions d'euros : comment Gand a vu grandir un champion européen de la cybersécurité",
-      "excerpt": "ZERO TRUST ZONE · La rédaction · 04/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Avant d’attirer le fonds souverain d’Abou Dhabi et…",
-      "link": "https://www.frenchweb.fr/aikido-security-leve-342-millions-d-euros-comment-gand-a-vu-grandir-un-champion-europeen-de-la-cybersecurite/900000092?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-04T08:41:15.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Kiabi s’implante à Cité Europe avec l’ouverture d’un magasin de 1 300 m²",
-      "excerpt": "L'enseigne de prêt-à-porter Kiabi ouvrira un nouveau magasin dans le centre commercial Cité Europe à Coquelles (62), le samedi 5 décembre. Cette…",
-      "link": "https://www.ecommercemag.fr/retail-1220/kiabi-simplante-a-cite-europe-avec-louverture-dun-magasin-de-1-300-m%c2%b2-61615",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-04T08:30:17.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
     }
   ],
   "itemsEn": [
+    {
+      "title": "All Children’s Place stores to close despite $31M bid",
+      "excerpt": "As part of the retailer’s bankruptcy, its largest shareholder has offered cash for its intellectual property, but not its operations.",
+      "link": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-07T17:09:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "FullBeauty pushes for Destination XL merger",
+      "excerpt": "The two plus-sized apparel retailers have been at odds regarding the deal. DXL will hold a special meeting regarding the matter on Dec. 21.",
+      "link": "https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-07T17:06:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "excerpt": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin…",
+      "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-07T17:00:03.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Cheerios goes from box to bottle with cereal protein shakes",
+      "excerpt": "General Mills is expanding formats for the popular brand as its protein cereal lineup generates nearly $200 million in retail sales.",
+      "link": "https://www.fooddive.com/news/General-mills-protein-cheerios-shake-wheaties/876442/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-07T16:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Ahold Delhaize USA’s top AI executive departs",
+      "excerpt": "Vipin Gopal has left the grocery company just seven months after being named chief data and AI officer.",
+      "link": "https://www.grocerydive.com/news/ahold-delhaize-adusa-AI-executive-departure-Vipin-Gopal/876534/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-07T15:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Dollar stores sharpen their edge against traditional grocers",
+      "excerpt": "Dollar Tree is seeing strong sales of consumables like snacks, while Dollar General’s CEO said shoppers are building sizable online grocery baskets.",
+      "link": "https://www.grocerydive.com/news/dollar-stores-comparable-store-sales-consumables-grocery/876436/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-07T14:55:46.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "[Podcast] Cold Chain 2026 – Evolving Under Pressure Episode 3",
+      "excerpt": "This podcast series examines the forces reshaping cold chain operations, from trade volatility and tariffs to AI adoption and supply chain resilience.",
+      "link": "https://www.fooddive.com/spons/podcast-cold-chain-2026-evolving-under-pressure-episode-3/876311/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-07T13:00:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "AI shopping assistants are grading your return policy",
+      "excerpt": "When shoppers ask AI to compare brands, the models reach for terms they can check, like return windows and restocking fees. Most retailers keep those…",
+      "link": "https://www.retailcustomerexperience.com/blogs/ai-shopping-assistants-are-grading-your-return-policy/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-07T11:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Tech outages drove Costco sales in November",
+      "excerpt": "Technical glitches during November — from airports being shutdown to banks going offline — drove consumers to stock up on emergency items and Costco…",
+      "link": "https://www.retailcustomerexperience.com/news/tech-outages-drove-costco-sales-in-november/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-07T11:00:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
     {
       "title": "Kash Retail tries in digital headsets",
       "excerpt": "Kash Retail has added digital headsets by Quail Digital to its network of Nisa Local convenience stores",
@@ -128,87 +191,6 @@
       "source": "TechCrunch",
       "pubDate": "2026-12-06T17:05:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-      "excerpt": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-      "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-05T16:15:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Ulta inks multiyear partnership with NFL",
-      "excerpt": "The tie-up, which spans product, content and experiences, comes as the beauty retailer raised full-year guidance.",
-      "link": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-04T17:22:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Will 2027 be Torrid’s year?",
-      "excerpt": "The plus retailer, pointing to improvements in an otherwise disappointing Q3 as proof its strategy is sound, says it will return to growth next year.",
-      "link": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-04T17:18:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "The Friday Checkout: Did focusing on price take air out of grocers’ Thanksgiving sales?",
-      "excerpt": "Almost all grocery formats saw fewer store visits in the days leading up to Thanksgiving than during the same period last year, data from Placer.ai…",
-      "link": "https://www.grocerydive.com/news/the-friday-checkout-thanksgiving-foot-traffic-grocery-supermarkets/876347/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-04T15:47:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Leftovers: Cheez-It merges with pretzels | Buldak spices up grocery store sushi",
-      "excerpt": "The Mars-owned brand is mashing up textures with its latest release, while Quest teams with Cinnabon on its first sweet protein chip.",
-      "link": "https://www.fooddive.com/news/cheezit-pretzel-buldak-sushi-quest-cinnabon-protein-chip/876426/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-04T15:44:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Ahold Delhaize invests in several more AI businesses",
-      "excerpt": "The grocery company’s latest investment through the W23 Global venture capital fund consists exclusively of businesses that offer back-end AI…",
-      "link": "https://www.grocerydive.com/news/ahold-delhaize-w23-global-AI-technology-investments/876412/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-04T15:37:35.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Thanksgiving holiday weekend sets consumer shopping record",
-      "excerpt": "A record-setting 219.7 million consumers shopped during the five-day Thanksgiving holiday weekend, according to the National Retail Federation's…",
-      "link": "https://www.retailcustomerexperience.com/news/thanksgiving-holiday-weekend-sets-consumer-shopping-record/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-04T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Impulse buying part of holiday shopping experience",
-      "excerpt": "Nearly half of consumers and 57% of parents shopping for holiday gifts spend more on impulse purchases and while shoppers typically have a list, they…",
-      "link": "https://www.retailcustomerexperience.com/news/impulse-buying-part-of-holiday-shopping-experience/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-04T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "How Duke’s is waking up a sleepy mayonnaise category with ‘twang’",
-      "excerpt": "The 109-year-old condiment brand is bucking flat sales in the $2.9 billion mayo category with its unique flavor, shrewd marketing and rabid fan base.",
-      "link": "https://www.fooddive.com/news/dukes-mayo-Unilever-Hellmanns/873891/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-02T15:00:00.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
