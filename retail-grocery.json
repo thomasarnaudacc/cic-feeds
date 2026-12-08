@@ -1,7 +1,88 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-08T05:55:21.883Z",
+  "publishedAt": "2026-12-08T17:28:36.222Z",
   "itemsFr": [
+    {
+      "title": "Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique",
+      "excerpt": "L’article Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique est apparu en premier sur Maddyness - Le média pour…",
+      "link": "https://www.maddyness.com/2026/12/08/livraison-en-deux-heures-comment-shopopop-defie-les-geants-mondiaux-de-la-logistique/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-08T16:00:56.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Agent IA de prospection : la précision bat le volume",
+      "excerpt": "Les agents IA promettent d'envoyer des milliers d'e-mails de prospection sans effort. C'est justement le piège : pour une petite entreprise, un seul…",
+      "link": "https://www.journaldunet.com/management/commercial/1559971-agent-ia-de-prospection-la-precision-bat-le-volume/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-08T15:16:08.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner»",
+      "excerpt": "L’article Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner» est apparu en premier sur Maddyness …",
+      "link": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-08T15:05:09.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Café, due diligence croisée, partenariat… 6 conseils des VC pour réussir une fusion-acquisition entre start-up",
+      "excerpt": "Deux investisseurs des fonds XAnge et 115K livrent leurs recommandations aux fondateurs de start-up qui souhaitent se lancer dans une opération de…",
+      "link": "https://www.journaldunet.com/start-up/1559935-cafe-due-diligence-croisee-partenariat-6-conseils-des-vc-pour-reussir-une-fusion-acquisition-entre-start-up/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-08T12:06:27.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "[ COMMERCE AGENTIQUE ] J’ai fait mumuse avec Muse : pour la bonne première impression, c’est raté…",
+      "excerpt": "Meta a lancé son agent IA Muse en France hier, avec parmi les partenaires Cdiscount, Fnac, Darty, Boulanger et Carrefour. “Partenaires”, parce qu’ils…",
+      "link": "https://www.olivierdauvers.fr/2026/12/08/commerce-agentique-jai-fait-mumuse-avec-muse-pour-la-bonne-premiere-impression-cest-rate/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-08T11:12:29.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Florent Barbu (Simmons & Simmons) : « Le Digital Fairness Act marque un tournant pour la protection des consommateurs en ligne »",
+      "excerpt": "Présenté par la Commission européenne le 11 novembre 2026, le Digital Fairness Act (DFA) entend renforcer la protection des consommateurs face aux…",
+      "link": "https://www.ecommercemag.fr/retail-1220/interview-2164/florent-barbu-simmons-simmons-le-digital-fairness-act-marque-un-tournant-pour-la-protection-des-consommateurs-en-ligne-61689",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-08T10:47:50.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Logistique : les Français veulent la traçabilité des colis sans surcoût",
+      "excerpt": "À l’approche des fêtes, 76 % des Français souhaitent connaître l’origine de leurs commandes en ligne, mais seuls 27 % acceptent de payer plus cher…",
+      "link": "https://www.ecommercemag.fr/logistique-1222/logistique-les-francais-veulent-la-tracabilite-des-colis-sans-surcout-61682",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-08T09:08:26.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "ACCOR, CARREFOUR, LEBONCOIN… Quand l’agent IA de META s’invite dans le choix du client",
+      "excerpt": "RETHINK SHOPPING · Richard Menneveux · 08/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Lancé dans l’Union européenne, Muse peut…",
+      "link": "https://www.frenchweb.fr/accor-carrefour-leboncoin-quand-l-agent-ia-de-meta-s-invite-dans-le-choix-du-client/900000100?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-08T08:55:48.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Assurance en ligne : ce que les comparateurs et le courtage digital changent pour les consommateurs",
+      "excerpt": "TOPICS INDEX · Topics Index · 08/12/2026 Comparer les contrats d'assurance depuis votre domicile est un avantage dont ont déjà profité bien des…",
+      "link": "https://www.frenchweb.fr/assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-les-consommateurs/900000098?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-08T06:00:55.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "[ EXCLU ] L’image prix des enseignes chahutée sur les réseaux en octobre",
       "excerpt": "Nouvelle publication du baromètre exclusif de l’image prix dynamique de mes camarades de TBWA. Sur la base cette fois des conversations et…",
@@ -10,90 +91,72 @@
       "pubDate": "2026-12-07T16:13:00.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
-    },
+    }
+  ],
+  "itemsEn": [
     {
-      "title": "Dots, Muse : Carrefour pied au plancher pour se préparer à la V2 du commerce agentique",
-      "excerpt": "La semaine dernière, ChatGPT lançait Dots en France. Aujourd’hui, Meta propose Muse dans l’Hexagone. À chaque fois, Carrefour annonce dans la foulée…",
-      "link": "https://www.olivierdauvers.fr/2026/12/07/dots-muse-carrefour-pied-au-plancher-pour-se-preparer-a-la-v2-du-commerce-agentique/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-07T15:31:08.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Carrefour devient le premier distributeur français disponible sur Muse",
-      "excerpt": "Dans un communiqué publié le 7 décembre 2026, Carrefour annonce son arrivée sur Muse, l’agent d’intelligence artificielle développé par Meta. Le…",
-      "link": "https://www.ecommercemag.fr/retail-1220/carrefour-devient-le-premier-distributeur-francais-disponible-sur-muse-61675",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-07T14:56:37.000Z",
+      "title": "Best Buy’s new music, collectibles shops expand experiential strategy",
+      "excerpt": "The retailer — focused on elevating experience under CEO Jason Bonfig — is growing its efforts in trading cards with a WeTheHobby partnership.",
+      "link": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-08T17:23:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Cyberattaques : la grande distribution reste trop vulnérable aux droits d'accès",
-      "excerpt": "Des entrepôts à l'arrêt, des rayons vides, des commandes bloquées : dans le retail, une cyberattaque se voit très vite sur le terrain.",
-      "link": "https://www.journaldunet.com/cybersecurite/1559733-cyberattaques-la-grande-distribution-reste-trop-vulnerable-aux-droits-d-acces/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-07T14:31:12.000Z",
+      "title": "UNFI believes it is on the cusp of returning to growth",
+      "excerpt": "The grocery distributor and retailer posted another net sales decline during its latest quarter but saw continued signs of improvement, executives…",
+      "link": "https://www.grocerydive.com/news/unfi-earnings-first-quarter-2027-grocery-wholesale-retail/876658/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-08T17:15:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Proton VPN Plus en promotion : le budget à prévoir avant de partir travailler à l'étranger",
-      "excerpt": "Avec 70 % de réduction sur deux ans, Proton VPN Plus revient à 2,99 €/mois. Une offre à examiner avant de travailler depuis un hôtel, un café ou un…",
-      "link": "https://www.journaldunet.com/cybersecurite/vpn/1559913-proton-vpn-plus-en-promotion-le-budget-a-prevoir-avant-de-partir-travailler-a-l-etranger/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-07T14:00:03.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Marché du jouet : Cdiscount en croissance de 10 à 11 %, porté par les kidultes",
-      "excerpt": "Avec 2,4 millions de jouets vendus en 2025, en progression de 9,4 %, Cdiscount confirme la dynamique de son activité. Au premier semestre 2026, les…",
-      "link": "https://www.ecommercemag.fr/retail-1220/marche-du-jouet-cdiscount-en-croissance-de-10-a-11-porte-par-les-kidultes-61231",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-07T10:45:25.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "SEO/GEO : Quand GOOGLE répond, que vaut encore le clic en 2027?",
-      "excerpt": "MARKETING IRL · Richard Menneveux · 07/12/2026 Les assistants IA peuvent faire entrer une marque dans la sélection d’un acheteur avant sa première…",
-      "link": "https://www.frenchweb.fr/seo-geo-quand-google-repond-que-vaut-encore-le-clic-en-2027/900000095?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-07T08:01:14.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann",
-      "excerpt": "L’article Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann est apparu en premier…",
-      "link": "https://www.maddyness.com/2026/12/04/presidentielle-2027-ce-quil-faut-retenir-du-debat-sur-lia-avec-le-pen-retailleau-attal-philippe-et-glucksmann/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-04T18:47:45.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
-      "excerpt": "Cybersécurité : l’État flèche 130 millions d’euros vers l’IA et annonce deux appels à projets",
-      "link": "https://www.frenchweb.fr/breaking-news/cybersecurite-l-etat-fleche-130-millions-d-euros-vers-l-ia-et-annonce-deux-appels-a-projets/f36faa49-273f-4db6-841d-962489ef7026?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-04T11:53:23.000Z",
+      "title": "Celsius taps former Mondelēz exec to oversee Alani Nu",
+      "excerpt": "The appointment rounds out the energy drink maker's new leadership structure that looks to accelerate growth for its three brands.",
+      "link": "https://www.fooddive.com/news/Celsius-energy-drinks-mondelez-mars-executive/876669/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-08T17:00:00.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
-      "title": "Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité",
-      "excerpt": "L’article Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité est apparu en premier sur Maddyness - Le média pour…",
-      "link": "https://www.maddyness.com/2026/12/04/le-potentiel-de-lia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-productivite/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-04T10:00:25.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "excerpt": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing…",
+      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-08T16:41:00.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
-    }
-  ],
-  "itemsEn": [
+    },
+    {
+      "title": "Aisles Abroad: Food retailers in the UK price-match Aldi. What could that signal for US grocers?",
+      "excerpt": "Chains including Tesco, Sainsbury’s and Co-op heavily market their “Aldi Price Match” programs, underscoring how heavily the discounter has disrupted…",
+      "link": "https://www.grocerydive.com/news/aldi-price-match-united-kingdom-affordability-inflation-grocery/876508/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-08T16:30:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "excerpt": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-08T16:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "AI agents obscure advertisers’ view into customer journey data",
+      "excerpt": "The window into sales data has been resilient, but everything between first interaction and conversion is growing murkier, the IAB found.",
+      "link": "https://www.retaildive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data/876402/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-08T14:55:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
     {
       "title": "DXL moves into AI shopping",
       "excerpt": "Cothing retailer Destination XL Group (DXL) is expanding into AI-powered shopping through Meta's AI agent Muse",
@@ -104,39 +167,12 @@
       "pinned": false
     },
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-07T23:21:34.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
-      "excerpt": "A slow fall season created excess inventory heading into the four-day shopping period, which led to incremental discounts despite an overall…",
-      "link": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-07T18:40:00.000Z",
+      "title": "Sainsbury’s renews security partnership",
+      "excerpt": "Sainsbury's has renewed its multi-year partnership with SAI Group (SAI) for its security system which uses cameras at self-checkouts to recognise…",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8822/sainsburyas-renews-security-partnership/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-08T00:00:00.000Z",
       "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
-      "title": "All Children’s Place stores to close despite $31M bid",
-      "excerpt": "As part of the retailer’s bankruptcy, its largest shareholder has offered cash for its intellectual property but not its operations.",
-      "link": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-07T17:09:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "excerpt": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin…",
-      "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-07T17:00:03.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -145,60 +181,6 @@
       "link": "https://www.fooddive.com/news/General-mills-protein-cheerios-shake-wheaties/876442/",
       "source": "Food Dive",
       "pubDate": "2026-12-07T16:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Ahold Delhaize USA’s top AI executive departs",
-      "excerpt": "Vipin Gopal has left the grocery company just nine months after being named chief data and AI officer.",
-      "link": "https://www.grocerydive.com/news/ahold-delhaize-adusa-AI-executive-departure-Vipin-Gopal/876534/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-07T15:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Dollar stores sharpen their edge against traditional grocers",
-      "excerpt": "Dollar Tree is seeing strong sales of consumables like snacks, while Dollar General’s CEO said shoppers are building sizable online grocery baskets.",
-      "link": "https://www.grocerydive.com/news/dollar-stores-comparable-store-sales-consumables-grocery/876436/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-07T14:55:46.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[Podcast] Cold Chain 2026 – Evolving Under Pressure Episode 3",
-      "excerpt": "This podcast series examines the forces reshaping cold chain operations, from trade volatility and tariffs to AI adoption and supply chain resilience.",
-      "link": "https://www.fooddive.com/spons/podcast-cold-chain-2026-evolving-under-pressure-episode-3/876311/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-07T13:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "NRS, Mercaso team up on AI-enabled tech to help independent retailers",
-      "excerpt": "National Retail Solutions and Mercaso Inc. are partnering to bring integrated retail technology, AI-enabled store operations, wholesale commerce and…",
-      "link": "https://www.retailcustomerexperience.com/news/nrs-mercaso-team-up-on-ai-enabled-tech-to-help-independent-retailers/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-07T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "AI shopping assistants are grading your return policy",
-      "excerpt": "When shoppers ask AI to compare brands, the models reach for terms they can check, like return windows and restocking fees. Most retailers keep those…",
-      "link": "https://www.retailcustomerexperience.com/blogs/ai-shopping-assistants-are-grading-your-return-policy/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-07T11:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Kash Retail tries in digital headsets",
-      "excerpt": "Kash Retail has added digital headsets by Quail Digital to its network of Nisa Local convenience stores",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8820/kash-retail-tries-in-digital-headsets/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-07T00:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     }
