@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-07T17:55:07.928Z",
+  "publishedAt": "2026-12-08T05:55:21.883Z",
   "itemsFr": [
     {
       "title": "[ EXCLU ] L’image prix des enseignes chahutée sur les réseaux en octobre",
@@ -95,8 +95,35 @@
   ],
   "itemsEn": [
     {
+      "title": "DXL moves into AI shopping",
+      "excerpt": "Cothing retailer Destination XL Group (DXL) is expanding into AI-powered shopping through Meta's AI agent Muse",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8821/dxl-moves-into-ai-shopping/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "excerpt": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-07T23:21:34.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
+      "excerpt": "A slow fall season created excess inventory heading into the four-day shopping period, which led to incremental discounts despite an overall…",
+      "link": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-07T18:40:00.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
       "title": "All Children’s Place stores to close despite $31M bid",
-      "excerpt": "As part of the retailer’s bankruptcy, its largest shareholder has offered cash for its intellectual property, but not its operations.",
+      "excerpt": "As part of the retailer’s bankruptcy, its largest shareholder has offered cash for its intellectual property but not its operations.",
       "link": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
       "source": "Retail Dive",
       "pubDate": "2026-12-07T17:09:00.000Z",
@@ -104,17 +131,8 @@
       "pinned": false
     },
     {
-      "title": "FullBeauty pushes for Destination XL merger",
-      "excerpt": "The two plus-sized apparel retailers have been at odds regarding the deal. DXL will hold a special meeting regarding the matter on Dec. 21.",
-      "link": "https://www.retaildive.com/news/fullbeauty-pushes-destination-xl-merger/876518/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-07T17:06:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
-      "excerpt": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin…",
+      "excerpt": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now the price of bitcoin…",
       "link": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
       "source": "TechCrunch",
       "pubDate": "2026-12-07T17:00:03.000Z",
@@ -132,7 +150,7 @@
     },
     {
       "title": "Ahold Delhaize USA’s top AI executive departs",
-      "excerpt": "Vipin Gopal has left the grocery company just seven months after being named chief data and AI officer.",
+      "excerpt": "Vipin Gopal has left the grocery company just nine months after being named chief data and AI officer.",
       "link": "https://www.grocerydive.com/news/ahold-delhaize-adusa-AI-executive-departure-Vipin-Gopal/876534/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-07T15:00:00.000Z",
@@ -158,6 +176,15 @@
       "pinned": false
     },
     {
+      "title": "NRS, Mercaso team up on AI-enabled tech to help independent retailers",
+      "excerpt": "National Retail Solutions and Mercaso Inc. are partnering to bring integrated retail technology, AI-enabled store operations, wholesale commerce and…",
+      "link": "https://www.retailcustomerexperience.com/news/nrs-mercaso-team-up-on-ai-enabled-tech-to-help-independent-retailers/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-07T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "AI shopping assistants are grading your return policy",
       "excerpt": "When shoppers ask AI to compare brands, the models reach for terms they can check, like return windows and restocking fees. Most retailers keep those…",
       "link": "https://www.retailcustomerexperience.com/blogs/ai-shopping-assistants-are-grading-your-return-policy/",
@@ -167,38 +194,11 @@
       "pinned": false
     },
     {
-      "title": "Tech outages drove Costco sales in November",
-      "excerpt": "Technical glitches during November — from airports being shutdown to banks going offline — drove consumers to stock up on emergency items and Costco…",
-      "link": "https://www.retailcustomerexperience.com/news/tech-outages-drove-costco-sales-in-november/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-07T11:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
       "title": "Kash Retail tries in digital headsets",
       "excerpt": "Kash Retail has added digital headsets by Quail Digital to its network of Nisa Local convenience stores",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8820/kash-retail-tries-in-digital-headsets/",
       "source": "Retail Technology",
       "pubDate": "2026-12-07T00:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-      "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "link": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-06T17:05:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "ThredUp goes live on TikTok Shop",
-      "excerpt": "Marketplace ThredUp has launched livestream shopping on TikTok Shop",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8816/thredup-goes-live-on-tiktok-shop/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-02T00:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     }
