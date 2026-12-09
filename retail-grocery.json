@@ -1,7 +1,70 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-09T03:04:08.684Z",
+  "publishedAt": "2026-12-09T19:42:58.086Z",
   "itemsFr": [
+    {
+      "title": "De l'encaissement à la banque du quotidien, les fintechs redessinent les services aux TPE-PME",
+      "excerpt": "Climat politique incertain, crédit plus cher, réforme de la facture électronique… Les dirigeants de TPE-PME abordent 2027 avec une préoccupation…",
+      "link": "https://www.journaldunet.com/fintech/1560013-de-l-encaissement-a-la-banque-du-quotidien-les-fintechs-redessinent-les-services-aux-tpe-pme/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-09T17:59:15.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "Pouvoir d'achat : posséder coûte désormais plus cher qu'utiliser",
+      "excerpt": "Face à la hausse des coûts de possession, le pouvoir d'achat se redéfinit. Les consommateurs privilégient davantage l'usage à la propriété pour mieux…",
+      "link": "https://www.journaldunet.com/retail/1559993-pouvoir-d-achat-posseder-coute-desormais-plus-cher-qu-utiliser/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-09T16:21:32.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "AI for Business : comment les entreprises passent de l’expérimentation à la transformation grâce à l’IA",
+      "excerpt": "Pourquoi certaines entreprises parviennent-elles à tirer une réelle valeur de l'intelligence artificielle quand d'autres en restent encore au stade…",
+      "link": "https://www.ecommercemag.fr/retail-1220/strategie-retail-2163/ai-for-business-comment-les-entreprises-passent-de-lexperimentation-a-la-transformation-grace-a-lia-61734",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-09T14:56:49.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "ODOO, première décacorne belge, vaut 10 milliards d’euros et garde son centre de décision en Wallonie.",
+      "excerpt": "DECODE MARKET · La rédaction · 09/12/2026 GENERAL ATLANTIC et SUMMIT PARTNERS vont racheter pour 300 millions d’euros d’actions existantes d’ODOO…",
+      "link": "https://www.frenchweb.fr/odoo-premiere-decacorne-belge-vaut-10-milliards-d-euros-et-garde-son-centre-de-decision-en-wallonie/900000108?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-09T11:46:43.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Amazon inaugure son centre d’Eure-et-Loir : 1 000 emplois prévus",
+      "excerpt": "À Illiers-Combray en Eure-et-Loir, Amazon a inauguré mardi 8 décembre son onzième centre de distribution français, en présence du ministre du Travail…",
+      "link": "https://www.ecommercemag.fr/logistique-1222/amazon-inaugure-son-centre-deure-et-loir-1-000-emplois-prevus-61720",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-09T08:00:50.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "D’EXPLISEAT à BONNA SABLA, le pari de Benjamin Saada sur le carbone recyclé",
+      "excerpt": "INDUSTRIAL SHIFT · Richard Menneveux · 09/12/2026 Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Après avoir utilisé la…",
+      "link": "https://www.frenchweb.fr/d-expliseat-a-bonna-sabla-le-pari-de-benjamin-saada-sur-le-carbone-recycle/900000104?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-09T06:32:30.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Fairmat, spécialiste du recyclage des composites de carbone, boucle sa première acquisition",
+      "excerpt": "L’article Fairmat, spécialiste du recyclage des composites de carbone, boucle sa première acquisition est apparu en premier sur Maddyness - Le média…",
+      "link": "https://www.maddyness.com/2026/12/09/fairmat-specialiste-du-recyclage-des-composites-de-carbone-boucle-sa-premiere-acquisition/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-09T05:45:50.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
     {
       "title": "Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique",
       "excerpt": "L’article Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique est apparu en premier sur Maddyness - Le média pour…",
@@ -12,75 +75,12 @@
       "pinned": false
     },
     {
-      "title": "Agent IA de prospection : la précision bat le volume",
-      "excerpt": "Les agents IA promettent d'envoyer des milliers d'e-mails de prospection sans effort. C'est justement le piège : pour une petite entreprise, un seul…",
-      "link": "https://www.journaldunet.com/management/commercial/1559971-agent-ia-de-prospection-la-precision-bat-le-volume/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-08T15:16:08.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner»",
-      "excerpt": "L’article Hugo Mercier, co-fondateur de l’agent IA Twin, engagé dans un bras de fer avec Meta : «On va gagner» est apparu en premier sur Maddyness …",
-      "link": "https://www.maddyness.com/2026/12/08/hugo-mercier-co-fondateur-de-lagent-ia-twin-engage-dans-un-bras-de-fer-avec-meta-on-va-gagner/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-08T15:05:09.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Café, due diligence croisée, partenariat… 6 conseils des VC pour réussir une fusion-acquisition entre start-up",
-      "excerpt": "Deux investisseurs des fonds XAnge et 115K livrent leurs recommandations aux fondateurs de start-up qui souhaitent se lancer dans une opération de…",
-      "link": "https://www.journaldunet.com/start-up/1559935-cafe-due-diligence-croisee-partenariat-6-conseils-des-vc-pour-reussir-une-fusion-acquisition-entre-start-up/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-08T12:06:27.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
       "title": "[ COMMERCE AGENTIQUE ] J’ai fait mumuse avec Muse : pour la bonne première impression, c’est raté…",
       "excerpt": "Meta a lancé son agent IA Muse en France hier, avec parmi les partenaires Cdiscount, Fnac, Darty, Boulanger et Carrefour. “Partenaires”, parce qu’ils…",
       "link": "https://www.olivierdauvers.fr/2026/12/08/commerce-agentique-jai-fait-mumuse-avec-muse-pour-la-bonne-premiere-impression-cest-rate/",
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-08T11:12:29.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Florent Barbu (Simmons & Simmons) : « Le Digital Fairness Act marque un tournant pour la protection des consommateurs en ligne »",
-      "excerpt": "Présenté par la Commission européenne le 11 novembre 2026, le Digital Fairness Act (DFA) entend renforcer la protection des consommateurs face aux…",
-      "link": "https://www.ecommercemag.fr/retail-1220/interview-2164/florent-barbu-simmons-simmons-le-digital-fairness-act-marque-un-tournant-pour-la-protection-des-consommateurs-en-ligne-61689",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-08T10:47:50.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Logistique : les Français veulent la traçabilité des colis sans surcoût",
-      "excerpt": "À l’approche des fêtes, 76 % des Français souhaitent connaître l’origine de leurs commandes en ligne, mais seuls 27 % acceptent de payer plus cher…",
-      "link": "https://www.ecommercemag.fr/logistique-1222/logistique-les-francais-veulent-la-tracabilite-des-colis-sans-surcout-61682",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-08T09:08:26.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "ACCOR, CARREFOUR, LEBONCOIN… Quand l’agent IA de META s’invite dans le choix du client",
-      "excerpt": "RETHINK SHOPPING · Richard Menneveux · 08/12/2026 Accès réservé — consultez les conditions sur FrenchWeb Lancé dans l’Union européenne, Muse peut…",
-      "link": "https://www.frenchweb.fr/accor-carrefour-leboncoin-quand-l-agent-ia-de-meta-s-invite-dans-le-choix-du-client/900000100?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-08T08:55:48.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Assurance en ligne : ce que les comparateurs et le courtage digital changent pour les consommateurs",
-      "excerpt": "TOPICS INDEX · Topics Index · 08/12/2026 Comparer les contrats d'assurance depuis votre domicile est un avantage dont ont déjà profité bien des…",
-      "link": "https://www.frenchweb.fr/assurance-en-ligne-ce-que-les-comparateurs-et-le-courtage-digital-changent-pour-les-consommateurs/900000098?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-08T06:00:55.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -95,48 +95,84 @@
   ],
   "itemsEn": [
     {
-      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-      "excerpt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't…",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "excerpt": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s…",
+      "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-08T23:06:51.000Z",
+      "pubDate": "2026-12-09T19:11:23.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
-      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
-      "excerpt": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
-      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "excerpt": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to…",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-08T22:54:27.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pubDate": "2026-12-09T17:50:19.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
-      "title": "DSW stumbles as consumers drag their feet",
-      "excerpt": "At the shoe retailer, a warm autumn cut into normally robust Q3 boot sales, while cautious discretionary spending undermined footwear in general.",
-      "link": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
+      "title": "J. Jill scales back store plans",
+      "excerpt": "The apparel retailer cut its full-year guidance as warm weather, fashion misses and higher returns hurt Q3 sales.",
+      "link": "https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/",
       "source": "Retail Dive",
-      "pubDate": "2026-12-08T17:32:00.000Z",
+      "pubDate": "2026-12-09T17:29:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Best Buy’s new music, collectibles shops expand experiential strategy",
-      "excerpt": "The retailer — focused on elevating experience under CEO Jason Bonfig — is growing its efforts in trading cards with a WeTheHobby partnership.",
-      "link": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/",
+      "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
+      "excerpt": "The retailer's Q3 collectibles sales grew 47% compared to last year, but its video games category declined 42%.",
+      "link": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
       "source": "Retail Dive",
-      "pubDate": "2026-12-08T17:23:00.000Z",
+      "pubDate": "2026-12-09T17:15:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "UNFI believes it is on the cusp of returning to growth",
-      "excerpt": "The grocery distributor and retailer posted another net sales decline during its latest quarter but saw continued signs of improvement, executives…",
-      "link": "https://www.grocerydive.com/news/unfi-earnings-first-quarter-2027-grocery-wholesale-retail/876658/",
+      "title": "3 big numbers that highlight Kroger’s recent performance",
+      "excerpt": "The supermarket company is pushing weaker stores to improve while also looking to technology and its pharmacy operations to spark growth.",
+      "link": "https://www.grocerydive.com/news/kroger-cost-savings-pharmacy-technology-grocery-supermarkets/876612/",
       "source": "Grocery Dive",
-      "pubDate": "2026-12-08T17:15:00.000Z",
+      "pubDate": "2026-12-09T16:17:00.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Harps bulks up Missouri presence with latest acquisition",
+      "excerpt": "The employee-owned grocer has purchased four stores from independent grocer Woods Super Markets.",
+      "link": "https://www.grocerydive.com/news/harps-food-stores-acquires-four-woods-supermarket-stores-regional-independent-acquisition/876800/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-09T15:32:44.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "Write a pet letter to Santa, Chewy.com may send you a surprise",
+      "excerpt": "Chewy.com is running a Christmas holiday marketing campaign in which pet letters to Santa can lead to helping shelter pets get adopted and a possible…",
+      "link": "https://www.retailcustomerexperience.com/news/write-a-pet-letter-to-santa-chewycom-may-send-you-a-surprise/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-09T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "How shopping trends of 2026 will impact retailers in 2027",
+      "excerpt": "Even as consumer sentiment reached record lows in 2026, the retail sector proved comparatively resilient although dining visits ebbed year-over-year…",
+      "link": "https://www.retailcustomerexperience.com/news/how-shopping-trends-of-2026-will-impact-retailers-in-2027/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-09T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Sainsbury’s renews security partnership",
+      "excerpt": "Sainsbury's has renewed its multi-year partnership with SAI Group (SAI) for its security system which uses cameras at self-checkouts to recognise…",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8822/sainsburyas-renews-security-partnership/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-09T00:00:00.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
       "pinned": false
     },
     {
@@ -149,48 +185,12 @@
       "pinned": false
     },
     {
-      "title": "Aisles Abroad: Food retailers in the UK price-match Aldi. What could that signal for US grocers?",
-      "excerpt": "Chains including Tesco, Sainsbury’s and Co-op heavily market their “Aldi Price Match” programs, underscoring how heavily the discounter has disrupted…",
-      "link": "https://www.grocerydive.com/news/aldi-price-match-united-kingdom-affordability-inflation-grocery/876508/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-08T16:30:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "A physical retail store renewal kicks off as 2027 arrives",
-      "excerpt": "As of mid-2026, the retail real estate outlook, relating to store openings, dimmed a bit as a Coresight report revealed retailers are taking a more…",
-      "link": "https://www.retailcustomerexperience.com/articles/a-physical-retail-store-renewal-kicks-off-as-2027-arrives/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-08T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Toronto bus terminal micro market lets commuters skip checkout",
-      "excerpt": "Adaria Vending Services is operating a checkout-free convenience store at Toronto's Union Station Bus Terminal. The store, Epic On The Go, uses…",
-      "link": "https://www.vendingtimes.com/news/toronto-bus-terminal-micro-market-lets-commuters-skip-checkout/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-08T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "DXL moves into AI shopping",
       "excerpt": "Cothing retailer Destination XL Group (DXL) is expanding into AI-powered shopping through Meta's AI agent Muse",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8821/dxl-moves-into-ai-shopping/",
       "source": "Retail Technology",
       "pubDate": "2026-12-08T00:00:00.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Sainsbury’s renews security partnership",
-      "excerpt": "Sainsbury's has renewed its multi-year partnership with SAI Group (SAI) for its security system which uses cameras at self-checkouts to recognise…",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8822/sainsburyas-renews-security-partnership/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-08T00:00:00.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
       "pinned": false
     },
     {
