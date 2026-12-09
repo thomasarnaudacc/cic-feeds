@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-08T17:28:36.222Z",
+  "publishedAt": "2026-12-09T03:04:08.684Z",
   "itemsFr": [
     {
       "title": "Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique",
@@ -95,6 +95,33 @@
   ],
   "itemsEn": [
     {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "excerpt": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't…",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-08T23:06:51.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "excerpt": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "link": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-08T22:54:27.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "DSW stumbles as consumers drag their feet",
+      "excerpt": "At the shoe retailer, a warm autumn cut into normally robust Q3 boot sales, while cautious discretionary spending undermined footwear in general.",
+      "link": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-08T17:32:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "Best Buy’s new music, collectibles shops expand experiential strategy",
       "excerpt": "The retailer — focused on elevating experience under CEO Jason Bonfig — is growing its efforts in trading cards with a WeTheHobby partnership.",
       "link": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685/",
@@ -122,15 +149,6 @@
       "pinned": false
     },
     {
-      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-      "excerpt": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing…",
-      "link": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-08T16:41:00.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
       "title": "Aisles Abroad: Food retailers in the UK price-match Aldi. What could that signal for US grocers?",
       "excerpt": "Chains including Tesco, Sainsbury’s and Co-op heavily market their “Aldi Price Match” programs, underscoring how heavily the discounter has disrupted…",
       "link": "https://www.grocerydive.com/news/aldi-price-match-united-kingdom-affordability-inflation-grocery/876508/",
@@ -140,21 +158,21 @@
       "pinned": false
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "excerpt": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-08T16:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "title": "A physical retail store renewal kicks off as 2027 arrives",
+      "excerpt": "As of mid-2026, the retail real estate outlook, relating to store openings, dimmed a bit as a Coresight report revealed retailers are taking a more…",
+      "link": "https://www.retailcustomerexperience.com/articles/a-physical-retail-store-renewal-kicks-off-as-2027-arrives/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-08T11:00:00.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "AI agents obscure advertisers’ view into customer journey data",
-      "excerpt": "The window into sales data has been resilient, but everything between first interaction and conversion is growing murkier, the IAB found.",
-      "link": "https://www.retaildive.com/news/ai-agents-obscure-advertisers-view-into-customer-journey-data/876402/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-08T14:55:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "title": "Toronto bus terminal micro market lets commuters skip checkout",
+      "excerpt": "Adaria Vending Services is operating a checkout-free convenience store at Toronto's Union Station Bus Terminal. The store, Epic On The Go, uses…",
+      "link": "https://www.vendingtimes.com/news/toronto-bus-terminal-micro-market-lets-commuters-skip-checkout/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-08T11:00:00.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
