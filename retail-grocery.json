@@ -1,22 +1,49 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-09T19:42:58.086Z",
+  "publishedAt": "2026-12-10T09:07:54.841Z",
   "itemsFr": [
     {
-      "title": "De l'encaissement à la banque du quotidien, les fintechs redessinent les services aux TPE-PME",
-      "excerpt": "Climat politique incertain, crédit plus cher, réforme de la facture électronique… Les dirigeants de TPE-PME abordent 2027 avec une préoccupation…",
-      "link": "https://www.journaldunet.com/fintech/1560013-de-l-encaissement-a-la-banque-du-quotidien-les-fintechs-redessinent-les-services-aux-tpe-pme/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-09T17:59:15.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
+      "title": "TikTok pèse 4,1 milliards d’euros et 40 000 emplois en France",
+      "excerpt": "Selon une étude du cabinet PF Global commandée par la plateforme, l’activité liée à TikTok a soutenu 40 000 emplois en France l’an dernier. Les…",
+      "link": "https://www.ecommercemag.fr/marketing-1221/reseaux-sociaux-2172/tiktok-pese-41-milliards-deuros-et-40-000-emplois-en-france-61743",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-10T08:00:59.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Pouvoir d'achat : posséder coûte désormais plus cher qu'utiliser",
-      "excerpt": "Face à la hausse des coûts de possession, le pouvoir d'achat se redéfinit. Les consommateurs privilégient davantage l'usage à la propriété pour mieux…",
-      "link": "https://www.journaldunet.com/retail/1559993-pouvoir-d-achat-posseder-coute-desormais-plus-cher-qu-utiliser/",
+      "title": "Know Your Agent : qui autorise un agent IA à engager une entreprise ?",
+      "excerpt": "L’article Know Your Agent : qui autorise un agent IA à engager une entreprise ? est apparu en premier sur Maddyness - Le média pour comprendre…",
+      "link": "https://www.maddyness.com/2026/12/10/know-your-agent-qui-autorise-un-agent-ia-a-engager-une-entreprise/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-10T08:00:52.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Les annonceurs des PME et ETI adoptent massivement l'IA dans leurs campagnes",
+      "excerpt": "Quasiment tout y passe, de la définition du plan média à l'optimisation, selon ce premier baromètre publié par Stelleo avec Antvoice et le CPA.",
+      "link": "https://www.journaldunet.com/adtech/1560067-les-annonceurs-des-pme-et-eti-adoptent-massivement-l-ia-agentique-dans-leurs-campagnes/",
       "source": "Journal du Net",
-      "pubDate": "2026-12-09T16:21:32.000Z",
+      "pubDate": "2026-12-10T06:18:18.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Toutes les pensions de retraite augmentent en 2027 : voici ce que verseront les caisses de retraite à partir du 1er janvier",
+      "excerpt": "Les 17,9 millions de retraités en France vont toucher des pensions de retraite plus élevées en 2027. Les différentes caisses de retraite vont adapter…",
+      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560009-hf1-augmentation-pension-caisse-retraite/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-10T06:17:45.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027",
+      "excerpt": "AI FIRST · Richard Menneveux · 10/12/2026 Accès réservé — consultez les conditions sur FrenchWeb L’intelligence artificielle entre dans une nouvelle…",
+      "link": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-10T06:14:59.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -39,39 +66,12 @@
       "pinned": false
     },
     {
-      "title": "Amazon inaugure son centre d’Eure-et-Loir : 1 000 emplois prévus",
-      "excerpt": "À Illiers-Combray en Eure-et-Loir, Amazon a inauguré mardi 8 décembre son onzième centre de distribution français, en présence du ministre du Travail…",
-      "link": "https://www.ecommercemag.fr/logistique-1222/amazon-inaugure-son-centre-deure-et-loir-1-000-emplois-prevus-61720",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-09T08:00:50.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "D’EXPLISEAT à BONNA SABLA, le pari de Benjamin Saada sur le carbone recyclé",
-      "excerpt": "INDUSTRIAL SHIFT · Richard Menneveux · 09/12/2026 Crédit : FRENCHWEB.FR Accès réservé — consultez les conditions sur FrenchWeb Après avoir utilisé la…",
-      "link": "https://www.frenchweb.fr/d-expliseat-a-bonna-sabla-le-pari-de-benjamin-saada-sur-le-carbone-recycle/900000104?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-09T06:32:30.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
       "title": "Fairmat, spécialiste du recyclage des composites de carbone, boucle sa première acquisition",
       "excerpt": "L’article Fairmat, spécialiste du recyclage des composites de carbone, boucle sa première acquisition est apparu en premier sur Maddyness - Le média…",
       "link": "https://www.maddyness.com/2026/12/09/fairmat-specialiste-du-recyclage-des-composites-de-carbone-boucle-sa-premiere-acquisition/",
       "source": "Maddyness",
       "pubDate": "2026-12-09T05:45:50.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique",
-      "excerpt": "L’article Livraison en deux heures : comment Shopopop défie les géants mondiaux de la logistique est apparu en premier sur Maddyness - Le média pour…",
-      "link": "https://www.maddyness.com/2026/12/08/livraison-en-deux-heures-comment-shopopop-defie-les-geants-mondiaux-de-la-logistique/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-08T16:00:56.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -95,21 +95,30 @@
   ],
   "itemsEn": [
     {
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "excerpt": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s…",
-      "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud…",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-09T19:11:23.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pubDate": "2026-12-10T00:38:14.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "excerpt": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to…",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "title": "Sam Turner & Sons finds perfect tech mix to grow",
+      "excerpt": "UK agricultural retailer Sam Turner & Sons has added AI-driven forecasting and automated replenishment by partnering with AGR and Orderwise",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8823/sam-turner--sons-finds-perfect-tech-mix-to-grow/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-10T00:00:00.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-09T17:50:19.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pubDate": "2026-12-09T21:17:22.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -182,15 +191,6 @@
       "source": "Food Dive",
       "pubDate": "2026-12-08T17:00:00.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "DXL moves into AI shopping",
-      "excerpt": "Cothing retailer Destination XL Group (DXL) is expanding into AI-powered shopping through Meta's AI agent Muse",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8821/dxl-moves-into-ai-shopping/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-08T00:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
