@@ -1,7 +1,34 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-10T09:07:54.841Z",
+  "publishedAt": "2026-12-11T04:59:47.282Z",
   "itemsFr": [
+    {
+      "title": "Cybersécurité 2027 : l'année où les agents IA deviennent des collaborateurs",
+      "excerpt": "En 2027, les agents IA auront des accès, des droits et des failles, comme pour les humains. Seuls ceux qui maîtrisent les fondamentaux : identités…",
+      "link": "https://www.journaldunet.com/cybersecurite/1560109-cybersecurite-2027-l-annee-ou-les-agents-ia-deviennent-des-collaborateurs/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-10T16:47:58.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "Députés et sénateurs s'accordent pour pérenniser les titres-restaurants en supermarché",
+      "excerpt": "L'usage des titres-restaurants pour l'achat de produits alimentaires en supermarché va être pérennisé, avec des plafonds différenciés entre…",
+      "link": "https://www.journaldunet.com/business/action-publique/1560123-deputes-et-senateurs-s-accordent-pour-perenniser-les-titres-restaurants-en-supermarche/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-10T14:05:48.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "AI for Business : ADALTRA, DT Master Carbon et Greentech misent sur les agents IA",
+      "excerpt": "Comment transformer l'intérêt des collaborateurs pour l'intelligence artificielle en véritables leviers de performance ? Lors de la deuxième table…",
+      "link": "https://www.ecommercemag.fr/retail-1220/strategie-retail-2163/ai-for-business-adaltra-dt-master-carbon-et-greentech-misent-sur-les-agents-ia-61750",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-10T12:43:57.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
     {
       "title": "TikTok pèse 4,1 milliards d’euros et 40 000 emplois en France",
       "excerpt": "Selon une étude du cabinet PF Global commandée par la plateforme, l’activité liée à TikTok a soutenu 40 000 emplois en France l’an dernier. Les…",
@@ -21,39 +48,12 @@
       "pinned": false
     },
     {
-      "title": "Les annonceurs des PME et ETI adoptent massivement l'IA dans leurs campagnes",
-      "excerpt": "Quasiment tout y passe, de la définition du plan média à l'optimisation, selon ce premier baromètre publié par Stelleo avec Antvoice et le CPA.",
-      "link": "https://www.journaldunet.com/adtech/1560067-les-annonceurs-des-pme-et-eti-adoptent-massivement-l-ia-agentique-dans-leurs-campagnes/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-10T06:18:18.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Toutes les pensions de retraite augmentent en 2027 : voici ce que verseront les caisses de retraite à partir du 1er janvier",
-      "excerpt": "Les 17,9 millions de retraités en France vont toucher des pensions de retraite plus élevées en 2027. Les différentes caisses de retraite vont adapter…",
-      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560009-hf1-augmentation-pension-caisse-retraite/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-10T06:17:45.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
       "title": "AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027",
-      "excerpt": "AI FIRST · Richard Menneveux · 10/12/2026 Accès réservé — consultez les conditions sur FrenchWeb L’intelligence artificielle entre dans une nouvelle…",
+      "excerpt": "AI FIRST · Richard Menneveux · 10/12/2026 L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe. Après les…",
       "link": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
       "source": "FrenchWeb",
       "pubDate": "2026-12-10T06:14:59.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "AI for Business : comment les entreprises passent de l’expérimentation à la transformation grâce à l’IA",
-      "excerpt": "Pourquoi certaines entreprises parviennent-elles à tirer une réelle valeur de l'intelligence artificielle quand d'autres en restent encore au stade…",
-      "link": "https://www.ecommercemag.fr/retail-1220/strategie-retail-2163/ai-for-business-comment-les-entreprises-passent-de-lexperimentation-a-la-transformation-grace-a-lia-61734",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-09T14:56:49.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
     },
     {
@@ -63,15 +63,6 @@
       "source": "FrenchWeb",
       "pubDate": "2026-12-09T11:46:43.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Fairmat, spécialiste du recyclage des composites de carbone, boucle sa première acquisition",
-      "excerpt": "L’article Fairmat, spécialiste du recyclage des composites de carbone, boucle sa première acquisition est apparu en premier sur Maddyness - Le média…",
-      "link": "https://www.maddyness.com/2026/12/09/fairmat-specialiste-du-recyclage-des-composites-de-carbone-boucle-sa-premiere-acquisition/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-09T05:45:50.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
@@ -95,12 +86,93 @@
   ],
   "itemsEn": [
     {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "excerpt": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud…",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "excerpt": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came…",
+      "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-10T00:38:14.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pubDate": "2026-12-11T00:55:42.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Amazon expands grocery deliveries",
+      "excerpt": "Amazon now offers fresh groceries with same-day delivery to more than 3,000 cities and towns across the US",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8824/amazon-expands-grocery-deliveries/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "excerpt": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+      "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-10T21:09:39.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "Meta Lab opens Mall of America experience",
+      "excerpt": "The boutique kiosk features Meta’s full lineup of AI glasses, and adds to the tech company’s retail presence.",
+      "link": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-10T18:03:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Lowe’s to sell appliances on Walmart’s marketplace",
+      "excerpt": "The move is part of what the home improvement retailer calls “fulfillment as a service,” which executives believe can provide an additional revenue…",
+      "link": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-10T17:29:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Kroger looks to sharpen its image as a meal destination",
+      "excerpt": "A new app feature that helps shoppers find the right dish is one of several steps the supermarket chain is taking to boost sales of prepared foods.",
+      "link": "https://www.grocerydive.com/news/kroger-app-meals-hub-convenience-grocery-supermarkets/876909/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-10T15:10:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "PepsiCo overhauls US leadership, pauses supply chain transformation",
+      "excerpt": "The Gatorade and Sun Chips maker is prioritizing “faster growth,” according to an internal letter, as it struggles to turn around sales.",
+      "link": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-10T15:00:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Amazon’s key e-grocery developments of 2026",
+      "excerpt": "The company started the year by shuttering its Amazon Fresh and Go chains, paving the way for exponential e-commerce grocery growth.",
+      "link": "https://www.grocerydive.com/news/amazons-key-egrocery-ecommerce-developments-of-2026/876579/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-10T14:29:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Fed rate hike will impact retailer tech advancements, store footprint plans",
+      "excerpt": "The Federal Reserve's quarter-point rate hike on Wednesday has ramifications for the retail industry and will clearly have an impact on physical…",
+      "link": "https://www.retailcustomerexperience.com/news/fed-rate-hike-will-impact-retailer-tech-advancements-store-footprint-plans/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-10T12:59:52.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Analysis: Fed signals tougher 2027 for borrowers, deals",
+      "excerpt": "The Federal Reserve's quarter-point rate increase Wednesday was fully expected. What markets must absorb is the outlook that came with it. The Fed…",
+      "link": "https://www.retailcustomerexperience.com/articles/analysis-fed-signals-tougher-2027-for-borrowers-deals/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-10T12:20:30.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -113,93 +185,12 @@
       "pinned": false
     },
     {
-      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
-      "excerpt": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-09T21:17:22.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "J. Jill scales back store plans",
-      "excerpt": "The apparel retailer cut its full-year guidance as warm weather, fashion misses and higher returns hurt Q3 sales.",
-      "link": "https://www.retaildive.com/news/jjill-scales-back-store-opening-plans-q3-earnings/876801/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-09T17:29:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "GameStop retreats on bitcoin portfolio, video games sales drop",
-      "excerpt": "The retailer's Q3 collectibles sales grew 47% compared to last year, but its video games category declined 42%.",
-      "link": "https://www.retaildive.com/news/gamestop-retreats-bitcoin-video-games-sales-drop/876829/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-09T17:15:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "3 big numbers that highlight Kroger’s recent performance",
-      "excerpt": "The supermarket company is pushing weaker stores to improve while also looking to technology and its pharmacy operations to spark growth.",
-      "link": "https://www.grocerydive.com/news/kroger-cost-savings-pharmacy-technology-grocery-supermarkets/876612/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-09T16:17:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Harps bulks up Missouri presence with latest acquisition",
-      "excerpt": "The employee-owned grocer has purchased four stores from independent grocer Woods Super Markets.",
-      "link": "https://www.grocerydive.com/news/harps-food-stores-acquires-four-woods-supermarket-stores-regional-independent-acquisition/876800/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-09T15:32:44.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "Write a pet letter to Santa, Chewy.com may send you a surprise",
-      "excerpt": "Chewy.com is running a Christmas holiday marketing campaign in which pet letters to Santa can lead to helping shelter pets get adopted and a possible…",
-      "link": "https://www.retailcustomerexperience.com/news/write-a-pet-letter-to-santa-chewycom-may-send-you-a-surprise/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-09T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "How shopping trends of 2026 will impact retailers in 2027",
-      "excerpt": "Even as consumer sentiment reached record lows in 2026, the retail sector proved comparatively resilient although dining visits ebbed year-over-year…",
-      "link": "https://www.retailcustomerexperience.com/news/how-shopping-trends-of-2026-will-impact-retailers-in-2027/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-09T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Sainsbury’s renews security partnership",
-      "excerpt": "Sainsbury's has renewed its multi-year partnership with SAI Group (SAI) for its security system which uses cameras at self-checkouts to recognise…",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8822/sainsburyas-renews-security-partnership/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-09T00:00:00.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
       "title": "Celsius taps former Mondelēz exec to oversee Alani Nu",
-      "excerpt": "The appointment rounds out the energy drink maker's new leadership structure that looks to accelerate growth for its three brands.",
+      "excerpt": "The appointment rounds out the energy drink maker’s new leadership structure aimed at accelerating growth of its three brands.",
       "link": "https://www.fooddive.com/news/Celsius-energy-drinks-mondelez-mars-executive/876669/",
       "source": "Food Dive",
       "pubDate": "2026-12-08T17:00:00.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Cheerios goes from box to bottle with cereal protein shakes",
-      "excerpt": "General Mills is expanding formats for the popular brand as its protein cereal lineup generates nearly $200 million in retail sales.",
-      "link": "https://www.fooddive.com/news/General-mills-protein-cheerios-shake-wheaties/876442/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-07T16:00:00.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     }
   ]
