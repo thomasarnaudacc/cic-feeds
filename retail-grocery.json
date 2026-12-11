@@ -1,22 +1,58 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-11T04:59:47.282Z",
+  "publishedAt": "2026-12-11T22:40:47.021Z",
   "itemsFr": [
     {
-      "title": "Cybersécurité 2027 : l'année où les agents IA deviennent des collaborateurs",
-      "excerpt": "En 2027, les agents IA auront des accès, des droits et des failles, comme pour les humains. Seuls ceux qui maîtrisent les fondamentaux : identités…",
-      "link": "https://www.journaldunet.com/cybersecurite/1560109-cybersecurite-2027-l-annee-ou-les-agents-ia-deviennent-des-collaborateurs/",
+      "title": "Ce qui fait vraiment le prix d'une assurance emprunteur",
+      "excerpt": "Âge, santé, métier, garanties et mode de calcul font varier le prix de l'assurance emprunteur. Voici les critères à connaître pour comparer et…",
+      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560315-ce-qui-fait-vraiment-le-prix-d-une-assurance-emprunteur/",
       "source": "Journal du Net",
-      "pubDate": "2026-12-10T16:47:58.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "pubDate": "2026-12-11T16:01:28.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
-      "title": "Députés et sénateurs s'accordent pour pérenniser les titres-restaurants en supermarché",
-      "excerpt": "L'usage des titres-restaurants pour l'achat de produits alimentaires en supermarché va être pérennisé, avec des plafonds différenciés entre…",
-      "link": "https://www.journaldunet.com/business/action-publique/1560123-deputes-et-senateurs-s-accordent-pour-perenniser-les-titres-restaurants-en-supermarche/",
+      "title": "\"Leboncoin doit devenir la plateforme préférée des agents IA\"",
+      "excerpt": "Leboncoin est désormais accessible depuis Dots, l'assistant personnel d'OpenAI, et Muse, celui de Meta. Benjamin Retourné, son chief product officer…",
+      "link": "https://www.journaldunet.com/intelligence-artificielle/1560199-nous-voulons-que-leboncoin-devienne-la-plateforme-preferee-des-agents-ia/",
       "source": "Journal du Net",
-      "pubDate": "2026-12-10T14:05:48.000Z",
+      "pubDate": "2026-12-11T14:52:08.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "La MINUTE RETAIL : ce p’tit vent de transparence qui souffle sur la conso…",
+      "excerpt": "À la une cette semaine : le courrier d’Alexandre Bompard à ses fournisseurs les informant de la décision de Carrefour d’afficher leur note Yuka sur…",
+      "link": "https://www.olivierdauvers.fr/2026/12/11/la-minute-retail-ce-ptit-vent-de-transparence-qui-souffle-sur-la-conso/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-11T13:53:36.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "[ EXCLU ] Leclerc veut racheter 24 magasins Gifi",
+      "excerpt": "Leclerc fait son marché chez Gifi : 20 adhérents ont saisi l’Autorité de la concurrence pour déposer des projets de rachat visant 24 magasins. La…",
+      "link": "https://www.olivierdauvers.fr/2026/12/11/leclerc-veut-racheter-24-magasins-gifi/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-11T09:38:35.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Sonia Mamin : « Le pouvoir se déplace en partie vers ceux qui contrôlent l’accès au client »",
+      "excerpt": "Du 9 au 11 mars 2027, One to One Retail E-Commerce réunira à Monaco les décideurs du secteur autour d’un fil rouge : « Pouvoirs ». À l’heure où…",
+      "link": "https://www.ecommercemag.fr/retail-1220/sonia-mamin-le-pouvoir-se-deplace-en-partie-vers-ceux-qui-controlent-lacces-au-client-61767",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-11T09:03:26.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
+      "excerpt": "TOPICS INDEX · Topics Index · 11/12/2026 Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement…",
+      "link": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-11T06:17:17.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -27,15 +63,6 @@
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-10T12:43:57.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "TikTok pèse 4,1 milliards d’euros et 40 000 emplois en France",
-      "excerpt": "Selon une étude du cabinet PF Global commandée par la plateforme, l’activité liée à TikTok a soutenu 40 000 emplois en France l’an dernier. Les…",
-      "link": "https://www.ecommercemag.fr/marketing-1221/reseaux-sociaux-2172/tiktok-pese-41-milliards-deuros-et-40-000-emplois-en-france-61743",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-10T08:00:59.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -55,39 +82,66 @@
       "pubDate": "2026-12-10T06:14:59.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
-    },
-    {
-      "title": "ODOO, première décacorne belge, vaut 10 milliards d’euros et garde son centre de décision en Wallonie.",
-      "excerpt": "DECODE MARKET · La rédaction · 09/12/2026 GENERAL ATLANTIC et SUMMIT PARTNERS vont racheter pour 300 millions d’euros d’actions existantes d’ODOO…",
-      "link": "https://www.frenchweb.fr/odoo-premiere-decacorne-belge-vaut-10-milliards-d-euros-et-garde-son-centre-de-decision-en-wallonie/900000108?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-09T11:46:43.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[ COMMERCE AGENTIQUE ] J’ai fait mumuse avec Muse : pour la bonne première impression, c’est raté…",
-      "excerpt": "Meta a lancé son agent IA Muse en France hier, avec parmi les partenaires Cdiscount, Fnac, Darty, Boulanger et Carrefour. “Partenaires”, parce qu’ils…",
-      "link": "https://www.olivierdauvers.fr/2026/12/08/commerce-agentique-jai-fait-mumuse-avec-muse-pour-la-bonne-premiere-impression-cest-rate/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-08T11:12:29.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "[ EXCLU ] L’image prix des enseignes chahutée sur les réseaux en octobre",
-      "excerpt": "Nouvelle publication du baromètre exclusif de l’image prix dynamique de mes camarades de TBWA. Sur la base cette fois des conversations et…",
-      "link": "https://www.olivierdauvers.fr/2026/12/07/exclu-limage-prix-des-enseignes-chahutee-sur-les-reseaux-en-octobre/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-07T16:13:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
     }
   ],
   "itemsEn": [
     {
+      "title": "Beauty, apparel set to win with last-minute holiday shoppers",
+      "excerpt": "Consumers feeling economic pressures may give these categories a boost in the final weeks of seasonal shopping, according to a new report.",
+      "link": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-11T17:04:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "RH blames low demand on housing market. Analysts are skeptical.",
+      "excerpt": "The luxury home furnishings company reported a Q3 earnings miss and lowered guidance more than expected by industry experts.",
+      "link": "https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-11T16:53:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Mars inks California solar deal to cut supply chain emissions",
+      "excerpt": "The Snickers maker is backing two solar projects through an agreement with renewable energy developer Terra-Gen.",
+      "link": "https://www.fooddive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876483/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-11T15:36:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Lululemon takes shoes off the shelf",
+      "excerpt": "Athleisure retailer Lululemon is taking footwear off its shelves by the first half of 2027 and the merchandising shift also will include layoffs…",
+      "link": "https://www.retailcustomerexperience.com/news/lululemon-takes-shoes-off-the-shelf/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-11T11:00:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "National Retail Solutions, partners host networking lunch for independent retailers",
+      "excerpt": "National Retail Solutions hosted a networking luncheon for independent retailers and business owners earlier this month at La Casa del Mofongo in New…",
+      "link": "https://www.retailcustomerexperience.com/news/national-retail-solutions-partners-host-networking-lunch-for-independent-retailers/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-11T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-11T07:41:20.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
       "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "excerpt": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came…",
+      "excerpt": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that…",
       "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "source": "TechCrunch",
       "pubDate": "2026-12-11T00:55:42.000Z",
@@ -100,33 +154,6 @@
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8824/amazon-expands-grocery-deliveries/",
       "source": "Retail Technology",
       "pubDate": "2026-12-11T00:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-      "excerpt": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
-      "link": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-10T21:09:39.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "Meta Lab opens Mall of America experience",
-      "excerpt": "The boutique kiosk features Meta’s full lineup of AI glasses, and adds to the tech company’s retail presence.",
-      "link": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-10T18:03:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Lowe’s to sell appliances on Walmart’s marketplace",
-      "excerpt": "The move is part of what the home improvement retailer calls “fulfillment as a service,” which executives believe can provide an additional revenue…",
-      "link": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-10T17:29:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -158,39 +185,12 @@
       "pinned": false
     },
     {
-      "title": "Fed rate hike will impact retailer tech advancements, store footprint plans",
-      "excerpt": "The Federal Reserve's quarter-point rate hike on Wednesday has ramifications for the retail industry and will clearly have an impact on physical…",
-      "link": "https://www.retailcustomerexperience.com/news/fed-rate-hike-will-impact-retailer-tech-advancements-store-footprint-plans/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-10T12:59:52.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Analysis: Fed signals tougher 2027 for borrowers, deals",
-      "excerpt": "The Federal Reserve's quarter-point rate increase Wednesday was fully expected. What markets must absorb is the outlook that came with it. The Fed…",
-      "link": "https://www.retailcustomerexperience.com/articles/analysis-fed-signals-tougher-2027-for-borrowers-deals/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-10T12:20:30.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "Sam Turner & Sons finds perfect tech mix to grow",
       "excerpt": "UK agricultural retailer Sam Turner & Sons has added AI-driven forecasting and automated replenishment by partnering with AGR and Orderwise",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8823/sam-turner--sons-finds-perfect-tech-mix-to-grow/",
       "source": "Retail Technology",
       "pubDate": "2026-12-10T00:00:00.000Z",
       "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
-      "title": "Celsius taps former Mondelēz exec to oversee Alani Nu",
-      "excerpt": "The appointment rounds out the energy drink maker’s new leadership structure aimed at accelerating growth of its three brands.",
-      "link": "https://www.fooddive.com/news/Celsius-energy-drinks-mondelez-mars-executive/876669/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-08T17:00:00.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     }
   ]
