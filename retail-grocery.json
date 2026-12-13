@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-13T05:46:27.239Z",
+  "publishedAt": "2026-12-13T20:38:19.116Z",
   "itemsFr": [
+    {
+      "title": "Pourquoi les ventes de sapins de Noël reculent ? Parce que les prix augmentent (trop) !",
+      "excerpt": "Année après année, les ventes de sapins de Noël reculent. L’explication est à chercher dans les prix. Il en coûte de plus en plus cher de s’offrir un…",
+      "link": "https://www.olivierdauvers.fr/2026/12/13/pourquoi-les-ventes-de-sapins-de-noel-reculent-parce-que-les-prix-augmentent-trop/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-13T06:39:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "SAMEDI CONSO : mon carnet (retail mais pas que…) de la semaine",
       "excerpt": "« SAMEDI CONSO », la semaine retail (mais pas que) passée en revue. Comme toujours en totale liberté. Et tant pis si ça pique ! Âmes (trop) sensibles…",
@@ -27,15 +36,6 @@
       "source": "Journal du Net",
       "pubDate": "2026-12-11T14:52:08.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "La MINUTE RETAIL : ce p’tit vent de transparence qui souffle sur la conso…",
-      "excerpt": "À la une cette semaine : le courrier d’Alexandre Bompard à ses fournisseurs les informant de la décision de Carrefour d’afficher leur note Yuka sur…",
-      "link": "https://www.olivierdauvers.fr/2026/12/11/la-minute-retail-ce-ptit-vent-de-transparence-qui-souffle-sur-la-conso/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-11T13:53:36.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -131,12 +131,12 @@
       "pinned": false
     },
     {
-      "title": "Lululemon takes shoes off the shelf",
-      "excerpt": "Athleisure retailer Lululemon is taking footwear off its shelves by the first half of 2027 and the merchandising shift also will include layoffs…",
-      "link": "https://www.retailcustomerexperience.com/news/lululemon-takes-shoes-off-the-shelf/",
+      "title": "National Retail Solutions, partners host networking lunch for independent retailers",
+      "excerpt": "National Retail Solutions hosted a networking luncheon for independent retailers and business owners earlier this month at La Casa del Mofongo in New…",
+      "link": "https://www.retailcustomerexperience.com/news/national-retail-solutions-partners-host-networking-lunch-for-independent-retailers/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-11T11:00:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
