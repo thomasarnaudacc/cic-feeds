@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-12T13:00:21.790Z",
+  "publishedAt": "2026-12-13T05:46:27.239Z",
   "itemsFr": [
     {
       "title": "SAMEDI CONSO : mon carnet (retail mais pas que…) de la semaine",
@@ -86,12 +86,21 @@
   ],
   "itemsEn": [
     {
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "excerpt": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
+      "excerpt": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
+      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-12T00:11:21.000Z",
+      "pubDate": "2026-12-12T18:06:17.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures…",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-12T18:00:00.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
     },
     {
@@ -122,30 +131,21 @@
       "pinned": false
     },
     {
+      "title": "Lululemon takes shoes off the shelf",
+      "excerpt": "Athleisure retailer Lululemon is taking footwear off its shelves by the first half of 2027 and the merchandising shift also will include layoffs…",
+      "link": "https://www.retailcustomerexperience.com/news/lululemon-takes-shoes-off-the-shelf/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-11T11:00:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
       "title": "Giga debuts AI shopping agent for retailers",
       "excerpt": "Giga, an AI agent provider, has introduced Envoy, an AI shopping agent for retailers, brands and marketplaces. \"Every retailer is going to have a…",
       "link": "https://www.retailcustomerexperience.com/news/giga-debuts-ai-shopping-agent-for-retailers/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-11T11:00:00.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "National Retail Solutions, partners host networking lunch for independent retailers",
-      "excerpt": "National Retail Solutions hosted a networking luncheon for independent retailers and business owners earlier this month at La Casa del Mofongo in New…",
-      "link": "https://www.retailcustomerexperience.com/news/national-retail-solutions-partners-host-networking-lunch-for-independent-retailers/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-11T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "excerpt": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-11T07:41:20.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
