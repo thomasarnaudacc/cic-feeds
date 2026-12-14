@@ -1,7 +1,43 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-13T20:38:19.116Z",
+  "publishedAt": "2026-12-14T09:16:13.819Z",
   "itemsFr": [
+    {
+      "title": "Le patron d'Anthropic affirme que personne ne comprend le fonctionnement des modèles d'IA",
+      "excerpt": "Le dirigeant d'Anthropic met en garde contre l'opacité et l'imprévisibilité des modèles d'intelligence artificielle, soulignant les risques…",
+      "link": "https://www.journaldunet.com/business/1560355-dario-amodei-affirme-que-le-secteur-ne-comprend-pas-le-fonctionnement-des-modeles-d-ia/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-14T09:03:05.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Régis Pennel (Galeries Lafayette) : “Nous avons profondément modifié la manière dont les pages sont délivrées”",
+      "excerpt": "Face à la montée des moteurs génératifs, l'e-commerce ajuste ses méthodes sans céder à la panique. Régis Pennel, Directeur e-commerce des Galeries…",
+      "link": "https://www.ecommercemag.fr/retail-1220/regis-pennel-galeries-lafayette-nous-avons-profondement-modifie-la-maniere-dont-les-pages-sont-delivrees-61696",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-14T08:15:45.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Les parents et grands-parent peuvent profiter de Noël pour donner de l'argent à leurs héritiers sans être soumis à l'impôt sur les successions",
+      "excerpt": "Les contribuables peuvent ne pas payer de droits de donation sur les sommes qu'ils verseront à leurs héritiers pendant les fêtes de Noël. Ces dons…",
+      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560311-hf1-donation-noel-heritage/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-14T06:05:02.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "[ RETAIL INSIDE ] La première visite photos de Gus&Mia, le nouveau concept de restauration de Carrefour…",
+      "excerpt": "Nouvelle tentative de Carrefour sur le marché (prometteur) du snacking, après Carrefour Bon App (revoir ici) il y a 10 ans et non déployé depuis…",
+      "link": "https://www.olivierdauvers.fr/2026/12/14/retail-inside-la-premiere-visite-photos-de-gusmia-le-nouveau-concept-de-restauration-de-carrefour/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-14T05:53:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Pourquoi les ventes de sapins de Noël reculent ? Parce que les prix augmentent (trop) !",
       "excerpt": "Année après année, les ventes de sapins de Noël reculent. L’explication est à chercher dans les prix. Il en coûte de plus en plus cher de s’offrir un…",
@@ -9,33 +45,6 @@
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-13T06:39:00.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "SAMEDI CONSO : mon carnet (retail mais pas que…) de la semaine",
-      "excerpt": "« SAMEDI CONSO », la semaine retail (mais pas que) passée en revue. Comme toujours en totale liberté. Et tant pis si ça pique ! Âmes (trop) sensibles…",
-      "link": "https://www.olivierdauvers.fr/2026/12/12/samedi-conso-mon-carnet-retail-mais-pas-que-de-la-semaine-392/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-12T01:22:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Ce qui fait vraiment le prix d'une assurance emprunteur",
-      "excerpt": "Âge, santé, métier, garanties et mode de calcul font varier le prix de l'assurance emprunteur. Voici les critères à connaître pour comparer et…",
-      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560315-ce-qui-fait-vraiment-le-prix-d-une-assurance-emprunteur/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-11T16:01:28.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "\"Leboncoin doit devenir la plateforme préférée des agents IA\"",
-      "excerpt": "Leboncoin est désormais accessible depuis Dots, l'assistant personnel d'OpenAI, et Muse, celui de Meta. Benjamin Retourné, son chief product officer…",
-      "link": "https://www.journaldunet.com/intelligence-artificielle/1560199-nous-voulons-que-leboncoin-devienne-la-plateforme-preferee-des-agents-ia/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-11T14:52:08.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
@@ -54,24 +63,6 @@
       "source": "FrenchWeb",
       "pubDate": "2026-12-11T06:17:17.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "AI for Business : ADALTRA, DT Master Carbon et Greentech misent sur les agents IA",
-      "excerpt": "Comment transformer l'intérêt des collaborateurs pour l'intelligence artificielle en véritables leviers de performance ? Lors de la deuxième table…",
-      "link": "https://www.ecommercemag.fr/retail-1220/strategie-retail-2163/ai-for-business-adaltra-dt-master-carbon-et-greentech-misent-sur-les-agents-ia-61750",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-10T12:43:57.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Know Your Agent : qui autorise un agent IA à engager une entreprise ?",
-      "excerpt": "L’article Know Your Agent : qui autorise un agent IA à engager une entreprise ? est apparu en premier sur Maddyness - Le média pour comprendre…",
-      "link": "https://www.maddyness.com/2026/12/10/know-your-agent-qui-autorise-un-agent-ia-a-engager-une-entreprise/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-10T08:00:52.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
