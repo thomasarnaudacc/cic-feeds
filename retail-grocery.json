@@ -1,13 +1,58 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-14T09:16:13.819Z",
+  "publishedAt": "2026-12-15T09:10:09.217Z",
   "itemsFr": [
     {
-      "title": "Le patron d'Anthropic affirme que personne ne comprend le fonctionnement des modèles d'IA",
-      "excerpt": "Le dirigeant d'Anthropic met en garde contre l'opacité et l'imprévisibilité des modèles d'intelligence artificielle, soulignant les risques…",
-      "link": "https://www.journaldunet.com/business/1560355-dario-amodei-affirme-que-le-secteur-ne-comprend-pas-le-fonctionnement-des-modeles-d-ia/",
+      "title": "Quand l'IA détient le full funnel marketing : découverte, considération, achat",
+      "excerpt": "L’article Quand l'IA détient le full funnel marketing : découverte, considération, achat est apparu en premier sur Maddyness - Le média pour…",
+      "link": "https://www.maddyness.com/2026/12/15/publicite-dans-les-reponses-des-ia-un-nouveau-canal-marketing/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-15T08:00:37.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Et si l'intelligence artificielle devenait le partenaire d'exploration des esprits qui pensent en arborescence ?",
+      "excerpt": "Et si le problème n'était pas de trop penser, mais de ne pas pouvoir suivre toutes ses pensées ? L'IA pourrait-elle changer la donne ?",
+      "link": "https://www.journaldunet.com/intelligence-artificielle/1560173-et-si-l-intelligence-artificielle-devenait-le-partenaire-d-exploration-des-esprits-qui-pensent-en-arborescence/",
       "source": "Journal du Net",
-      "pubDate": "2026-12-14T09:03:05.000Z",
+      "pubDate": "2026-12-14T17:10:02.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "IA : les jeux sont faits ?",
+      "excerpt": "Nous bluffons sur notre maîtrise de l'intelligence artificielle. Pendant que nous gardons un visage impassible, d'autres posent leurs jetons.",
+      "link": "https://www.journaldunet.com/intelligence-artificielle/1560147-ia-les-jeux-sont-faits/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-14T16:10:04.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "[ RETAIL INSIDE ] Découvrez le nouveau Monoprix de Toulouse Alsace-Lorraine",
+      "excerpt": "Toulouse Alsace Lorraine (du nom de la rue d’implantation) n’est pas n’importe quel Monoprix. L’un des “historiques”, ouvert dès… 1934, soit deux ans…",
+      "link": "https://www.olivierdauvers.fr/2026/12/14/retail-inside-decouvrez-le-nouveau-monoprix-de-toulouse-alsace-lorraine/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-14T15:48:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "D’AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS",
+      "excerpt": "IN THE LOOP · La rédaction · 14/12/2026 Crédit : BLACK FOREST LABS Accès réservé — consultez les conditions sur FrenchWeb Chez AUDI, les robots de…",
+      "link": "https://www.frenchweb.fr/d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics/900000116?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-14T13:46:09.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "[ PARTS DE MARCHÉ ] Les U gagnants de l’année",
+      "excerpt": "L’année n’est certes pas terminée, mais on a déjà une bonne vision des gagnants et des perdants. Dans le rang des gagnants, les trois indépendants…",
+      "link": "https://www.olivierdauvers.fr/2026/12/14/parts-de-marche-les-u-gagnants-de-lannee/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-14T11:19:40.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -18,33 +63,6 @@
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-14T08:15:45.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Les parents et grands-parent peuvent profiter de Noël pour donner de l'argent à leurs héritiers sans être soumis à l'impôt sur les successions",
-      "excerpt": "Les contribuables peuvent ne pas payer de droits de donation sur les sommes qu'ils verseront à leurs héritiers pendant les fêtes de Noël. Ces dons…",
-      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560311-hf1-donation-noel-heritage/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-14T06:05:02.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "[ RETAIL INSIDE ] La première visite photos de Gus&Mia, le nouveau concept de restauration de Carrefour…",
-      "excerpt": "Nouvelle tentative de Carrefour sur le marché (prometteur) du snacking, après Carrefour Bon App (revoir ici) il y a 10 ans et non déployé depuis…",
-      "link": "https://www.olivierdauvers.fr/2026/12/14/retail-inside-la-premiere-visite-photos-de-gusmia-le-nouveau-concept-de-restauration-de-carrefour/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-14T05:53:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Pourquoi les ventes de sapins de Noël reculent ? Parce que les prix augmentent (trop) !",
-      "excerpt": "Année après année, les ventes de sapins de Noël reculent. L’explication est à chercher dans les prix. Il en coûte de plus en plus cher de s’offrir un…",
-      "link": "https://www.olivierdauvers.fr/2026/12/13/pourquoi-les-ventes-de-sapins-de-noel-reculent-parce-que-les-prix-augmentent-trop/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-13T06:39:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
@@ -64,51 +82,69 @@
       "pubDate": "2026-12-11T06:17:17.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
-    },
-    {
-      "title": "AI ACT : les 30 notions que tout dirigeant doit maîtriser en 2027",
-      "excerpt": "AI FIRST · Richard Menneveux · 10/12/2026 L’intelligence artificielle entre dans une nouvelle phase de son développement en Europe. Après les…",
-      "link": "https://www.frenchweb.fr/ai-act-les-30-notions-que-tout-dirigeant-doit-maitriser-en-2027/900000110?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-10T06:14:59.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
     }
   ],
   "itemsEn": [
     {
-      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-      "excerpt": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-      "link": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-12T18:06:17.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "title": "Burger King fires up Christmas promotion",
+      "excerpt": "Burger King UK is serving up a new fireplace video ever with its Camembert Wagyule Log – a 12-hour looping video that swaps traditional burning logs…",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8826/burger-king-fires-up-christmas-promotion/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-15T00:00:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "excerpt": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures…",
-      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "excerpt": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-12T18:00:00.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "pubDate": "2026-12-14T23:13:28.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
       "pinned": false
     },
     {
-      "title": "Beauty, apparel set to win with last-minute holiday shoppers",
-      "excerpt": "Consumers feeling economic pressures may give these categories a boost in the final weeks of seasonal shopping, according to a new report.",
-      "link": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897/",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "excerpt": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-14T17:49:03.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "Holiday spending is up, thanks to lower-income shoppers",
+      "excerpt": "That cohort, along with Gen Z, is driving sales this season. But, average transaction sizes are under pressure, per a new report.",
+      "link": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/",
       "source": "Retail Dive",
-      "pubDate": "2026-12-11T17:04:00.000Z",
+      "pubDate": "2026-12-14T17:28:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "RH blames low demand on housing market. Analysts are skeptical.",
-      "excerpt": "The luxury home furnishings company reported a Q3 earnings miss and lowered guidance more than expected by industry experts.",
-      "link": "https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091/",
+      "title": "Depop CEO is out",
+      "excerpt": "Peter Semple spent about eight years at the U.K.-based resale marketplace, most recently as CEO. In July, eBay bought Depop from Etsy for $1.4…",
+      "link": "https://www.retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205/",
       "source": "Retail Dive",
-      "pubDate": "2026-12-11T16:53:00.000Z",
+      "pubDate": "2026-12-14T17:15:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Grocery inflation spikes as tomato prices soar",
+      "excerpt": "Food-at-home prices rose at a 3.1% annual clip in November — the highest level for the metric since mid-2023 — according to the Bureau of Labor…",
+      "link": "https://www.grocerydive.com/news/grocery-inflation-november-2026-tomatoes-lettuce/877222/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-14T16:28:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "2027 Kiosk Marketplace Census",
+      "excerpt": "For kiosk manufacturers, software developers and operators, the question is no longer what self-service technology can do. It's what it can do…",
+      "link": "https://www.kioskmarketplace.com/resources/2027-kiosk-marketplace-census/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-14T12:28:53.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -122,20 +158,11 @@
       "pinned": false
     },
     {
-      "title": "National Retail Solutions, partners host networking lunch for independent retailers",
-      "excerpt": "National Retail Solutions hosted a networking luncheon for independent retailers and business owners earlier this month at La Casa del Mofongo in New…",
-      "link": "https://www.retailcustomerexperience.com/news/national-retail-solutions-partners-host-networking-lunch-for-independent-retailers/",
+      "title": "Australia’s Woolworths investigating cyber attack incident",
+      "excerpt": "Australia's biggest supermarket chain Woolworths is investigating a cyber attack that shut down its online storefront. As of mid last week the chain…",
+      "link": "https://www.retailcustomerexperience.com/news/australias-woolworths-investigating-cyber-attack-incident/",
       "source": "Retail Customer Experience",
-      "pubDate": "2026-12-11T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Giga debuts AI shopping agent for retailers",
-      "excerpt": "Giga, an AI agent provider, has introduced Envoy, an AI shopping agent for retailers, brands and marketplaces. \"Every retailer is going to have a…",
-      "link": "https://www.retailcustomerexperience.com/news/giga-debuts-ai-shopping-agent-for-retailers/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-11T11:00:00.000Z",
+      "pubDate": "2026-12-14T11:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -155,33 +182,6 @@
       "source": "Grocery Dive",
       "pubDate": "2026-12-10T15:10:00.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "PepsiCo overhauls US leadership, pauses supply chain transformation",
-      "excerpt": "The Gatorade and Sun Chips maker is prioritizing “faster growth,” according to an internal letter, as it struggles to turn around sales.",
-      "link": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-10T15:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Amazon’s key e-grocery developments of 2026",
-      "excerpt": "The company started the year by shuttering its Amazon Fresh and Go chains, paving the way for exponential e-commerce grocery growth.",
-      "link": "https://www.grocerydive.com/news/amazons-key-egrocery-ecommerce-developments-of-2026/876579/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-10T14:29:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Sam Turner & Sons finds perfect tech mix to grow",
-      "excerpt": "UK agricultural retailer Sam Turner & Sons has added AI-driven forecasting and automated replenishment by partnering with AGR and Orderwise",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8823/sam-turner--sons-finds-perfect-tech-mix-to-grow/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-10T00:00:00.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
       "pinned": false
     }
   ]
