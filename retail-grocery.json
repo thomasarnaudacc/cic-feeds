@@ -1,7 +1,25 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-16T16:29:51.028Z",
+  "publishedAt": "2026-12-16T23:38:52.094Z",
   "itemsFr": [
+    {
+      "title": "\"Avec Criteo, AppLovin veut convaincre les e-commerçants et les marques\"",
+      "excerpt": "Mathieu Azorin, advisor et investisseur dans l'adtech, voit dans cette acquisition à très bon prix une opportunité de diversification pour AppLovin…",
+      "link": "https://www.journaldunet.com/adtech/1560571-avec-criteo-applovin-veut-convaincre-les-e-commercants-et-les-marques/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-16T17:52:16.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "Prix immobilier : comment connaître la valeur réelle d'un bien",
+      "excerpt": "Prix affiché, prix signé, ventes DVF et DPE : découvrez comment estimer la valeur réelle d'un bien immobilier et négocier au juste prix.",
+      "link": "https://www.journaldunet.com/economie/immobilier/1560565-prix-immobilier-comment-connaitre-la-valeur-reelle-d-un-bien/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-16T17:06:11.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "OVHCLOUD, 42 % de marge d’EBITDA ajusté et une grève qui s’étend à trois datacenters",
       "excerpt": "COMPUTE POWER · La rédaction · 16/12/2026 Cinq ans après son introduction en Bourse, OVHcloud vient de franchir une étape particulièrement attendue…",
@@ -18,24 +36,6 @@
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-16T14:00:43.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "IA & Cybersécurité : 9 menaces à anticiper pour 2027",
-      "excerpt": "Si 2026 a marqué le passage de la menace agentique de la théorie à la réalité, 2027 pourrait être l'année de l'industrialisation des attaques et du…",
-      "link": "https://www.journaldunet.com/cybersecurite/1560459-ia-cybersecurite-9-menaces-a-anticiper-pour-2027/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-16T12:25:15.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Tiers et agents IA : ce que les agents de vos fournisseurs font dans vos systèmes",
-      "excerpt": "Ni DORA, ni NIS 2, ni le RGPD ne nomment l'agent IA qu'un fournisseur fait agir chez son client. Ce que ces textes disent des tiers, et trois points…",
-      "link": "https://www.journaldunet.com/cybersecurite/1560407-tiers-et-agents-ia-ce-que-les-agents-de-vos-fournisseurs-font-dans-vos-systemes/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-16T12:24:13.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
@@ -66,15 +66,6 @@
       "pinned": false
     },
     {
-      "title": "Quand l'IA détient le full funnel marketing : découverte, considération, achat",
-      "excerpt": "L’article Quand l'IA détient le full funnel marketing : découverte, considération, achat est apparu en premier sur Maddyness - Le média pour…",
-      "link": "https://www.maddyness.com/2026/12/15/publicite-dans-les-reponses-des-ia-un-nouveau-canal-marketing/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-15T08:00:37.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "[ RETAIL INSIDE ] Découvrez le nouveau Monoprix de Toulouse Alsace-Lorraine",
       "excerpt": "Toulouse Alsace Lorraine (du nom de la rue d’implantation) n’est pas n’importe quel Monoprix. L’un des “historiques”, ouvert dès… 1934, soit deux ans…",
       "link": "https://www.olivierdauvers.fr/2026/12/14/retail-inside-decouvrez-le-nouveau-monoprix-de-toulouse-alsace-lorraine/",
@@ -95,6 +86,42 @@
   ],
   "itemsEn": [
     {
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "excerpt": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the…",
+      "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-16T22:30:49.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "excerpt": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-16T19:13:34.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Amazon tests robots in Texas that can assist delivery drivers",
+      "excerpt": "The technology remains in an early development phase, the company cautioned, but added that it could improve safety for delivery associates.",
+      "link": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-16T19:05:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Walmart completes over 25 rapid store remodels",
+      "excerpt": "The company's quick-turn remodel pilot for Neighborhood Markets, which features LED lighting and expanded aisles, was first announced in March.",
+      "link": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-16T16:37:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "SNAP spending set to drop by $10B in 2026",
       "excerpt": "The decline is being driven by benefit cuts to the federal program plus declining enrollment and is impacting the snack, soda and candy categories…",
       "link": "https://www.grocerydive.com/news/snap-spending-drop-10B-2026-coresight-research/886024/",
@@ -104,18 +131,9 @@
       "pinned": false
     },
     {
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "excerpt": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-16T15:43:42.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "NGA urges USDA to reconsider proposed change to SNAP eligibility",
-      "excerpt": "The association said altering categorical eligibility could contribute to a roughly $18 billion reduction in annual SNAP-related grocery sales.",
-      "link": "https://www.grocerydive.com/news/nga-urges-usda-to-reconsider-proposed-change-to-snap-eligibility/885951/",
+      "title": "Sprouts invests $150M in new distribution center",
+      "excerpt": "The specialty grocer plans to open its latest facility in South Carolina in the second half of 2028.",
+      "link": "https://www.grocerydive.com/news/sprouts-farmers-market-south-carolina-distribution-center/886009/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-16T15:00:00.000Z",
       "category": "GRAND ANGLE",
@@ -163,33 +181,6 @@
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8827/the-fragrance-shop-transforms-im-with-ai/",
       "source": "Retail Technology",
       "pubDate": "2026-12-16T00:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "excerpt": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-15T23:48:41.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
-      "title": "NYC’s surveillance pricing ban takes effect",
-      "excerpt": "The law allows the city to investigate suspected violators and issue fines, though it carves out exceptions for real discounts, loyalty programs and…",
-      "link": "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-15T17:19:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Cabela’s parent to buy Sportsman’s Warehouse for $120M",
-      "excerpt": "The agreement revives a deal, for much more money, scuttled by the Federal Trade Commission five years ago on antitrust grounds.",
-      "link": "https://www.retaildive.com/news/outdoor-retailer-cabelas-owner-acquires-sportsmans-warehouse/877350/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-15T16:51:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
