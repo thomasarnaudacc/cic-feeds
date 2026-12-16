@@ -1,31 +1,58 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-15T09:10:09.217Z",
+  "publishedAt": "2026-12-16T05:24:41.574Z",
   "itemsFr": [
+    {
+      "title": "J'ai posé 100 questions sur les travaux à 4 assistants IA : voici qui ils citent",
+      "excerpt": "Sur 100 questions travaux, ChatGPT, Gemini, Perplexity et Brave citent surtout les acteurs installés. Mais réponses locales et données originales…",
+      "link": "https://www.journaldunet.com/seo/1560433-j-ai-pose-100-questions-sur-les-travaux-a-4-assistants-ia-voici-qui-ils-citent/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-15T18:00:11.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Parts de marché P12 : les indépendants en haut de l’affiche",
+      "excerpt": "Classique podium de la performance commerciale sur la P12 selon NielsenIQ : en tête, Les Mousquetaires (+ 0,5 pt), Leclerc (+ 0,3 pt) et Coopérative…",
+      "link": "https://www.olivierdauvers.fr/2026/12/15/parts-de-marche-p12-les-independants-en-haut-de-laffiche/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-15T16:35:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "En 2027, le véritable défi des DSI ne sera plus de déployer des agents IA, mais de les gouverner",
+      "excerpt": "Après avoir appris à utiliser l'intelligence artificielle, l'entreprise doit désormais apprendre à déléguer des actions et des décisions à des…",
+      "link": "https://www.journaldunet.com/intelligence-artificielle/1560419-en-2027-le-veritable-defi-des-dsi-ne-sera-plus-de-deployer-des-agents-ia-mais-de-les-gouverner/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-15T16:20:02.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Jean-Cédric Costa rejoint Aroma-Zone comme CIO",
+      "excerpt": "Aroma-Zone renforce son organisation technologique avec l’arrivée de Jean-Cédric Costa au poste de Chief Information Officer (CIO), effective depuis…",
+      "link": "https://www.ecommercemag.fr/retail-1220/nominations-2167/jean-cedric-costa-rejoint-aroma-zone-comme-cio-61799",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-15T13:39:50.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "Affaire BHV : Frédéric Merlin visé par une plainte pénale de 29 marques",
+      "excerpt": "La Fédération Française du Prêt à Porter Féminin et 29 marques accusent la Société des Grands Magasins (SGM), dirigée par Frédéric Merlin, de ne pas…",
+      "link": "https://www.ecommercemag.fr/retail-1220/veille-tribune-2169/affaire-bhv-frederic-merlin-vise-par-une-plainte-penale-de-29-marques-61795",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-15T11:17:20.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Quand l'IA détient le full funnel marketing : découverte, considération, achat",
       "excerpt": "L’article Quand l'IA détient le full funnel marketing : découverte, considération, achat est apparu en premier sur Maddyness - Le média pour…",
       "link": "https://www.maddyness.com/2026/12/15/publicite-dans-les-reponses-des-ia-un-nouveau-canal-marketing/",
       "source": "Maddyness",
       "pubDate": "2026-12-15T08:00:37.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Et si l'intelligence artificielle devenait le partenaire d'exploration des esprits qui pensent en arborescence ?",
-      "excerpt": "Et si le problème n'était pas de trop penser, mais de ne pas pouvoir suivre toutes ses pensées ? L'IA pourrait-elle changer la donne ?",
-      "link": "https://www.journaldunet.com/intelligence-artificielle/1560173-et-si-l-intelligence-artificielle-devenait-le-partenaire-d-exploration-des-esprits-qui-pensent-en-arborescence/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-14T17:10:02.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "IA : les jeux sont faits ?",
-      "excerpt": "Nous bluffons sur notre maîtrise de l'intelligence artificielle. Pendant que nous gardons un visage impassible, d'autres posent leurs jetons.",
-      "link": "https://www.journaldunet.com/intelligence-artificielle/1560147-ia-les-jeux-sont-faits/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-14T16:10:04.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -48,33 +75,6 @@
       "pinned": false
     },
     {
-      "title": "[ PARTS DE MARCHÉ ] Les U gagnants de l’année",
-      "excerpt": "L’année n’est certes pas terminée, mais on a déjà une bonne vision des gagnants et des perdants. Dans le rang des gagnants, les trois indépendants…",
-      "link": "https://www.olivierdauvers.fr/2026/12/14/parts-de-marche-les-u-gagnants-de-lannee/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-14T11:19:40.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Régis Pennel (Galeries Lafayette) : “Nous avons profondément modifié la manière dont les pages sont délivrées”",
-      "excerpt": "Face à la montée des moteurs génératifs, l'e-commerce ajuste ses méthodes sans céder à la panique. Régis Pennel, Directeur e-commerce des Galeries…",
-      "link": "https://www.ecommercemag.fr/retail-1220/regis-pennel-galeries-lafayette-nous-avons-profondement-modifie-la-maniere-dont-les-pages-sont-delivrees-61696",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-14T08:15:45.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Sonia Mamin : « Le pouvoir se déplace en partie vers ceux qui contrôlent l’accès au client »",
-      "excerpt": "Du 9 au 11 mars 2027, One to One Retail E-Commerce réunira à Monaco les décideurs du secteur autour d’un fil rouge : « Pouvoirs ». À l’heure où…",
-      "link": "https://www.ecommercemag.fr/retail-1220/sonia-mamin-le-pouvoir-se-deplace-en-partie-vers-ceux-qui-controlent-lacces-au-client-61767",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-11T09:03:26.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "SEO et intelligence artificielle : comment l’expertise métier permet de concevoir ses propres outils",
       "excerpt": "TOPICS INDEX · Topics Index · 11/12/2026 Longtemps réservé aux développeurs, le développement d’applications informatiques devient progressivement…",
       "link": "https://www.frenchweb.fr/seo-et-intelligence-artificielle-comment-l-expertise-metier-permet-de-concevoir-ses-propres-outils/900000113?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
@@ -86,65 +86,83 @@
   ],
   "itemsEn": [
     {
-      "title": "Burger King fires up Christmas promotion",
-      "excerpt": "Burger King UK is serving up a new fireplace video ever with its Camembert Wagyule Log – a 12-hour looping video that swaps traditional burning logs…",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8826/burger-king-fires-up-christmas-promotion/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-15T00:00:00.000Z",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "excerpt": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-15T23:48:41.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "excerpt": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its…",
+      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-15T21:34:10.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "NYC’s surveillance pricing ban takes effect",
+      "excerpt": "The law allows the city to investigate suspected violators and issue fines, though it carves out exceptions for real discounts, loyalty programs and…",
+      "link": "https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-15T17:19:00.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "excerpt": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
-      "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-14T23:13:28.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
-      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
-      "excerpt": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
-      "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-14T17:49:03.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
-      "pinned": false
-    },
-    {
-      "title": "Holiday spending is up, thanks to lower-income shoppers",
-      "excerpt": "That cohort, along with Gen Z, is driving sales this season. But, average transaction sizes are under pressure, per a new report.",
-      "link": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219/",
+      "title": "Cabela’s parent to buy Sportsman’s Warehouse for $120M",
+      "excerpt": "The agreement revives a deal, for much more money, scuttled by the Federal Trade Commission five years ago on antitrust grounds.",
+      "link": "https://www.retaildive.com/news/outdoor-retailer-cabelas-owner-acquires-sportsmans-warehouse/877350/",
       "source": "Retail Dive",
-      "pubDate": "2026-12-14T17:28:00.000Z",
-      "category": "GRAND ANGLE",
+      "pubDate": "2026-12-15T16:51:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
-      "title": "Depop CEO is out",
-      "excerpt": "Peter Semple spent about eight years at the U.K.-based resale marketplace, most recently as CEO. In July, eBay bought Depop from Etsy for $1.4…",
-      "link": "https://www.retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-14T17:15:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Grocery inflation spikes as tomato prices soar",
-      "excerpt": "Food-at-home prices rose at a 3.1% annual clip in November — the highest level for the metric since mid-2023 — according to the Bureau of Labor…",
-      "link": "https://www.grocerydive.com/news/grocery-inflation-november-2026-tomatoes-lettuce/877222/",
+      "title": "Pardon the Disruption: 6 takeaways from a rough-and-tumble 2026 for grocers",
+      "excerpt": "Unit sales declines, SNAP disruption and a surging Amazon and Walmart made life difficult for retailers, particularly traditional players.",
+      "link": "https://www.grocerydive.com/news/pardon-the-disruption-grocery-industry-takeaways-2026/877142/",
       "source": "Grocery Dive",
-      "pubDate": "2026-12-14T16:28:00.000Z",
+      "pubDate": "2026-12-15T15:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "2027 Kiosk Marketplace Census",
-      "excerpt": "For kiosk manufacturers, software developers and operators, the question is no longer what self-service technology can do. It's what it can do…",
-      "link": "https://www.kioskmarketplace.com/resources/2027-kiosk-marketplace-census/",
+      "title": "Amazon brings rapid delivery to hundreds of more markets",
+      "excerpt": "The company’s 30-minute delivery service now reaches more than 300 cities and towns as Amazon charges ahead with e-grocery growth.",
+      "link": "https://www.grocerydive.com/news/amazon-now-rapid-30-minute-delivery-expansion/877306/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-15T15:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "USDA looks to roll back cultivated meat regulations",
+      "excerpt": "Secretary Brooke Rollins is also encouraging states to prohibit sales of lab-grown meat in grocery stores, saying it's \"not real food.\"",
+      "link": "https://www.fooddive.com/news/cultivated-meat-lab-grown-usda-regulation-repeal/877344/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-15T14:40:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Connecting in-store digital screens and aisle signs to what shoppers actually find",
+      "excerpt": "The hypothetical shopping trip In this hypothetical scenario, a customer walks into a home goods store looking for living room lighting. Near the…",
+      "link": "https://www.digitalsignagetoday.com/blogs/connecting-in-store-digital-screens-and-aisle-signs-to-what-shoppers-actually-find/",
       "source": "Retail Customer Experience",
-      "pubDate": "2026-12-14T12:28:53.000Z",
+      "pubDate": "2026-12-15T11:00:00.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "Gifting platform launches plugin for ChatGPT users",
+      "excerpt": "MyRegistry.com, a gifting platform, has launched a ChatGPT plugin to provide shoppers a more intuitive way to discover gifts and manage registries…",
+      "link": "https://www.retailcustomerexperience.com/news/gifting-platform-launches-plugin-for-chatgpt-users/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-15T11:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -155,33 +173,6 @@
       "source": "Food Dive",
       "pubDate": "2026-12-11T15:36:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Australia’s Woolworths investigating cyber attack incident",
-      "excerpt": "Australia's biggest supermarket chain Woolworths is investigating a cyber attack that shut down its online storefront. As of mid last week the chain…",
-      "link": "https://www.retailcustomerexperience.com/news/australias-woolworths-investigating-cyber-attack-incident/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-14T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Amazon expands grocery deliveries",
-      "excerpt": "Amazon now offers fresh groceries with same-day delivery to more than 3,000 cities and towns across the US",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8824/amazon-expands-grocery-deliveries/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-11T00:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Kroger looks to sharpen its image as a meal destination",
-      "excerpt": "A new app feature that helps shoppers find the right dish is one of several steps the supermarket chain is taking to boost sales of prepared foods.",
-      "link": "https://www.grocerydive.com/news/kroger-app-meals-hub-convenience-grocery-supermarkets/876909/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-10T15:10:00.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     }
   ]
