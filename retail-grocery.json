@@ -1,23 +1,50 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-17T03:56:47.951Z",
+  "publishedAt": "2026-12-17T12:06:14.837Z",
   "itemsFr": [
     {
-      "title": "\"Avec Criteo, AppLovin veut convaincre les e-commerçants et les marques\"",
-      "excerpt": "Mathieu Azorin, advisor et investisseur dans l'adtech, voit dans cette acquisition à très bon prix une opportunité de diversification pour AppLovin…",
-      "link": "https://www.journaldunet.com/adtech/1560571-avec-criteo-applovin-veut-convaincre-les-e-commercants-et-les-marques/",
+      "title": "Face aux agents IA des LLM et des distributeurs, votre marque va devoir jouer des coudes",
+      "excerpt": "OpenAI, Google et Meta développent depuis cette année des efforts considérables pour capter les shoppers. Après les distributeurs, les marques…",
+      "link": "https://www.journaldunet.com/retail/1560605-face-aux-agents-ia-des-llm-et-des-distributeurs-votre-marque-va-devoir-jouer-des-coudes/",
       "source": "Journal du Net",
-      "pubDate": "2026-12-16T17:52:16.000Z",
+      "pubDate": "2026-12-17T11:57:25.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "IA agentique : qui peut autoriser le redémarrage après un incident ?",
+      "excerpt": "Suspendre un agent d'IA ne prouve ni le retrait de ses droits ni la maîtrise de ses effets. Cinq questions à poser avant toute remise en service.",
+      "link": "https://www.journaldunet.com/intelligence-artificielle/1560471-ia-agentique-qui-peut-autoriser-le-redemarrage-apres-un-incident/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-17T11:50:04.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "[ PRIX ] Décembre à nouveau en déflation !",
+      "excerpt": "Ça surprendra évidemment encore, mais le thermomètre mensuel de Circana affiche – 0,2 % sur les prix PGC / Frais LS. C’est le troisième mois…",
+      "link": "https://www.olivierdauvers.fr/2026/12/17/prix-decembre-a-nouveau-en-deflation/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-17T11:02:49.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
-      "title": "Prix immobilier : comment connaître la valeur réelle d'un bien",
-      "excerpt": "Prix affiché, prix signé, ventes DVF et DPE : découvrez comment estimer la valeur réelle d'un bien immobilier et négocier au juste prix.",
-      "link": "https://www.journaldunet.com/economie/immobilier/1560565-prix-immobilier-comment-connaitre-la-valeur-reelle-d-un-bien/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-16T17:06:11.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
+      "title": "[ L’ŒIL GRANDE CONSO ] Le commerce, c’est l’adaptation locale, la preuve !",
+      "excerpt": "On l’oublie parfois, mais le commerce c’est avant tout l’adaptation à une zone de chalandise. Local first ! Adaptation d’offre ou de prix…",
+      "link": "https://www.olivierdauvers.fr/2026/12/17/loeil-grande-conso-le-commerce-cest-ladaptation-locale-la-preuve/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-17T10:50:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Cdiscount : une fuite de données personnelles sans compromission des données bancaires",
+      "excerpt": "Le site français de commerce en ligne Cdiscount a informé, mardi 15 décembre 2026, une partie de ses clients d'une fuite de données personnelles…",
+      "link": "https://www.ecommercemag.fr/retail-1220/cdiscount-une-fuite-de-donnees-personnelles-sans-compromission-des-donnees-bancaires-61809",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-17T08:12:47.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
@@ -48,33 +75,6 @@
       "pinned": false
     },
     {
-      "title": "Leboncoin veut s’imposer dans le commerce agentique avec ses 96 millions d’annonces",
-      "excerpt": "Avec 96 millions d'annonces et 31 millions de visiteurs mensuels, leboncoin entend rester incontournable à l'heure des agents d'intelligence…",
-      "link": "https://www.ecommercemag.fr/retail-1220/leboncoin-veut-simposer-dans-le-commerce-agentique-avec-ses-96-millions-dannonces-61771",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-16T08:55:30.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Parts de marché P12 : les indépendants en haut de l’affiche",
-      "excerpt": "Classique podium de la performance commerciale sur la P12 selon NielsenIQ : en tête, Les Mousquetaires (+ 0,5 pt), Leclerc (+ 0,3 pt) et Coopérative…",
-      "link": "https://www.olivierdauvers.fr/2026/12/15/parts-de-marche-p12-les-independants-en-haut-de-laffiche/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-15T16:35:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[ RETAIL INSIDE ] Découvrez le nouveau Monoprix de Toulouse Alsace-Lorraine",
-      "excerpt": "Toulouse Alsace Lorraine (du nom de la rue d’implantation) n’est pas n’importe quel Monoprix. L’un des “historiques”, ouvert dès… 1934, soit deux ans…",
-      "link": "https://www.olivierdauvers.fr/2026/12/14/retail-inside-decouvrez-le-nouveau-monoprix-de-toulouse-alsace-lorraine/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-14T15:48:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
       "title": "D’AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS",
       "excerpt": "IN THE LOOP · La rédaction · 14/12/2026 Crédit : BLACK FOREST LABS Accès réservé — consultez les conditions sur FrenchWeb Chez AUDI, les robots de…",
       "link": "https://www.frenchweb.fr/d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics/900000116?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
@@ -85,6 +85,24 @@
     }
   ],
   "itemsEn": [
+    {
+      "title": "Costco expanding its relevance, deepens customer loyalty",
+      "excerpt": "Costco is capturing a bigger share of established shoppers' spending, expanding its relevance for everyday purchases and attracting households beyond…",
+      "link": "https://www.retailcustomerexperience.com/news/costco-expanding-its-relevance-deepens-customer-loyalty/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-17T11:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Weak Black Friday deals shunned by shoppers",
+      "excerpt": "A small discount offering during the Black Friday shopping event didn't get much consumer traction and shoppers are holding out for better prices…",
+      "link": "https://www.retailcustomerexperience.com/news/weak-black-friday-deals-shunned-by-shoppers/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-17T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
       "excerpt": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
@@ -145,24 +163,6 @@
       "link": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
       "source": "Food Dive",
       "pubDate": "2026-12-16T14:26:22.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Balaji Brands named Innovator of the Year at 2026 ARKI Awards",
-      "excerpt": "A kiosk that lets shoppers design and buy a custom phone case in a single visit earned its developer the top honor at the 2026 Automated Retail &…",
-      "link": "https://www.kioskmarketplace.com/articles/balaj-brands-named-innovator-of-the-year-at-2026-arki-awards/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-16T12:40:35.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Super Saturday will draw super shopper volume",
-      "excerpt": "Super Saturday, the last Saturday before Christmas (Dec. 19), is projected to draw a record-breaking shopper number with 173.8 million consumers…",
-      "link": "https://www.retailcustomerexperience.com/news/super-saturday-will-draw-super-shopper-volume/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-16T11:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
