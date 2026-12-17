@@ -1,23 +1,50 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-17T12:06:14.837Z",
+  "publishedAt": "2026-12-17T19:28:21.579Z",
   "itemsFr": [
     {
-      "title": "Face aux agents IA des LLM et des distributeurs, votre marque va devoir jouer des coudes",
-      "excerpt": "OpenAI, Google et Meta développent depuis cette année des efforts considérables pour capter les shoppers. Après les distributeurs, les marques…",
-      "link": "https://www.journaldunet.com/retail/1560605-face-aux-agents-ia-des-llm-et-des-distributeurs-votre-marque-va-devoir-jouer-des-coudes/",
+      "title": "Au-delà de l'engouement pour les humanoïdes : cinq façons dont l'IA physique transformera les ateliers en 2027",
+      "excerpt": "Si l'intelligence artificielle a fait ses premiers pas dans l'industrie, elle s'imposera en 2027, notamment avec l'IA physique. Cinq prédictions pour…",
+      "link": "https://www.journaldunet.com/intelligence-artificielle/1560465-au-dela-de-l-engouement-pour-les-humanoides-cinq-facons-dont-l-ia-physique-transformera-les-ateliers-en-2027/",
       "source": "Journal du Net",
-      "pubDate": "2026-12-17T11:57:25.000Z",
+      "pubDate": "2026-12-17T17:20:02.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "IA agentique : qui peut autoriser le redémarrage après un incident ?",
-      "excerpt": "Suspendre un agent d'IA ne prouve ni le retrait de ses droits ni la maîtrise de ses effets. Cinq questions à poser avant toute remise en service.",
-      "link": "https://www.journaldunet.com/intelligence-artificielle/1560471-ia-agentique-qui-peut-autoriser-le-redemarrage-apres-un-incident/",
+      "title": "Marchés publics : la part de l'IA a triplé en trois ans, mais l'achat public apprend encore",
+      "excerpt": "59 consultations publiques sur l'IA au BOAMP en 2026, contre 23 en 2023. Mais la commande publique achète d'abord du conseil et de la formation.",
+      "link": "https://www.journaldunet.com/intelligence-artificielle/1560529-marches-publics-la-part-de-l-ia-a-triple-en-trois-ans-mais-l-achat-public-apprend-encore/",
       "source": "Journal du Net",
-      "pubDate": "2026-12-17T11:50:04.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pubDate": "2026-12-17T17:00:02.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Cyber Week 2026 : l’IA fait bondir les ventes des enseignes de 69 %",
+      "excerpt": "Les agents d’intelligence artificielle s’imposent comme de nouveaux acteurs du commerce électronique. Selon une étude de Salesforce, les enseignes…",
+      "link": "https://www.ecommercemag.fr/marketing-1221/cyber-week-2026-lia-fait-bondir-les-ventes-des-enseignes-de-69-61813",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-17T15:41:55.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Après le rachat de son rival suédois, Greenly s’empare d’un spécialiste britannique de l’empreinte carbone de l’alimentation",
+      "excerpt": "L’article Après le rachat de son rival suédois, Greenly s’empare d’un spécialiste britannique de l’empreinte carbone de l’alimentation est apparu en…",
+      "link": "https://www.maddyness.com/2026/12/17/apres-le-rachat-de-son-rival-suedois-greenly-sempare-dun-specialiste-britannique-de-lempreinte-carbone-de-lalimentation/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-17T13:48:27.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Export 2027, comment la tech française peut choisir ses marchés",
+      "excerpt": "PARTNER'S VOICE · Partner's Voice · 17/12/2026 Où engager ses moyens quand plusieurs pays paraissent prometteurs ? Pour les PME et ETI de la tech, la…",
+      "link": "https://www.frenchweb.fr/export-2027-comment-la-tech-francaise-peut-choisir-ses-marches/900000125?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-17T12:56:59.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -57,15 +84,6 @@
       "pinned": false
     },
     {
-      "title": "EXCLUSIF – Adobe mise sur les agents IA pour transformer le commerce en ligne",
-      "excerpt": "Le groupe américain dévoile de nouveaux outils pour aider les marques à identifier les agents d'intelligence artificielle qui visitent leurs sites et…",
-      "link": "https://www.ecommercemag.fr/retail-1220/exclusif-adobe-mise-sur-les-agents-ia-pour-transformer-le-commerce-en-ligne-61803",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-16T14:00:43.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique",
       "excerpt": "L’article FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique est apparu en premier sur Maddyness - Le…",
       "link": "https://www.maddyness.com/2026/12/16/fdj-united-sopht-decarboner-informatique/",
@@ -73,88 +91,70 @@
       "pubDate": "2026-12-16T10:00:02.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
-    },
-    {
-      "title": "D’AUDI à FLUX, pourquoi BLACK FOREST LABS rachète MIMIC ROBOTICS",
-      "excerpt": "IN THE LOOP · La rédaction · 14/12/2026 Crédit : BLACK FOREST LABS Accès réservé — consultez les conditions sur FrenchWeb Chez AUDI, les robots de…",
-      "link": "https://www.frenchweb.fr/d-audi-a-flux-pourquoi-black-forest-labs-rachete-mimic-robotics/900000116?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-14T13:46:09.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
     }
   ],
   "itemsEn": [
     {
-      "title": "Costco expanding its relevance, deepens customer loyalty",
-      "excerpt": "Costco is capturing a bigger share of established shoppers' spending, expanding its relevance for everyday purchases and attracting households beyond…",
-      "link": "https://www.retailcustomerexperience.com/news/costco-expanding-its-relevance-deepens-customer-loyalty/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-17T11:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Weak Black Friday deals shunned by shoppers",
-      "excerpt": "A small discount offering during the Black Friday shopping event didn't get much consumer traction and shoppers are holding out for better prices…",
-      "link": "https://www.retailcustomerexperience.com/news/weak-black-friday-deals-shunned-by-shoppers/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-17T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "excerpt": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-17T01:25:21.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "excerpt": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and…",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-17T00:21:58.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "Amazon tests robots in Texas that can assist delivery drivers",
-      "excerpt": "The technology remains in an early development phase, the company cautioned, but added that it could improve safety for delivery associates.",
-      "link": "https://www.retaildive.com/news/amazon-tests-robots-texas-assist-delivery-drivers/877199/",
+      "title": "NRF: Super Saturday will set record-breaking numbers",
+      "excerpt": "A full six days before Christmas, shoppers are expected to come out in droves as they look for last-minute gifts and bargains.",
+      "link": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
       "source": "Retail Dive",
-      "pubDate": "2026-12-16T19:05:00.000Z",
+      "pubDate": "2026-12-17T17:16:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+      "excerpt": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
+      "link": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-17T17:13:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its…",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-17T17:00:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
-      "title": "Walmart completes over 25 rapid store remodels",
-      "excerpt": "The company's quick-turn remodel pilot for Neighborhood Markets, which features LED lighting and expanded aisles, was first announced in March.",
-      "link": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-16T16:37:00.000Z",
+      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+      "excerpt": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-17T16:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "SNAP spending set to drop by $10B in 2026",
-      "excerpt": "The decline is being driven by benefit cuts to the federal program plus declining enrollment and is impacting the snack, soda and candy categories…",
-      "link": "https://www.grocerydive.com/news/snap-spending-drop-10B-2026-coresight-research/886024/",
+      "title": "Costco added nearly 80M trips over the past year",
+      "excerpt": "The club retailer gained more than 4 million new households during the 52-week period that ended Nov. 1, raising the pressure on other grocers…",
+      "link": "https://www.grocerydive.com/news/costco-adding-grocery-trips-2026/886124/",
       "source": "Grocery Dive",
-      "pubDate": "2026-12-16T15:52:00.000Z",
-      "category": "MAGASIN & EXPÉRIENCE",
+      "pubDate": "2026-12-17T15:44:10.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Sprouts invests $150M in new distribution center",
-      "excerpt": "The specialty grocer plans to open its latest facility in South Carolina in the second half of 2028.",
-      "link": "https://www.grocerydive.com/news/sprouts-farmers-market-south-carolina-distribution-center/886009/",
+      "title": "Top grocery M&A deals of 2026",
+      "excerpt": "Deals announced this year include Kroger’s plan to acquire Giant Eagle, Giunta’s Meat Farms' purchase of King Kullen and Winn-Dixie’s sale of five…",
+      "link": "https://www.grocerydive.com/news/top-merger-acquisition-grocery-2026/885930/",
       "source": "Grocery Dive",
-      "pubDate": "2026-12-16T15:00:00.000Z",
+      "pubDate": "2026-12-17T15:38:00.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "The Fragrance Shop transforms IM with AI",
+      "excerpt": "Fragrance retailer The Fragrance Shop is working with UiPath to transform its inventory management with AI",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8827/the-fragrance-shop-transforms-im-with-ai/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -176,20 +176,11 @@
       "pinned": false
     },
     {
-      "title": "The Fragrance Shop transforms IM with AI",
-      "excerpt": "Fragrance retailer The Fragrance Shop is working with UiPath to transform its inventory management with AI",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8827/the-fragrance-shop-transforms-im-with-ai/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-16T00:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "USDA looks to roll back cultivated meat regulations",
-      "excerpt": "Secretary Brooke Rollins is also encouraging states to prohibit sales of lab-grown meat in grocery stores, saying it’s “not real food.”",
-      "link": "https://www.fooddive.com/news/cultivated-meat-lab-grown-usda-regulation-repeal/877344/",
+      "title": "Grocery inflation spikes as tomato prices soar",
+      "excerpt": "Food-at-home prices rose at a 3.1% annual clip in November, according to the Bureau of Labor Statistics, the highest level since mid-2023.",
+      "link": "https://www.fooddive.com/news/grocery-inflation-spikes-as-tomato-prices-soar/877283/",
       "source": "Food Dive",
-      "pubDate": "2026-12-15T14:40:00.000Z",
+      "pubDate": "2026-12-15T14:48:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     }
