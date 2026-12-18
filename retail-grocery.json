@@ -1,22 +1,40 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-18T00:02:23.339Z",
+  "publishedAt": "2026-12-18T08:59:35.259Z",
   "itemsFr": [
     {
-      "title": "Au-delà de l'engouement pour les humanoïdes : cinq façons dont l'IA physique transformera les ateliers en 2027",
-      "excerpt": "Si l'intelligence artificielle a fait ses premiers pas dans l'industrie, elle s'imposera en 2027, notamment avec l'IA physique. Cinq prédictions pour…",
-      "link": "https://www.journaldunet.com/intelligence-artificielle/1560465-au-dela-de-l-engouement-pour-les-humanoides-cinq-facons-dont-l-ia-physique-transformera-les-ateliers-en-2027/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-17T17:20:02.000Z",
+      "title": "PG Software : au cœur de la distribution logicielle des entreprises françaises",
+      "excerpt": "TOPICS INDEX · Topics Index · 18/12/2026 Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la tech et l’innovation. Recevoir la…",
+      "link": "https://www.frenchweb.fr/pg-software-au-c-ur-de-la-distribution-logicielle-des-entreprises-francaises/900000126?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-18T08:54:53.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Marchés publics : la part de l'IA a triplé en trois ans, mais l'achat public apprend encore",
-      "excerpt": "59 consultations publiques sur l'IA au BOAMP en 2026, contre 23 en 2023. Mais la commande publique achète d'abord du conseil et de la formation.",
-      "link": "https://www.journaldunet.com/intelligence-artificielle/1560529-marches-publics-la-part-de-l-ia-a-triple-en-trois-ans-mais-l-achat-public-apprend-encore/",
+      "title": "Amazon lance la livraison de produits frais en Ile-de-France",
+      "excerpt": "Le service, annoncé vendredi, exclut la Seine-et-Marne. Il met fin aux partenariats d'Amazon avec Monoprix et Chronodrive.",
+      "link": "https://www.journaldunet.com/retail/1560653-amazon-lance-la-livraison-de-produits-frais-en-ile-de-france/",
       "source": "Journal du Net",
-      "pubDate": "2026-12-17T17:00:02.000Z",
+      "pubDate": "2026-12-18T08:39:32.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "Mistral AI dévoile deux modèles d'intelligence artificielle à poids ouverts avec Nvidia",
+      "excerpt": "Mistral Nano 5, l'un des deux modèles à poids ouverts, peut fonctionner sur un seul processeur graphique. La société française participe à la…",
+      "link": "https://www.journaldunet.com/intelligence-artificielle/1560651-mistral-ai-devoile-deux-modeles-d-intelligence-artificielle-a-poids-ouverts-avec-nvidia/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-18T08:33:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Litchis : la promo maousse costaud d’Intermarché",
+      "excerpt": "Du 17 au 19 décembre, Intermarché offre 34 % de cagnottage sur le litchi de Madagascar, avec un prix de départ à 4,09 €/kg. Selon la veille…",
+      "link": "https://www.olivierdauvers.fr/2026/12/18/litchis-la-promo-maousse-costaud-dintermarche/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-18T07:18:46.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -57,30 +75,12 @@
       "pinned": false
     },
     {
-      "title": "[ L’ŒIL GRANDE CONSO ] Le commerce, c’est l’adaptation locale, la preuve !",
-      "excerpt": "On l’oublie parfois, mais le commerce c’est avant tout l’adaptation à une zone de chalandise. Local first ! Adaptation d’offre ou de prix…",
-      "link": "https://www.olivierdauvers.fr/2026/12/17/loeil-grande-conso-le-commerce-cest-ladaptation-locale-la-preuve/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-17T10:50:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "Cdiscount : une fuite de données personnelles sans compromission des données bancaires",
       "excerpt": "Le site français de commerce en ligne Cdiscount a informé, mardi 15 décembre 2026, une partie de ses clients d'une fuite de données personnelles…",
       "link": "https://www.ecommercemag.fr/retail-1220/cdiscount-une-fuite-de-donnees-personnelles-sans-compromission-des-donnees-bancaires-61809",
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-17T08:12:47.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "OVHCLOUD, 42 % de marge d’EBITDA ajusté et une grève qui s’étend à trois datacenters",
-      "excerpt": "COMPUTE POWER · La rédaction · 16/12/2026 Cinq ans après son introduction en Bourse, OVHcloud vient de franchir une étape particulièrement attendue…",
-      "link": "https://www.frenchweb.fr/ovhcloud-42-de-marge-d-ebitda-ajuste-et-une-greve-qui-s-etend-a-trois-datacenters/900000123?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-16T16:13:28.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
@@ -94,6 +94,15 @@
     }
   ],
   "itemsEn": [
+    {
+      "title": "Amazon tests robot-assisted delivery",
+      "excerpt": "Amazon is testing new collaborative robots designed to help its delivery associates during deliveries",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8829/amazon-tests-robot-assisted-delivery/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-18T00:00:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
     {
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "excerpt": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
@@ -149,6 +158,15 @@
       "pinned": false
     },
     {
+      "title": "AI chatbots not too accurate when it comes to prices",
+      "excerpt": "AI chatbots, which shoppers are increasingly tapping for holiday shopping this year, aren't proving super reliable when it comes to prices. A test of…",
+      "link": "https://www.retailcustomerexperience.com/news/ai-chatbots-not-too-accurate-when-it-comes-to-prices/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-17T11:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
       "title": "Costco expanding its relevance, deepens customer loyalty",
       "excerpt": "Costco is capturing a bigger share of established shoppers' spending, expanding its relevance for everyday purchases and attracting households beyond…",
       "link": "https://www.retailcustomerexperience.com/news/costco-expanding-its-relevance-deepens-customer-loyalty/",
@@ -158,12 +176,12 @@
       "pinned": false
     },
     {
-      "title": "AI chatbots not too accurate when it comes to prices",
-      "excerpt": "AI chatbots, which shoppers are increasingly tapping for holiday shopping this year, aren't proving super reliable when it comes to prices. A test of…",
-      "link": "https://www.retailcustomerexperience.com/news/ai-chatbots-not-too-accurate-when-it-comes-to-prices/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-17T11:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "title": "The Fragrance Shop transforms IM with AI",
+      "excerpt": "Fragrance retailer The Fragrance Shop is working with UiPath to transform its inventory management with AI",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8827/the-fragrance-shop-transforms-im-with-ai/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
