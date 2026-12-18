@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-17T19:28:21.579Z",
+  "publishedAt": "2026-12-18T00:02:23.339Z",
   "itemsFr": [
     {
       "title": "Au-delà de l'engouement pour les humanoïdes : cinq façons dont l'IA physique transformera les ateliers en 2027",
@@ -95,38 +95,38 @@
   ],
   "itemsEn": [
     {
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "excerpt": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-17T22:55:45.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "New York City passes bill tightening oversight on Amazon delivery model",
+      "excerpt": "Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from becoming…",
+      "link": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-17T22:01:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
+      "excerpt": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
+      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-17T21:03:48.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "NRF: Super Saturday will set record-breaking numbers",
       "excerpt": "A full six days before Christmas, shoppers are expected to come out in droves as they look for last-minute gifts and bargains.",
       "link": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
       "source": "Retail Dive",
       "pubDate": "2026-12-17T17:16:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
-      "excerpt": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
-      "link": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-17T17:13:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "excerpt": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its…",
-      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-17T17:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
-      "excerpt": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
-      "link": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-17T16:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -149,12 +149,21 @@
       "pinned": false
     },
     {
-      "title": "The Fragrance Shop transforms IM with AI",
-      "excerpt": "Fragrance retailer The Fragrance Shop is working with UiPath to transform its inventory management with AI",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8827/the-fragrance-shop-transforms-im-with-ai/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-17T00:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "title": "Costco expanding its relevance, deepens customer loyalty",
+      "excerpt": "Costco is capturing a bigger share of established shoppers' spending, expanding its relevance for everyday purchases and attracting households beyond…",
+      "link": "https://www.retailcustomerexperience.com/news/costco-expanding-its-relevance-deepens-customer-loyalty/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-17T11:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "AI chatbots not too accurate when it comes to prices",
+      "excerpt": "AI chatbots, which shoppers are increasingly tapping for holiday shopping this year, aren't proving super reliable when it comes to prices. A test of…",
+      "link": "https://www.retailcustomerexperience.com/news/ai-chatbots-not-too-accurate-when-it-comes-to-prices/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-17T11:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
@@ -164,15 +173,6 @@
       "source": "Food Dive",
       "pubDate": "2026-12-16T14:26:22.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Fame filter: AI shopping assistants recommend products, not famous founders",
-      "excerpt": "Celebrity names can get a brand onto the shelf, but an exploratory test suggests the product has to earn its AI recommendation",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8828/fame-filter:-ai-shopping-assistants-recommend-products-not-famous-founders/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-16T00:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
