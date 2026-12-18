@@ -1,40 +1,58 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-18T08:59:35.259Z",
+  "publishedAt": "2026-12-18T15:38:53.465Z",
   "itemsFr": [
+    {
+      "title": "Formation professionnelle : comment savoir si les collaborateurs ont réellement progressé ?",
+      "excerpt": "Les entreprises investissent dans le développement des compétences de leurs collaborateurs. Mais disposent-elles des bons critères pour en constater…",
+      "link": "https://www.journaldunet.com/management/formation/1560639-formation-professionnelle-comment-savoir-si-les-collaborateurs-ont-reellement-progresse/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-18T10:32:25.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "Comment Leclerc cible 39 magasins Gifi pour se diversifier",
+      "excerpt": "La liste des notifications auprès de l’Autorité de la concurrence continue de s’allonger : il y a maintenant 39 magasins Gifi dans le viseur de…",
+      "link": "https://www.olivierdauvers.fr/2026/12/18/comment-leclerc-cible-33-magasins-gifi-pour-se-diversifier/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-18T10:20:56.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Amazon veut conquérir le marché des courses alimentaires en France",
+      "excerpt": "En lançant sa propre offre de produits frais en Île-de-France, Amazon accélère sa diversification dans l'alimentaire. Une offensive qui traduit les…",
+      "link": "https://www.ecommercemag.fr/retail-1220/amazon-veut-conquerir-le-marche-des-courses-alimentaires-en-france-61817",
+      "source": "Ecommerce Mag",
+      "pubDate": "2026-12-18T09:37:11.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Black Friday : le vrai bilan se lit au prix plein",
+      "excerpt": "Les enseignes dressent en ce moment le bilan de leur Peak Season en termes de volumes. C'est la mauvaise unité de compte.",
+      "link": "https://www.journaldunet.com/retail/1560519-black-friday-le-vrai-bilan-se-lit-au-prix-plein/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-18T09:32:02.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "Food : Amazon de retour aux affaires",
+      "excerpt": "C’était très prévisible pour ne pas dire attendu depuis l’arrêt unilatéral des collaborations avec Monoprix et Chronodrive que j’avais révélées ici…",
+      "link": "https://www.olivierdauvers.fr/2026/12/18/food-amazon-de-retour-aux-affaires/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-18T09:19:41.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "PG Software : au cœur de la distribution logicielle des entreprises françaises",
       "excerpt": "TOPICS INDEX · Topics Index · 18/12/2026 Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la tech et l’innovation. Recevoir la…",
       "link": "https://www.frenchweb.fr/pg-software-au-c-ur-de-la-distribution-logicielle-des-entreprises-francaises/900000126?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
       "source": "FrenchWeb",
       "pubDate": "2026-12-18T08:54:53.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Amazon lance la livraison de produits frais en Ile-de-France",
-      "excerpt": "Le service, annoncé vendredi, exclut la Seine-et-Marne. Il met fin aux partenariats d'Amazon avec Monoprix et Chronodrive.",
-      "link": "https://www.journaldunet.com/retail/1560653-amazon-lance-la-livraison-de-produits-frais-en-ile-de-france/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-18T08:39:32.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Mistral AI dévoile deux modèles d'intelligence artificielle à poids ouverts avec Nvidia",
-      "excerpt": "Mistral Nano 5, l'un des deux modèles à poids ouverts, peut fonctionner sur un seul processeur graphique. La société française participe à la…",
-      "link": "https://www.journaldunet.com/intelligence-artificielle/1560651-mistral-ai-devoile-deux-modeles-d-intelligence-artificielle-a-poids-ouverts-avec-nvidia/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-18T08:33:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Litchis : la promo maousse costaud d’Intermarché",
-      "excerpt": "Du 17 au 19 décembre, Intermarché offre 34 % de cagnottage sur le litchi de Madagascar, avec un prix de départ à 4,09 €/kg. Selon la veille…",
-      "link": "https://www.olivierdauvers.fr/2026/12/18/litchis-la-promo-maousse-costaud-dintermarche/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-18T07:18:46.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -66,24 +84,6 @@
       "pinned": false
     },
     {
-      "title": "[ PRIX ] Décembre à nouveau en déflation !",
-      "excerpt": "Ça surprendra évidemment encore, mais le thermomètre mensuel de Circana affiche – 0,2 % sur les prix PGC / Frais LS. C’est le troisième mois…",
-      "link": "https://www.olivierdauvers.fr/2026/12/17/prix-decembre-a-nouveau-en-deflation/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-17T11:02:49.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Cdiscount : une fuite de données personnelles sans compromission des données bancaires",
-      "excerpt": "Le site français de commerce en ligne Cdiscount a informé, mardi 15 décembre 2026, une partie de ses clients d'une fuite de données personnelles…",
-      "link": "https://www.ecommercemag.fr/retail-1220/cdiscount-une-fuite-de-donnees-personnelles-sans-compromission-des-donnees-bancaires-61809",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-17T08:12:47.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
       "title": "FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique",
       "excerpt": "L’article FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique est apparu en premier sur Maddyness - Le…",
       "link": "https://www.maddyness.com/2026/12/16/fdj-united-sopht-decarboner-informatique/",
@@ -94,6 +94,42 @@
     }
   ],
   "itemsEn": [
+    {
+      "title": "Grocery store sales trends reveal changing tides in packaging",
+      "excerpt": "McKinsey says packaging suppliers may need “bolder portfolio choices” to capture growing segments.",
+      "link": "https://www.fooddive.com/news/grocery-store-sales-trends-reveal-changing-tides-in-packaging/877280/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-18T14:57:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Grocers focus on meal deals for winter holidays",
+      "excerpt": "Several supermarket chains, including Wegmans and Walmart, are offering bundles with ham as the centerpiece.",
+      "link": "https://www.grocerydive.com/news/grocers-ham-meal-deals-winter-holidays-walmart-wegmans/886242/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-18T14:50:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Kroger launches app feature to make dinner decisions easier",
+      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-18T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Bristol Farms expands Simbe chainwide",
+      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
+      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-18T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Amazon tests robot-assisted delivery",
       "excerpt": "Amazon is testing new collaborative robots designed to help its delivery associates during deliveries",
@@ -149,33 +185,6 @@
       "pinned": false
     },
     {
-      "title": "Top grocery M&A deals of 2026",
-      "excerpt": "Deals announced this year include Kroger’s plan to acquire Giant Eagle, Giunta’s Meat Farms' purchase of King Kullen and Winn-Dixie’s sale of five…",
-      "link": "https://www.grocerydive.com/news/top-merger-acquisition-grocery-2026/885930/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-17T15:38:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "AI chatbots not too accurate when it comes to prices",
-      "excerpt": "AI chatbots, which shoppers are increasingly tapping for holiday shopping this year, aren't proving super reliable when it comes to prices. A test of…",
-      "link": "https://www.retailcustomerexperience.com/news/ai-chatbots-not-too-accurate-when-it-comes-to-prices/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-17T11:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Costco expanding its relevance, deepens customer loyalty",
-      "excerpt": "Costco is capturing a bigger share of established shoppers' spending, expanding its relevance for everyday purchases and attracting households beyond…",
-      "link": "https://www.retailcustomerexperience.com/news/costco-expanding-its-relevance-deepens-customer-loyalty/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-17T11:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
       "title": "The Fragrance Shop transforms IM with AI",
       "excerpt": "Fragrance retailer The Fragrance Shop is working with UiPath to transform its inventory management with AI",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8827/the-fragrance-shop-transforms-im-with-ai/",
@@ -190,15 +199,6 @@
       "link": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
       "source": "Food Dive",
       "pubDate": "2026-12-16T14:26:22.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Grocery inflation spikes as tomato prices soar",
-      "excerpt": "Food-at-home prices rose at a 3.1% annual clip in November, according to the Bureau of Labor Statistics, the highest level since mid-2023.",
-      "link": "https://www.fooddive.com/news/grocery-inflation-spikes-as-tomato-prices-soar/877283/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-15T14:48:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     }
