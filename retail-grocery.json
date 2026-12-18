@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-18T15:38:53.465Z",
+  "publishedAt": "2026-12-18T21:26:24.269Z",
   "itemsFr": [
+    {
+      "title": "ALAN prépare son entrée sur le marché de l’assurance pour chiens et chats",
+      "excerpt": "ALAN prépare son entrée sur le marché de l’assurance pour chiens et chats",
+      "link": "https://www.frenchweb.fr/breaking-news/alan-prepare-son-entree-sur-le-marche-de-l-assurance-pour-chiens-et-chats/27afdda2-6ffb-4ae9-8e52-4877bc43928f?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-18T15:59:45.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Formation professionnelle : comment savoir si les collaborateurs ont réellement progressé ?",
       "excerpt": "Les entreprises investissent dans le développement des compétences de leurs collaborateurs. Mais disposent-elles des bons critères pour en constater…",
@@ -12,8 +21,8 @@
       "pinned": false
     },
     {
-      "title": "Comment Leclerc cible 39 magasins Gifi pour se diversifier",
-      "excerpt": "La liste des notifications auprès de l’Autorité de la concurrence continue de s’allonger : il y a maintenant 39 magasins Gifi dans le viseur de…",
+      "title": "Comment Leclerc cible 44 magasins Gifi pour se diversifier",
+      "excerpt": "La liste des notifications auprès de l’Autorité de la concurrence continue de s’allonger : il y a maintenant 44 magasins Gifi dans le viseur de…",
       "link": "https://www.olivierdauvers.fr/2026/12/18/comment-leclerc-cible-33-magasins-gifi-pour-se-diversifier/",
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-18T10:20:56.000Z",
@@ -73,27 +82,45 @@
       "pubDate": "2026-12-17T13:48:27.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
+    }
+  ],
+  "itemsEn": [
+    {
+      "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
+      "excerpt": "The plant-based company's board said new leadership is needed as financial performance has \"not met expectations.\"",
+      "link": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-18T20:42:00.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
     },
     {
-      "title": "Export 2027, comment la tech française peut choisir ses marchés",
-      "excerpt": "PARTNER'S VOICE · Partner's Voice · 17/12/2026 Où engager ses moyens quand plusieurs pays paraissent prometteurs ? Pour les PME et ETI de la tech, la…",
-      "link": "https://www.frenchweb.fr/export-2027-comment-la-tech-francaise-peut-choisir-ses-marches/900000125?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-17T12:56:59.000Z",
+      "title": "Where are the holiday mall shoppers?",
+      "excerpt": "There’s one less Saturday in the season this year and Black Friday provided a boost, but footfall began to slow down even earlier for many mall…",
+      "link": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-18T16:59:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique",
-      "excerpt": "L’article FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique est apparu en premier sur Maddyness - Le…",
-      "link": "https://www.maddyness.com/2026/12/16/fdj-united-sopht-decarboner-informatique/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-16T10:00:02.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "title": "NYC’s surveillance pricing ban takes effect",
+      "excerpt": "The law allows the city to investigate suspected violators and issue fines, though it carves out exceptions for real discounts, loyalty programs and…",
+      "link": "https://www.grocerydive.com/news/nycs-surveillance-pricing-ban-takes-effect/886299/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-18T15:46:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
-    }
-  ],
-  "itemsEn": [
+    },
+    {
+      "title": "Puma slows down, Kourtney Kardashian Barker’s brand inks acquisition deal",
+      "excerpt": "A licensing partner with the athletics company failed to pay its fees, while The Quality Group aims to expand Lemme’s distribution and product lineup.",
+      "link": "https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-18T15:21:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Grocery store sales trends reveal changing tides in packaging",
       "excerpt": "McKinsey says packaging suppliers may need “bolder portfolio choices” to capture growing segments.",
@@ -122,15 +149,6 @@
       "pinned": false
     },
     {
-      "title": "Bristol Farms expands Simbe chainwide",
-      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
-      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-18T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "Amazon tests robot-assisted delivery",
       "excerpt": "Amazon is testing new collaborative robots designed to help its delivery associates during deliveries",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8829/amazon-tests-robot-assisted-delivery/",
@@ -140,20 +158,20 @@
       "pinned": false
     },
     {
+      "title": "Bristol Farms expands Simbe chainwide",
+      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
+      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-18T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
       "excerpt": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
       "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
       "source": "TechCrunch",
       "pubDate": "2026-12-17T22:55:45.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "New York City passes bill tightening oversight on Amazon delivery model",
-      "excerpt": "Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from becoming…",
-      "link": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-17T22:01:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
@@ -167,39 +185,12 @@
       "pinned": false
     },
     {
-      "title": "NRF: Super Saturday will set record-breaking numbers",
-      "excerpt": "A full six days before Christmas, shoppers are expected to come out in droves as they look for last-minute gifts and bargains.",
-      "link": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-17T17:16:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Costco added nearly 80M trips over the past year",
-      "excerpt": "The club retailer gained more than 4 million new households during the 52-week period that ended Nov. 1, raising the pressure on other grocers…",
-      "link": "https://www.grocerydive.com/news/costco-adding-grocery-trips-2026/886124/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-17T15:44:10.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "The Fragrance Shop transforms IM with AI",
       "excerpt": "Fragrance retailer The Fragrance Shop is working with UiPath to transform its inventory management with AI",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8827/the-fragrance-shop-transforms-im-with-ai/",
       "source": "Retail Technology",
       "pubDate": "2026-12-17T00:00:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Del Monte to cut 3,000 jobs as it consolidates its banana footprint",
-      "excerpt": "The fresh produce company is closing 11 farms in Costa Rica, as production expenses far exceed grocery store prices for the fruit.",
-      "link": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-16T14:26:22.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     }
   ]
