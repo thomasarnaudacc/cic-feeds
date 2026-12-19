@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-19T16:16:19.139Z",
+  "publishedAt": "2026-12-19T20:43:20.322Z",
   "itemsFr": [
     {
       "title": "Les versements des pensions de retraite sont décalés en janvier : les caisses de retraite modifient aussi les montants",
@@ -9,6 +9,15 @@
       "source": "Journal du Net",
       "pubDate": "2026-12-19T06:05:03.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Associé à la proposition de reprise la plus ambitieuse, Intermarché lorgne sur 24 Gifi",
+      "excerpt": "Gifi suscite bien des convoitises… Après l’intérêt de Leclerc (que j’ai largement chroniqué cette semaine, revoir ici), voici Intermarché qui monte à…",
+      "link": "https://www.olivierdauvers.fr/2026/12/19/associe-a-la-proposition-de-reprise-la-plus-ambitieuse-intermarche-lorgne-sur-24-gifi/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-19T00:25:00.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -45,15 +54,6 @@
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-18T09:37:11.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Food : Amazon de retour aux affaires",
-      "excerpt": "C’était très prévisible pour ne pas dire attendu depuis l’arrêt unilatéral des collaborations avec Monoprix et Chronodrive que j’avais révélées ici…",
-      "link": "https://www.olivierdauvers.fr/2026/12/18/food-amazon-de-retour-aux-affaires/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-18T09:19:41.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
@@ -158,30 +158,12 @@
       "pinned": false
     },
     {
-      "title": "Kroger launches app feature to make dinner decisions easier",
-      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-18T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "Amazon tests robot-assisted delivery",
       "excerpt": "Amazon is testing new collaborative robots designed to help its delivery associates during deliveries",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8829/amazon-tests-robot-assisted-delivery/",
       "source": "Retail Technology",
       "pubDate": "2026-12-18T00:00:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Bristol Farms expands Simbe chainwide",
-      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
-      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-18T11:00:00.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
