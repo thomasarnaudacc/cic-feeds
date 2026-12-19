@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-19T03:10:19.430Z",
+  "publishedAt": "2026-12-19T11:14:54.863Z",
   "itemsFr": [
+    {
+      "title": "Les versements des pensions de retraite sont décalés en janvier : les caisses de retraite modifient aussi les montants",
+      "excerpt": "Les pensions de retraite versées en janvier n'arriveront pas aux dates habituelles. Les caisses de retraite modifient le calendrier des paiements et…",
+      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560627-hf1-pension-retraite-virement-decales/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-19T06:05:03.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
     {
       "title": "ALAN prépare son entrée sur le marché de l’assurance pour chiens et chats",
       "excerpt": "ALAN prépare son entrée sur le marché de l’assurance pour chiens et chats",
@@ -36,15 +45,6 @@
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-18T09:37:11.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Black Friday : le vrai bilan se lit au prix plein",
-      "excerpt": "Les enseignes dressent en ce moment le bilan de leur Peak Season en termes de volumes. C'est la mauvaise unité de compte.",
-      "link": "https://www.journaldunet.com/retail/1560519-black-friday-le-vrai-bilan-se-lit-au-prix-plein/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-18T09:32:02.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
@@ -158,9 +158,9 @@
       "pinned": false
     },
     {
-      "title": "Bristol Farms expands Simbe chainwide",
-      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
-      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
+      "title": "Kroger launches app feature to make dinner decisions easier",
+      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
       "category": "GRAND ANGLE",
@@ -176,9 +176,9 @@
       "pinned": false
     },
     {
-      "title": "Kroger launches app feature to make dinner decisions easier",
-      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
+      "title": "Bristol Farms expands Simbe chainwide",
+      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
+      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
       "category": "GRAND ANGLE",
