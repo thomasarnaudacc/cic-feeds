@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-18T21:26:24.269Z",
+  "publishedAt": "2026-12-19T03:10:19.430Z",
   "itemsFr": [
     {
       "title": "ALAN prépare son entrée sur le marché de l’assurance pour chiens et chats",
@@ -86,6 +86,24 @@
   ],
   "itemsEn": [
     {
+      "title": "Cybersecurity leaders are not alright",
+      "excerpt": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and…",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-19T02:45:00.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't…",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-18T23:43:27.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
       "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
       "excerpt": "The plant-based company's board said new leadership is needed as financial performance has \"not met expectations.\"",
       "link": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
@@ -140,9 +158,9 @@
       "pinned": false
     },
     {
-      "title": "Kroger launches app feature to make dinner decisions easier",
-      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
+      "title": "Bristol Farms expands Simbe chainwide",
+      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
+      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
       "category": "GRAND ANGLE",
@@ -158,29 +176,11 @@
       "pinned": false
     },
     {
-      "title": "Bristol Farms expands Simbe chainwide",
-      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
-      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
+      "title": "Kroger launches app feature to make dinner decisions easier",
+      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "excerpt": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-17T22:55:45.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
-      "excerpt": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
-      "link": "https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-17T21:03:48.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
