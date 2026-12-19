@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-19T20:43:20.322Z",
+  "publishedAt": "2026-12-19T23:39:18.308Z",
   "itemsFr": [
     {
       "title": "Les versements des pensions de retraite sont décalés en janvier : les caisses de retraite modifient aussi les montants",
@@ -86,20 +86,20 @@
   ],
   "itemsEn": [
     {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "excerpt": "NYC passed a separate ban on December 12.",
+      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-19T21:26:42.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
       "title": "Cybersecurity leaders are not alright",
       "excerpt": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and…",
       "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
       "source": "TechCrunch",
       "pubDate": "2026-12-19T02:45:00.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "excerpt": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't…",
-      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-18T23:43:27.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
@@ -158,12 +158,30 @@
       "pinned": false
     },
     {
+      "title": "Bristol Farms expands Simbe chainwide",
+      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
+      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-18T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "Amazon tests robot-assisted delivery",
       "excerpt": "Amazon is testing new collaborative robots designed to help its delivery associates during deliveries",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8829/amazon-tests-robot-assisted-delivery/",
       "source": "Retail Technology",
       "pubDate": "2026-12-18T00:00:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Kroger launches app feature to make dinner decisions easier",
+      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-18T11:00:00.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
