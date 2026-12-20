@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-20T14:58:30.024Z",
+  "publishedAt": "2026-12-20T19:04:34.718Z",
   "itemsFr": [
     {
       "title": "Les salariés licenciés ou en rupture conventionnelle en 2026 paieront un nouvel impôt en fonction de leur indemnités",
@@ -21,7 +21,7 @@
       "pinned": false
     },
     {
-      "title": "Associé à la proposition de reprise la plus ambitieuse, Intermarché lorgne sur 24 Gifi",
+      "title": "Associé à la proposition de reprise la plus ambitieuse, Intermarché lorgne 24 Gifi",
       "excerpt": "Gifi suscite bien des convoitises… Après l’intérêt de Leclerc (que j’ai largement chroniqué cette semaine, revoir ici), voici Intermarché qui monte à…",
       "link": "https://www.olivierdauvers.fr/2026/12/19/associe-a-la-proposition-de-reprise-la-plus-ambitieuse-intermarche-lorgne-sur-24-gifi/",
       "source": "Olivier Dauvers",
@@ -86,21 +86,21 @@
   ],
   "itemsEn": [
     {
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-20T17:05:00.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
       "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
       "excerpt": "NYC passed a separate ban on December 12.",
       "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
       "source": "TechCrunch",
       "pubDate": "2026-12-19T21:26:42.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Cybersecurity leaders are not alright",
-      "excerpt": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and…",
-      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-19T02:45:00.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
@@ -158,9 +158,9 @@
       "pinned": false
     },
     {
-      "title": "Bristol Farms expands Simbe chainwide",
-      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
-      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
+      "title": "Kroger launches app feature to make dinner decisions easier",
+      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
       "category": "GRAND ANGLE",
@@ -176,9 +176,9 @@
       "pinned": false
     },
     {
-      "title": "Kroger launches app feature to make dinner decisions easier",
-      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
+      "title": "Bristol Farms expands Simbe chainwide",
+      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
+      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
       "category": "GRAND ANGLE",
