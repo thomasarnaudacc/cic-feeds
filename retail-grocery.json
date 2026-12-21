@@ -1,7 +1,34 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-21T00:03:06.613Z",
+  "publishedAt": "2026-12-21T09:54:42.049Z",
   "itemsFr": [
+    {
+      "title": "Le devis est signé. Le \" petit ajout \" reste à décider",
+      "excerpt": "Une demande ajoutée en cours de prestation peut modifier le prix, la livraison ou le travail d'une autre personne. Rendez ce choix visible avant de…",
+      "link": "https://www.journaldunet.com/management/commercial/1560751-le-devis-est-signe-le-petit-ajout-reste-a-decider/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-21T09:13:06.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "SaaSpocalypse : et si le vrai risque pour les éditeurs de logiciels était leur modèle de prix ?",
+      "excerpt": "L’article SaaSpocalypse : et si le vrai risque pour les éditeurs de logiciels était leur modèle de prix ? est apparu en premier sur Maddyness - Le…",
+      "link": "https://www.maddyness.com/2026/12/21/saas-ia-editeurs-repenser-modele-prix-facturation/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-21T08:00:04.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "L’affiche est un média, contre-exemple…",
+      "excerpt": "On l’oublie souvent, mais l’affiche en magasin est un véritable média. Et répond donc à quelques règles 😉 A commencer par la compréhension du…",
+      "link": "https://www.olivierdauvers.fr/2026/12/21/laffiche-est-un-media-contre-exemple/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-21T06:49:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Les salariés licenciés ou en rupture conventionnelle en 2026 paieront un nouvel impôt en fonction de leur indemnités",
       "excerpt": "Le budget 2027 prévoit désormais que le indemnités sont soumises à l'impôt sur le revenu au-delà d'un certain seuil.",
@@ -9,15 +36,6 @@
       "source": "Journal du Net",
       "pubDate": "2026-12-20T06:05:02.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Un nouveau plafond de pension est mis en place pour les retraités qui échapperont ainsi aux prélèvement sociaux",
-      "excerpt": "Chaque mois les caisse de retraite appliquent jusqu'à 3 prélèvements sociaux sur les pensions de retraite versées aux seniors. 5 millions de…",
-      "link": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560663-hf1-pension-retraite-csg-crds-casa/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-20T05:55:02.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
@@ -35,15 +53,6 @@
       "link": "https://www.frenchweb.fr/breaking-news/alan-prepare-son-entree-sur-le-marche-de-l-assurance-pour-chiens-et-chats/27afdda2-6ffb-4ae9-8e52-4877bc43928f?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
       "source": "FrenchWeb",
       "pubDate": "2026-12-18T15:59:45.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Comment Leclerc cible 44 magasins Gifi pour se diversifier",
-      "excerpt": "La liste des notifications auprès de l’Autorité de la concurrence continue de s’allonger : il y a maintenant 44 magasins Gifi dans le viseur de…",
-      "link": "https://www.olivierdauvers.fr/2026/12/18/comment-leclerc-cible-33-magasins-gifi-pour-se-diversifier/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-18T10:20:56.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -85,6 +94,15 @@
     }
   ],
   "itemsEn": [
+    {
+      "title": "The Growing Importance of Cybersecurity in Global Retail",
+      "excerpt": "What happens when a cyberattack interrupts the systems that keep grocery aisles stocked and convenience stores running? A payment outage can bring…",
+      "link": "https://www.kioskmarketplace.com/resources/the-growing-importance-of-cybersecurity-in-global-retail/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-21T05:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Carrefour adds AI agents to physical retail",
       "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
@@ -167,9 +185,9 @@
       "pinned": false
     },
     {
-      "title": "Bristol Farms expands Simbe chainwide",
-      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
-      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
+      "title": "Kroger launches app feature to make dinner decisions easier",
+      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
       "category": "GRAND ANGLE",
@@ -182,15 +200,6 @@
       "source": "Retail Technology",
       "pubDate": "2026-12-18T00:00:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Kroger launches app feature to make dinner decisions easier",
-      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-18T11:00:00.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     }
   ]
