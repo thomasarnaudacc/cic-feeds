@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-20T19:04:34.718Z",
+  "publishedAt": "2026-12-21T00:03:06.613Z",
   "itemsFr": [
     {
       "title": "Les salariés licenciés ou en rupture conventionnelle en 2026 paieront un nouvel impôt en fonction de leur indemnités",
@@ -86,6 +86,15 @@
   ],
   "itemsEn": [
     {
+      "title": "Carrefour adds AI agents to physical retail",
+      "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8830/carrefour-adds-ai-agents-to-physical-retail/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
       "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
       "excerpt": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
@@ -158,9 +167,9 @@
       "pinned": false
     },
     {
-      "title": "Kroger launches app feature to make dinner decisions easier",
-      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
+      "title": "Bristol Farms expands Simbe chainwide",
+      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
+      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
       "category": "GRAND ANGLE",
@@ -176,21 +185,12 @@
       "pinned": false
     },
     {
-      "title": "Bristol Farms expands Simbe chainwide",
-      "excerpt": "Bristol Farms, a Southern California grocer, is expanding Simbe's Store Intelligence platform chainwide, nearly doubling its use. The grocery chain…",
-      "link": "https://www.retailcustomerexperience.com/news/bristol-farms-expands-simbe-chainwide/",
+      "title": "Kroger launches app feature to make dinner decisions easier",
+      "excerpt": "Grocery chain Kroger has launched \"meals hub,\" a customer-focused feature in its app aimed at making dinner decisions easier The meals hub offers…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-launches-app-feature-to-make-dinner-decisions-easier/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-18T11:00:00.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "The Fragrance Shop transforms IM with AI",
-      "excerpt": "Fragrance retailer The Fragrance Shop is working with UiPath to transform its inventory management with AI",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8827/the-fragrance-shop-transforms-im-with-ai/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-17T00:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     }
   ]
