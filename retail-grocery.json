@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-22T09:42:20.275Z",
+  "publishedAt": "2026-12-22T18:31:24.467Z",
   "itemsFr": [
+    {
+      "title": "[ ÉTUDE EXCLU ] Que font les clients en cas de déréférencement de leur marque ? L’exemple Sodebo/Intermarché…",
+      "excerpt": "C’était l’un des premiers conflits de la saison 2026/27 des négos : Intermarché et Sodebo. L’espace de quelques semaines, les références du leader…",
+      "link": "https://www.olivierdauvers.fr/2026/12/22/etude-exclu-que-font-les-clients-en-cas-de-dereferencement-de-leur-marque-lexemple-sodebo-intermarche/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-22T16:10:42.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Bijou signé : ce qui fait sa valeur à la revente",
       "excerpt": "Une grande signature ne fait pas, à elle seule, le prix d'un bijou. Poinçons, atelier, état, écrin et papiers : ce qu'un professionnel vérifie avant…",
@@ -36,15 +45,6 @@
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-22T07:05:50.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "[ EXCLU ] Que valent les prix Amazon Fresh ?",
-      "excerpt": "Suite de mon voyage au pays d’Amazon Fresh (revoir mon test hier, ici). Le nerf de la guerre à présent… Le prix ! Avec la complicité d’A3 Distrib…",
-      "link": "https://www.olivierdauvers.fr/2026/12/21/exclu-que-valent-les-prix-amazon-fresh/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-21T15:01:59.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
@@ -95,56 +95,83 @@
   ],
   "itemsEn": [
     {
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "excerpt": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the…",
-      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-21T21:55:48.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "excerpt": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-21T21:35:40.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Walmart touts last-minute holiday delivery options",
-      "excerpt": "The retailer has beefed up its delivery options for shoppers with items left on their holiday shopping lists as Christmas fast approaches.",
-      "link": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436/",
+      "title": "Amazon finds an outside shopping bot it can live with",
+      "excerpt": "In a surprise move, the e-commerce giant has partnered with AI agent platform Instinct, though customers have to check out via Alexa for Shopping.",
+      "link": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
       "source": "Retail Dive",
-      "pubDate": "2026-12-21T16:52:00.000Z",
+      "pubDate": "2026-12-22T17:08:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
-      "excerpt": "The retailer is taking action to trim its expenses on the back of an 11% revenue decline in its latest quarter.",
-      "link": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438/",
+      "title": "How c-stores are built to win with GLP-1 customers",
+      "excerpt": "Shoppers who take the weight loss medications are still looking for the taste and indulgence convenience retailers provide, just in slightly…",
+      "link": "https://www.fooddive.com/news/how-c-stores-are-built-to-win-with-glp-1-customers/886554/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-22T16:24:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "excerpt": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-22T15:45:15.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Sizing up 2026: A look back at our top grocery forecasts",
+      "excerpt": "At the start of the year, Grocery Dive predicted that retailers would see GLP-1s shift food consumption and more shopper interest in multicultural…",
+      "link": "https://www.grocerydive.com/news/grading-2026-top-grocery-trends/886263/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-22T15:43:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Hy-Vee to acquire 11 stores from family-owned grocer",
+      "excerpt": "The Midwest grocer plans to purchase McKeever’s 10 Price Chopper stores as well as the McKeever’s Market & Eatery.",
+      "link": "https://www.grocerydive.com/news/hy-vee-expansion-acquisition-mkeevers-price-chopper-kansas-city/886527/",
+      "source": "Grocery Dive",
+      "pubDate": "2026-12-22T14:43:45.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "The Backroom: Looking at retail’s big picture in 2027 with Doug Stephens",
+      "excerpt": "The retail strategy consultant talks about why caring about more than just shareholders is good for business — and society at large.",
+      "link": "https://www.retaildive.com/news/podcast-the-backroom-doug-stephens-2026-consumers-retailers-reflection/886341/",
       "source": "Retail Dive",
-      "pubDate": "2026-12-21T16:27:00.000Z",
+      "pubDate": "2026-12-22T14:31:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Produce sales rise even as shoppers buy less",
-      "excerpt": "Higher prices drove dollar sales gains for fresh fruits and vegetables in November, but the quantity sold fell, 210 Analytics reported.",
-      "link": "https://www.grocerydive.com/news/produce-sales-november-2026-circana-210-analytics/886185/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-21T15:51:00.000Z",
-      "category": "GRAND ANGLE",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-22T13:33:18.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
-      "title": "Top grocery CEO changes in 2026",
-      "excerpt": "Kroger, Ahold Delhaize and Sprouts Farmers Market were among the approximately 20 retailers that named new chief executives this year.",
-      "link": "https://www.grocerydive.com/news/major-grocery-ceo-changes-2026/874971/",
-      "source": "Grocery Dive",
-      "pubDate": "2026-12-21T15:51:00.000Z",
+      "title": "Lidl adds AI-powered cameras to self-checkouts",
+      "excerpt": "Lidl GB, the British arm of German discount supermarket chain Lidl, is adding AI-powered cameras to self-checkouts as part of a roughly $156 million…",
+      "link": "https://www.retailcustomerexperience.com/news/lidl-adds-ai-powered-cameras-to-self-checkouts/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-22T11:00:00.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
+      "title": "Best Buy launches experiential shopping spaces",
+      "excerpt": "Electronics retailer Best Buy is launching three experiential shopping spaces in select stores. The three experiences are WeTheHobby, for trading…",
+      "link": "https://www.retailcustomerexperience.com/news/best-buy-launches-experiential-shopping-spaces/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-21T11:00:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -158,39 +185,12 @@
       "pinned": false
     },
     {
-      "title": "Best Buy launches experiential shopping spaces",
-      "excerpt": "Electronics retailer Best Buy is launching three experiential shopping spaces in select stores. The three experiences are WeTheHobby, for trading…",
-      "link": "https://www.retailcustomerexperience.com/news/best-buy-launches-experiential-shopping-spaces/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-21T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Why AI discovery is forcing brands to rethink search and retail media",
-      "excerpt": "Ever since marketplace search became a major battleground for e-commerce, brands have often managed organic search and retail media through different…",
-      "link": "https://www.retailcustomerexperience.com/blogs/why-ai-discovery-is-forcing-brands-to-rethink-search-and-retail-media/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-21T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
-      "excerpt": "The plant-based company's board said new leadership is needed as financial performance has \"not met expectations.\"",
+      "excerpt": "The plant-based food company’s board said new leadership is needed as financial performance has “not met expectations.”",
       "link": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
       "source": "Food Dive",
       "pubDate": "2026-12-18T20:42:00.000Z",
       "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "Grocery store sales trends reveal changing tides in packaging",
-      "excerpt": "McKinsey says packaging suppliers may need “bolder portfolio choices” to capture growing segments.",
-      "link": "https://www.fooddive.com/news/grocery-store-sales-trends-reveal-changing-tides-in-packaging/877280/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-18T14:57:00.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
