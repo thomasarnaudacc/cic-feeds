@@ -1,22 +1,31 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-23T00:53:44.588Z",
+  "publishedAt": "2026-12-23T09:23:05.635Z",
   "itemsFr": [
     {
-      "title": "Pour les fans de marketing… : le chocolat (à l’orange) en forme d’orange",
-      "excerpt": "Ici, au-delà d’informer et d’analyser, je balance (souvent le samedi 🤣) et j’encense ! Aujourd’hui, j’encense… Quelle cohérence entre le produit (un…",
-      "link": "https://www.olivierdauvers.fr/2026/12/22/pour-les-fans-de-marketing-le-chocolat-en-forme-dorange/",
+      "title": "[ TOUS LES JOURS DU NOUVEAU ! ] GiFi : découvrez la liste des… 64 magasins que Leclerc veut à présent reprendre !",
+      "excerpt": "La soif de croissance des adhérents Leclerc sera difficile à étancher… Profitant du redressement judiciaire de GiFi, ils espèrent reprendre désormais…",
+      "link": "https://www.olivierdauvers.fr/2026/12/23/tous-les-jours-du-nouveau-gifi-decouvrez-la-liste-des-64-magasins-que-leclerc-veut-a-present-reprendre/",
       "source": "Olivier Dauvers",
-      "pubDate": "2026-12-22T19:48:34.000Z",
+      "pubDate": "2026-12-23T08:06:57.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "[ ÉTUDE EXCLU ] Que font les clients en cas de déréférencement de leur marque ? L’exemple Sodebo/Intermarché…",
-      "excerpt": "C’était l’un des premiers conflits de la saison 2026/27 des négos : Intermarché et Sodebo. L’espace de quelques semaines, les références du leader…",
-      "link": "https://www.olivierdauvers.fr/2026/12/22/etude-exclu-que-font-les-clients-en-cas-de-dereferencement-de-leur-marque-lexemple-sodebo-intermarche/",
+      "title": "Google Ads : quand l'intelligence artificielle optimise le mauvais objectif",
+      "excerpt": "Les conversions augmentent, mais les ventes reculent. Et si Google Ads optimisait parfaitement le mauvais objectif ?",
+      "link": "https://www.journaldunet.com/adtech/1560681-google-ads-quand-l-intelligence-artificielle-optimise-le-mauvais-objectif/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-23T07:57:25.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Via la centrale Everest, Intermarché sanctionne déjà ses fournisseurs ! La preuve en infographies…",
+      "excerpt": "C’est une information de La Lettre : Intermarché sanctionne (déjà !) plusieurs fournisseurs, parmi lesquels Mondelez, Danone, Kronenbourg et Magnum…",
+      "link": "https://www.olivierdauvers.fr/2026/12/23/via-la-centrale-everest-intermarche-sanctionne-deja-ses-fournisseurs-la-preuve-en-infographies/",
       "source": "Olivier Dauvers",
-      "pubDate": "2026-12-22T16:10:42.000Z",
+      "pubDate": "2026-12-23T01:36:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -35,15 +44,6 @@
       "link": "https://www.ecommercemag.fr/retail-1220/veille-tribune-2169/tribune-ia-generative-dans-le-retail-apres-le-pilote-le-plus-dur-commence-61867",
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-22T09:27:46.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Acquisition client en 2027 : pourquoi la diversification des canaux devient indispensable",
-      "excerpt": "En 2027, face à la hausse des coûts publicitaires et à l'essor de l'IA générative, les marques devront diversifier leurs canaux d'acquisition client…",
-      "link": "https://www.journaldunet.com/adtech/1560603-acquisition-client-en-2027-pourquoi-la-diversification-des-canaux-devient-indispensable/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-22T07:54:32.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
@@ -82,30 +82,12 @@
       "pubDate": "2026-12-18T08:54:53.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
-    },
-    {
-      "title": "Après le rachat de son rival suédois, Greenly s’empare d’un spécialiste britannique de l’empreinte carbone de l’alimentation",
-      "excerpt": "L’article Après le rachat de son rival suédois, Greenly s’empare d’un spécialiste britannique de l’empreinte carbone de l’alimentation est apparu en…",
-      "link": "https://www.maddyness.com/2026/12/17/apres-le-rachat-de-son-rival-suedois-greenly-sempare-dun-specialiste-britannique-de-lempreinte-carbone-de-lalimentation/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-17T13:48:27.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
     }
   ],
   "itemsEn": [
     {
-      "title": "Merry Christmas and Happy New Year",
-      "excerpt": "Everyone at Retail Technology would like to wish all those celebrating a very Merry Christmas and a Happy New Year!",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8832/merry-christmas-and-happy-new-year/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-23T00:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "AI agents are asking questions about their consciousness",
-      "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "pubDate": "2026-12-22T20:43:51.000Z",
@@ -150,7 +132,7 @@
     },
     {
       "title": "Sizing up 2026: A look back at our top grocery forecasts",
-      "excerpt": "At the start of the year, Grocery Dive predicted retailers would see GLP-1s shift food consumption, more shopper interest in multicultural cuisine…",
+      "excerpt": "At the start of the year, Grocery Dive predicted that retailers would see GLP-1s shift food consumption and more shopper interest in multicultural…",
       "link": "https://www.grocerydive.com/news/grading-2026-top-grocery-trends/886263/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-22T15:43:00.000Z",
@@ -185,21 +167,12 @@
       "pinned": false
     },
     {
-      "title": "Southwest prepping largest airline lounge in the Americas",
-      "excerpt": "Southwest Airlines plans to open a Southwest Icon Lounge at the Concourse C central mezzanine of Denver International Airport which, at…",
-      "link": "https://www.retailcustomerexperience.com/news/southwest-prepping-largest-airline-lounge-in-the-americas/",
+      "title": "Why AI discovery is forcing brands to rethink search and retail media",
+      "excerpt": "Ever since marketplace search became a major battleground for e-commerce, brands have often managed organic search and retail media through different…",
+      "link": "https://www.retailcustomerexperience.com/blogs/why-ai-discovery-is-forcing-brands-to-rethink-search-and-retail-media/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-21T11:00:00.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Carrefour adds AI agents to physical retail",
-      "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8830/carrefour-adds-ai-agents-to-physical-retail/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-21T00:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "category": "GRAND ANGLE",
       "pinned": false
     }
   ]
