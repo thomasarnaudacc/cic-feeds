@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-22T18:31:24.467Z",
+  "publishedAt": "2026-12-23T00:53:44.588Z",
   "itemsFr": [
+    {
+      "title": "Pour les fans de marketing… : le chocolat (à l’orange) en forme d’orange",
+      "excerpt": "Ici, au-delà d’informer et d’analyser, je balance (souvent le samedi 🤣) et j’encense ! Aujourd’hui, j’encense… Quelle cohérence entre le produit (un…",
+      "link": "https://www.olivierdauvers.fr/2026/12/22/pour-les-fans-de-marketing-le-chocolat-en-forme-dorange/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-22T19:48:34.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "[ ÉTUDE EXCLU ] Que font les clients en cas de déréférencement de leur marque ? L’exemple Sodebo/Intermarché…",
       "excerpt": "C’était l’un des premiers conflits de la saison 2026/27 des négos : Intermarché et Sodebo. L’espace de quelques semaines, les références du leader…",
@@ -36,15 +45,6 @@
       "source": "Journal du Net",
       "pubDate": "2026-12-22T07:54:32.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Amazon teste des “chiens-robots” livreurs à Austin",
-      "excerpt": "Les fêtes approchent, on se détend un peu. Depuis quelques semaines, Amazon teste à Austin (Texas) des robots autonomes à 4 pattes/roues capables de…",
-      "link": "https://www.olivierdauvers.fr/2026/12/22/amazon-teste-des-chiens-robots-livreurs-a-austin/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-22T07:05:50.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -95,6 +95,33 @@
   ],
   "itemsEn": [
     {
+      "title": "Merry Christmas and Happy New Year",
+      "excerpt": "Everyone at Retail Technology would like to wish all those celebrating a very Merry Christmas and a Happy New Year!",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8832/merry-christmas-and-happy-new-year/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-23T00:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "AI agents are asking questions about their consciousness",
+      "excerpt": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-22T20:43:51.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
+      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
+      "source": "Food Dive",
+      "pubDate": "2026-12-22T20:19:00.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
       "title": "Amazon finds an outside shopping bot it can live with",
       "excerpt": "In a surprise move, the e-commerce giant has partnered with AI agent platform Instinct, though customers have to check out via Alexa for Shopping.",
       "link": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
@@ -123,7 +150,7 @@
     },
     {
       "title": "Sizing up 2026: A look back at our top grocery forecasts",
-      "excerpt": "At the start of the year, Grocery Dive predicted that retailers would see GLP-1s shift food consumption and more shopper interest in multicultural…",
+      "excerpt": "At the start of the year, Grocery Dive predicted retailers would see GLP-1s shift food consumption, more shopper interest in multicultural cuisine…",
       "link": "https://www.grocerydive.com/news/grading-2026-top-grocery-trends/886263/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-22T15:43:00.000Z",
@@ -149,15 +176,6 @@
       "pinned": false
     },
     {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "excerpt": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-22T13:33:18.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
       "title": "Lidl adds AI-powered cameras to self-checkouts",
       "excerpt": "Lidl GB, the British arm of German discount supermarket chain Lidl, is adding AI-powered cameras to self-checkouts as part of a roughly $156 million…",
       "link": "https://www.retailcustomerexperience.com/news/lidl-adds-ai-powered-cameras-to-self-checkouts/",
@@ -167,12 +185,12 @@
       "pinned": false
     },
     {
-      "title": "Best Buy launches experiential shopping spaces",
-      "excerpt": "Electronics retailer Best Buy is launching three experiential shopping spaces in select stores. The three experiences are WeTheHobby, for trading…",
-      "link": "https://www.retailcustomerexperience.com/news/best-buy-launches-experiential-shopping-spaces/",
+      "title": "Southwest prepping largest airline lounge in the Americas",
+      "excerpt": "Southwest Airlines plans to open a Southwest Icon Lounge at the Concourse C central mezzanine of Denver International Airport which, at…",
+      "link": "https://www.retailcustomerexperience.com/news/southwest-prepping-largest-airline-lounge-in-the-americas/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-21T11:00:00.000Z",
-      "category": "GRAND ANGLE",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
@@ -182,24 +200,6 @@
       "source": "Retail Technology",
       "pubDate": "2026-12-21T00:00:00.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
-      "excerpt": "The plant-based food company’s board said new leadership is needed as financial performance has “not met expectations.”",
-      "link": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
-      "source": "Food Dive",
-      "pubDate": "2026-12-18T20:42:00.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "Amazon tests robot-assisted delivery",
-      "excerpt": "Amazon is testing new collaborative robots designed to help its delivery associates during deliveries",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8829/amazon-tests-robot-assisted-delivery/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     }
   ]
