@@ -1,7 +1,34 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-24T01:00:47.440Z",
+  "publishedAt": "2026-12-24T09:39:25.641Z",
   "itemsFr": [
+    {
+      "title": "L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques",
+      "excerpt": "L’article L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques est apparu en premier sur Maddyness - Le média pour…",
+      "link": "https://www.maddyness.com/2026/12/24/lintelligence-artificielle-va-accelerer-larrivee-des-ordinateurs-quantiques/",
+      "source": "Maddyness",
+      "pubDate": "2026-12-24T07:00:28.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Jusqu'à 110 000 euros par an : voici trois métiers très recherchés, le premier demande peu d'études",
+      "excerpt": "Alors que le chômage progresse en France, certaines professions sont encore particulièrement demandées sur le marché du travail.",
+      "link": "https://www.journaldunet.com/management/salaire-cadres/1560693-rv1-metiers-les-plus-recherches/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-24T06:05:02.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "[ E-COMMERCE ] Nicolas veut passer de 1,8 % à 15 % de son CA en ligne !",
+      "excerpt": "L’ambition est XXL : d’ici à 2030, Nicolas (rebaptisé Maison Nicolas) veut voir son activité e-commerce croître de 1,8 % à… 15 % du chiffre…",
+      "link": "https://www.olivierdauvers.fr/2026/12/24/e-commerce-nicolas-veut-passer-de-18-a-15-de-son-ca-en-ligne/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-24T02:46:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Siimply.cloud, le cloud français qui protège les fichiers des TPE du Cloud Act",
       "excerpt": "Beaucoup de petites entreprises ignorent où sont stockés leurs fichiers. Siimply leur propose un cloud français, simple à prendre en main, sans…",
@@ -17,24 +44,6 @@
       "link": "https://www.olivierdauvers.fr/2026/12/23/shrinkflation-lays-les-enseignes-sont-des-couilles-molles-sauf-quelques-u/",
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-23T13:58:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Aldi et Lidl (encore et toujours) dans le même couloir : sept foies si, c’est la pub et l’orthographe !",
-      "excerpt": "Concept, organisation, assortiment, etc., Aldi et Lidl sont décidément dans le même couloir. Mais l’un (Lidl) toujours plus rapide ou expressif que…",
-      "link": "https://www.olivierdauvers.fr/2026/12/23/aldi-et-lidl-encore-et-toujours-dans-le-meme-couloir-sept-foies-si-cest-la-pub-et-lorthographe/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-23T10:42:47.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Google Ads : quand l'intelligence artificielle optimise le mauvais objectif",
-      "excerpt": "Les conversions augmentent, mais les ventes reculent. Et si Google Ads optimisait parfaitement le mauvais objectif ?",
-      "link": "https://www.journaldunet.com/adtech/1560681-google-ads-quand-l-intelligence-artificielle-optimise-le-mauvais-objectif/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-23T07:57:25.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -104,6 +113,15 @@
       "pinned": false
     },
     {
+      "title": "Merry Christmas and a Happy New Year",
+      "excerpt": "Everyone at Retail Technology would like to wish all who are celebrating a very merry Christmas and a happy new year.",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8833/merry-christmas-and-a-happy-new-year/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-23T16:27:52.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "Week of Christmas playing ‘outsized role’ this holiday season",
       "excerpt": "More than half of shoppers told Circana they wouldn’t finish shopping for the holidays until the month of December.",
       "link": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
@@ -159,7 +177,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
@@ -173,6 +191,15 @@
       "source": "Retail Dive",
       "pubDate": "2026-12-22T17:08:00.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Carrefour adds AI agents to physical retail",
+      "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8830/carrefour-adds-ai-agents-to-physical-retail/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     }
   ]
