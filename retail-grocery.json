@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-24T09:39:25.641Z",
+  "publishedAt": "2026-12-24T18:05:09.179Z",
   "itemsFr": [
+    {
+      "title": "Fidélité : c’est moi ou Carrefour va être moins généreux ?",
+      "excerpt": "C’est pas le Noël dont je rêvais… Carrefour qui m’annonce que je vais perdre un avantage ! Les 15 % cagnottés sur les fruits et légumes tous les…",
+      "link": "https://www.olivierdauvers.fr/2026/12/24/fidelite-cest-moi-ou-carrefour-va-etre-moins-genereux/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-24T11:39:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
     {
       "title": "L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques",
       "excerpt": "L’article L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques est apparu en premier sur Maddyness - Le média pour…",
@@ -36,15 +45,6 @@
       "source": "Journal du Net",
       "pubDate": "2026-12-23T16:32:12.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Shrinkflation Lay’s : les enseignes sont des “couilles molles” (sauf quelques U)…",
-      "excerpt": "Dura lex, sed lex. La loi est dure mais c’est la loi, dit-on. Problème : plus personne ou presque ne s’en souvient (de la loi) 🤣. À moins qu’en…",
-      "link": "https://www.olivierdauvers.fr/2026/12/23/shrinkflation-lays-les-enseignes-sont-des-couilles-molles-sauf-quelques-u/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-23T13:58:00.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -95,21 +95,39 @@
   ],
   "itemsEn": [
     {
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "excerpt": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an…",
-      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "excerpt": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-23T19:27:01.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pubDate": "2026-12-24T16:38:02.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees…",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-23T18:51:10.000Z",
+      "pubDate": "2026-12-24T15:00:00.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "Why and how retailers need to boost employee safety strategies",
+      "excerpt": "As of January 1 New York State retailers with more than 500 employees are required to provide every one with a silent response button. It's a…",
+      "link": "https://www.retailcustomerexperience.com/articles/why-and-how-retailers-need-to-boost-employee-safety-strategies/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-24T11:00:00.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "Why retailers need to rethink frontline training and communications",
+      "excerpt": "Building a proficient, efficient workforce doesn't happen by accident. Retailers depend on training and communications to build those capabilities…",
+      "link": "https://www.retailcustomerexperience.com/blogs/why-retailers-need-to-rethink-frontline-training-and-communications/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-24T11:00:00.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
     },
     {
@@ -158,26 +176,8 @@
       "pinned": false
     },
     {
-      "title": "Ulta Beauty teams with NFL to serve as 1st beauty retail partner",
-      "excerpt": "Ulta Beauty and the National Football League have signed a multi-year agreement that names the beauty retailer as the league's first official beauty…",
-      "link": "https://www.retailcustomerexperience.com/news/ulta-beauty-teams-with-nfl-to-serve-as-1st-beauty-retail-partner/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-23T11:00:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "AI playing pretty big role in holiday shopping",
-      "excerpt": "Artificial intelligence has played a role in over half of U.S. holiday shopping this year and 46% of consumers have tapped a personal AI agent to get…",
-      "link": "https://www.retailcustomerexperience.com/news/ai-playing-pretty-big-role-in-holiday-shopping/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-23T11:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
