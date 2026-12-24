@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-23T18:26:16.361Z",
+  "publishedAt": "2026-12-24T01:00:47.440Z",
   "itemsFr": [
     {
       "title": "Siimply.cloud, le cloud français qui protège les fichiers des TPE du Cloud Act",
@@ -86,12 +86,21 @@
   ],
   "itemsEn": [
     {
-      "title": "Merry Christmas and a Happy New Year",
-      "excerpt": "Everyone at Retail Technology would like to wish all who are celebrating a very merry Christmas and a happy new year.",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8833/merry-christmas-and-a-happy-new-year/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-23T16:27:52.000Z",
-      "category": "GRAND ANGLE",
+      "title": "Tesla delivers its first Cybercab to a private customer",
+      "excerpt": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an…",
+      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-23T19:27:01.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
+    {
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "excerpt": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees…",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-23T18:51:10.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
@@ -122,15 +131,6 @@
       "pinned": false
     },
     {
-      "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-      "excerpt": "The EV maker has shipped its first batch of commercial-ready robotaxis to California, less than 18 months after announcing its partnership with Uber…",
-      "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-23T14:24:32.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
       "title": "How grocers navigated a challenging year in pharmacy sales",
       "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
@@ -158,15 +158,6 @@
       "pinned": false
     },
     {
-      "title": "AI agents are asking questions about their consciousness",
-      "excerpt": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-22T20:43:51.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
       "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
@@ -182,15 +173,6 @@
       "source": "Retail Dive",
       "pubDate": "2026-12-22T17:08:00.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Carrefour adds AI agents to physical retail",
-      "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8830/carrefour-adds-ai-agents-to-physical-retail/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-21T00:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     }
   ]
