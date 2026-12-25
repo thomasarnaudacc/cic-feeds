@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-24T18:05:09.179Z",
+  "publishedAt": "2026-12-25T00:58:32.617Z",
   "itemsFr": [
     {
       "title": "Fidélité : c’est moi ou Carrefour va être moins généreux ?",
@@ -95,6 +95,15 @@
   ],
   "itemsEn": [
     {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their…",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-24T22:32:42.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
       "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "excerpt": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
       "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
@@ -104,21 +113,12 @@
       "pinned": false
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "excerpt": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-24T15:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Why and how retailers need to boost employee safety strategies",
-      "excerpt": "As of January 1 New York State retailers with more than 500 employees are required to provide every one with a silent response button. It's a…",
-      "link": "https://www.retailcustomerexperience.com/articles/why-and-how-retailers-need-to-boost-employee-safety-strategies/",
+      "title": "Kroger taps former Walmart leader for chief merchant role",
+      "excerpt": "Kroger has appointed Andrea Albright as its chief merchant officer. Albright is a former Walmart leader focused on international growth strategy. She…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-taps-former-walmart-leader-for-chief-merchant-role/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
