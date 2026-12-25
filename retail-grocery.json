@@ -1,7 +1,25 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-25T00:58:32.617Z",
+  "publishedAt": "2026-12-25T09:41:47.672Z",
   "itemsFr": [
+    {
+      "title": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
+      "excerpt": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
+      "link": "https://www.frenchweb.fr/breaking-news/amendes-gouv-fr-a-l-arret-quatorze-jours-apres-l-alerte-publique-de-la-cnil-sur-la-cybersecurite-de-bercy/c8bd8a1b-391d-4791-8ee8-d885bfcbf17b?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=breaking_news",
+      "source": "FrenchWeb",
+      "pubDate": "2026-12-25T08:34:33.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Bonnes idées / Bonnes pratiques (123) : comment Ikea veut redonner de la valeur au prix en magasin…",
+      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
+      "link": "https://www.olivierdauvers.fr/2026/12/25/bonnes-idees-bonnes-pratiques-123-comment-ikea-veut-redonner-de-la-valeur-au-prix-en-magasin/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-25T08:14:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "Fidélité : c’est moi ou Carrefour va être moins généreux ?",
       "excerpt": "C’est pas le Noël dont je rêvais… Carrefour qui m’annonce que je vais perdre un avantage ! Les 15 % cagnottés sur les fruits et légumes tous les…",
@@ -26,15 +44,6 @@
       "link": "https://www.journaldunet.com/management/salaire-cadres/1560693-rv1-metiers-les-plus-recherches/",
       "source": "Journal du Net",
       "pubDate": "2026-12-24T06:05:02.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[ E-COMMERCE ] Nicolas veut passer de 1,8 % à 15 % de son CA en ligne !",
-      "excerpt": "L’ambition est XXL : d’ici à 2030, Nicolas (rebaptisé Maison Nicolas) veut voir son activité e-commerce croître de 1,8 % à… 15 % du chiffre…",
-      "link": "https://www.olivierdauvers.fr/2026/12/24/e-commerce-nicolas-veut-passer-de-18-a-15-de-son-ca-en-ligne/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-24T02:46:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -81,15 +90,6 @@
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-18T09:37:11.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "PG Software : au cœur de la distribution logicielle des entreprises françaises",
-      "excerpt": "TOPICS INDEX · Topics Index · 18/12/2026 Lire l’article sur FRENCHWEB.FR → Depuis 2008, FrenchWeb décrypte la tech et l’innovation. Recevoir la…",
-      "link": "https://www.frenchweb.fr/pg-software-au-c-ur-de-la-distribution-logicielle-des-entreprises-francaises/900000126?utm_source=rss&utm_medium=syndication&utm_campaign=flux_general&utm_content=article",
-      "source": "FrenchWeb",
-      "pubDate": "2026-12-18T08:54:53.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     }
   ],
@@ -168,7 +168,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
