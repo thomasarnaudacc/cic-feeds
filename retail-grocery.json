@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-26T17:08:54.919Z",
+  "publishedAt": "2026-12-26T21:13:50.403Z",
   "itemsFr": [
+    {
+      "title": "De la relation entre le calendrier et la valeur : l’exemple du sapin de Noël (chez Noz)",
+      "excerpt": "Lendemain de Noël, et encore un p’tit cadeau de la maison. Cette fois-ci pour les profs de commerce/marketing. Ou comment montrer la relation entre…",
+      "link": "https://www.olivierdauvers.fr/2026/12/26/de-la-relation-entre-le-temps-et-la-valeur-lexemple-du-sapin-de-noel-chez-noz/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-26T17:27:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Jours de congés en plus, plannings allégés : ces entreprises se surpassent pour séduire les jeunes parents",
       "excerpt": "Avoir des enfants est un sujet sensible pour les salariés. Pour conserver leurs éléments, plusieurs entreprises mettent en place des mesures…",
@@ -27,15 +36,6 @@
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-25T08:14:00.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Fidélité : c’est moi ou Carrefour va être moins généreux ?",
-      "excerpt": "C’est pas le Noël dont je rêvais… Carrefour qui m’annonce que je vais perdre un avantage ! Les 15 % cagnottés sur les fruits et légumes tous les…",
-      "link": "https://www.olivierdauvers.fr/2026/12/24/fidelite-cest-moi-ou-carrefour-va-etre-moins-genereux/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-24T11:39:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
@@ -95,6 +95,15 @@
   ],
   "itemsEn": [
     {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a…",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-26T18:25:12.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their…",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -104,21 +113,12 @@
       "pinned": false
     },
     {
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "excerpt": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-24T16:38:02.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Kroger taps former Walmart leader for chief merchant role",
-      "excerpt": "Kroger has appointed Andrea Albright as its chief merchant officer. Albright is a former Walmart leader focused on international growth strategy. She…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-taps-former-walmart-leader-for-chief-merchant-role/",
+      "title": "Why retailers need to rethink frontline training and communications",
+      "excerpt": "Building a proficient, efficient workforce doesn't happen by accident. Retailers depend on training and communications to build those capabilities…",
+      "link": "https://www.retailcustomerexperience.com/blogs/why-retailers-need-to-rethink-frontline-training-and-communications/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "GRAND ANGLE",
+      "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
@@ -177,7 +177,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
