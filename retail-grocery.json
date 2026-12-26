@@ -1,16 +1,7 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-26T09:15:38.201Z",
+  "publishedAt": "2026-12-26T17:08:54.919Z",
   "itemsFr": [
-    {
-      "title": "Bonnes idées / Bonnes pratiques (124) : Informer simplement mais efficacement, exemple à Auchan Illkirch (67)",
-      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
-      "link": "https://www.olivierdauvers.fr/2026/12/26/bonnes-idees-bonnes-pratiques-124-informer-simplement-mais-efficacement-exemple-a-auchan-illkirch-67/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-26T08:45:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
     {
       "title": "Jours de congés en plus, plannings allégés : ces entreprises se surpassent pour séduire les jeunes parents",
       "excerpt": "Avoir des enfants est un sujet sensible pour les salariés. Pour conserver leurs éléments, plusieurs entreprises mettent en place des mesures…",
@@ -36,6 +27,15 @@
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-25T08:14:00.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "Fidélité : c’est moi ou Carrefour va être moins généreux ?",
+      "excerpt": "C’est pas le Noël dont je rêvais… Carrefour qui m’annonce que je vais perdre un avantage ! Les 15 % cagnottés sur les fruits et légumes tous les…",
+      "link": "https://www.olivierdauvers.fr/2026/12/24/fidelite-cest-moi-ou-carrefour-va-etre-moins-genereux/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-24T11:39:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     },
     {
@@ -113,20 +113,29 @@
       "pinned": false
     },
     {
-      "title": "Why retailers need to rethink frontline training and communications",
-      "excerpt": "Building a proficient, efficient workforce doesn't happen by accident. Retailers depend on training and communications to build those capabilities…",
-      "link": "https://www.retailcustomerexperience.com/blogs/why-retailers-need-to-rethink-frontline-training-and-communications/",
+      "title": "Kroger taps former Walmart leader for chief merchant role",
+      "excerpt": "Kroger has appointed Andrea Albright as its chief merchant officer. Albright is a former Walmart leader focused on international growth strategy. She…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-taps-former-walmart-leader-for-chief-merchant-role/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-24T11:00:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Why and how retailers need to boost employee safety strategies",
+      "excerpt": "As of January 1 New York State retailers with more than 500 employees are required to provide every one with a silent response button. It's a…",
+      "link": "https://www.retailcustomerexperience.com/articles/why-and-how-retailers-need-to-boost-employee-safety-strategies/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-24T11:00:00.000Z",
       "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
     },
     {
-      "title": "Kroger taps former Walmart leader for chief merchant role",
-      "excerpt": "Kroger has appointed Andrea Albright as its chief merchant officer. Albright is a former Walmart leader focused on international growth strategy. She…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-taps-former-walmart-leader-for-chief-merchant-role/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-24T11:00:00.000Z",
+      "title": "Merry Christmas and a Happy New Year",
+      "excerpt": "Everyone at Retail Technology would like to wish all who are celebrating a very merry Christmas and a happy new year.",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8833/merry-christmas-and-a-happy-new-year/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-23T16:27:52.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -159,7 +168,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
@@ -168,7 +177,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
@@ -182,6 +191,15 @@
       "source": "Retail Dive",
       "pubDate": "2026-12-22T17:08:00.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Carrefour adds AI agents to physical retail",
+      "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8830/carrefour-adds-ai-agents-to-physical-retail/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     }
   ]
