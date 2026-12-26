@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-25T18:06:14.764Z",
+  "publishedAt": "2026-12-26T00:45:37.764Z",
   "itemsFr": [
     {
       "title": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
@@ -113,12 +113,12 @@
       "pinned": false
     },
     {
-      "title": "Kroger taps former Walmart leader for chief merchant role",
-      "excerpt": "Kroger has appointed Andrea Albright as its chief merchant officer. Albright is a former Walmart leader focused on international growth strategy. She…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-taps-former-walmart-leader-for-chief-merchant-role/",
+      "title": "Why retailers need to rethink frontline training and communications",
+      "excerpt": "Building a proficient, efficient workforce doesn't happen by accident. Retailers depend on training and communications to build those capabilities…",
+      "link": "https://www.retailcustomerexperience.com/blogs/why-retailers-need-to-rethink-frontline-training-and-communications/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "GRAND ANGLE",
+      "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
     },
     {
@@ -128,15 +128,6 @@
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-24T11:00:00.000Z",
       "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "Merry Christmas and a Happy New Year",
-      "excerpt": "Everyone at Retail Technology would like to wish all who are celebrating a very merry Christmas and a happy new year.",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8833/merry-christmas-and-a-happy-new-year/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-23T16:27:52.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -191,15 +182,6 @@
       "source": "Retail Dive",
       "pubDate": "2026-12-22T17:08:00.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Carrefour adds AI agents to physical retail",
-      "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8830/carrefour-adds-ai-agents-to-physical-retail/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-21T00:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     }
   ]
