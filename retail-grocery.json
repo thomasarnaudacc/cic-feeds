@@ -1,7 +1,25 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-26T00:45:37.764Z",
+  "publishedAt": "2026-12-26T09:15:38.201Z",
   "itemsFr": [
+    {
+      "title": "Bonnes idées / Bonnes pratiques (124) : Informer simplement mais efficacement, exemple à Auchan Illkirch (67)",
+      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
+      "link": "https://www.olivierdauvers.fr/2026/12/26/bonnes-idees-bonnes-pratiques-124-informer-simplement-mais-efficacement-exemple-a-auchan-illkirch-67/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-26T08:45:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "Jours de congés en plus, plannings allégés : ces entreprises se surpassent pour séduire les jeunes parents",
+      "excerpt": "Avoir des enfants est un sujet sensible pour les salariés. Pour conserver leurs éléments, plusieurs entreprises mettent en place des mesures…",
+      "link": "https://www.journaldunet.com/management/ressources-humaines/1560701-rv1-mesures-jeunes-parents/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-26T06:05:02.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
     {
       "title": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
       "excerpt": "Amendes.gouv.fr à l’arrêt, quatorze jours après l’alerte publique de la CNIL sur la cybersécurité de Bercy",
@@ -21,15 +39,6 @@
       "pinned": false
     },
     {
-      "title": "Fidélité : c’est moi ou Carrefour va être moins généreux ?",
-      "excerpt": "C’est pas le Noël dont je rêvais… Carrefour qui m’annonce que je vais perdre un avantage ! Les 15 % cagnottés sur les fruits et légumes tous les…",
-      "link": "https://www.olivierdauvers.fr/2026/12/24/fidelite-cest-moi-ou-carrefour-va-etre-moins-genereux/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-24T11:39:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
       "title": "L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques",
       "excerpt": "L’article L’intelligence artificielle va accélérer l’arrivée des ordinateurs quantiques est apparu en premier sur Maddyness - Le média pour…",
       "link": "https://www.maddyness.com/2026/12/24/lintelligence-artificielle-va-accelerer-larrivee-des-ordinateurs-quantiques/",
@@ -45,15 +54,6 @@
       "source": "Journal du Net",
       "pubDate": "2026-12-24T06:05:02.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Siimply.cloud, le cloud français qui protège les fichiers des TPE du Cloud Act",
-      "excerpt": "Beaucoup de petites entreprises ignorent où sont stockés leurs fichiers. Siimply leur propose un cloud français, simple à prendre en main, sans…",
-      "link": "https://www.journaldunet.com/cloud/1560891-siimply-cloud-le-cloud-francais-qui-protege-les-fichiers-des-tpe-du-cloud-act/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-23T16:32:12.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -122,12 +122,12 @@
       "pinned": false
     },
     {
-      "title": "Why and how retailers need to boost employee safety strategies",
-      "excerpt": "As of January 1 New York State retailers with more than 500 employees are required to provide every one with a silent response button. It's a…",
-      "link": "https://www.retailcustomerexperience.com/articles/why-and-how-retailers-need-to-boost-employee-safety-strategies/",
+      "title": "Kroger taps former Walmart leader for chief merchant role",
+      "excerpt": "Kroger has appointed Andrea Albright as its chief merchant officer. Albright is a former Walmart leader focused on international growth strategy. She…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-taps-former-walmart-leader-for-chief-merchant-role/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
