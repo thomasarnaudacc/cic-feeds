@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-27T03:31:19.168Z",
+  "publishedAt": "2026-12-27T12:23:02.183Z",
   "itemsFr": [
+    {
+      "title": "[ EXCLU ] Recharge électrique : qui fait quoi (parmi les enseignes alimentaires) ?",
+      "excerpt": "Je continue le suivi précis des stratégies de recharge électrique des enseignes alimentaires, avec l’active collaboration de ChargeViz. Aujourd’hui …",
+      "link": "https://www.olivierdauvers.fr/2026/12/27/exclu-recharge-electrique-qui-fait-quoi-parmi-les-enseignes-alimentaires/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-27T12:17:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "De la relation entre le calendrier et la valeur : l’exemple du sapin de Noël (chez Noz)",
       "excerpt": "Lendemain de Noël, et encore un p’tit cadeau de la maison. Cette fois-ci pour les profs de commerce/marketing. Ou comment montrer la relation entre…",
@@ -27,15 +36,6 @@
       "source": "FrenchWeb",
       "pubDate": "2026-12-25T08:34:33.000Z",
       "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Bonnes idées / Bonnes pratiques (123) : comment Ikea veut redonner de la valeur au prix en magasin…",
-      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
-      "link": "https://www.olivierdauvers.fr/2026/12/25/bonnes-idees-bonnes-pratiques-123-comment-ikea-veut-redonner-de-la-valeur-au-prix-en-magasin/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-25T08:14:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
