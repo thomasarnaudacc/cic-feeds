@@ -1,22 +1,31 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-28T00:26:22.974Z",
+  "publishedAt": "2026-12-28T10:38:24.619Z",
   "itemsFr": [
+    {
+      "title": "Comment le marketing et la communication accompagnent les startups deeptech de l'innovation au marché",
+      "excerpt": "Comment transformer une innovation scientifique en offre commerciale ? Pour les startups deeptech, une stratégie marketing et une communication…",
+      "link": "https://www.journaldunet.com/martech/1559985-comment-le-marketing-et-la-communication-accompagnent-les-startups-deeptech-de-l-innovation-au-marche/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-28T08:37:21.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "[ RETAIL INSIDE ] Trie Château (60) : l’incroyable cave d’un Leclerc rural",
+      "excerpt": "Sans faire offense aux Triechâtelains (les habitants de…), on est quand même un peu à la campagne à Trie-Château (et c’est un Gersois qui écrit, donc…",
+      "link": "https://www.olivierdauvers.fr/2026/12/28/retail-inside-trie-chateau-60-lincroyable-cave-dun-leclerc-rural/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-28T07:55:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "[ EXCLU ] Recharge électrique : qui fait quoi (parmi les enseignes alimentaires) ?",
       "excerpt": "Je continue le suivi précis des stratégies de recharge électrique des enseignes alimentaires, avec l’active collaboration de ChargeViz. Aujourd’hui …",
       "link": "https://www.olivierdauvers.fr/2026/12/27/exclu-recharge-electrique-qui-fait-quoi-parmi-les-enseignes-alimentaires/",
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-27T16:17:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[ CARTO GRANDE CONSO ] Objectif 20 magasins pour O’Tera en 2027",
-      "excerpt": "Encore quelques jours pour achever l’exercice… O’Tera devrait boucler l’année sur un CA de 135 M€, en croissance à deux chiffres. A la fois sous…",
-      "link": "https://www.olivierdauvers.fr/2026/12/27/carto-grande-conso-objectif-20-magasins-pour-otera-en-2027/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-27T14:11:33.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -44,15 +53,6 @@
       "link": "https://www.maddyness.com/2026/12/24/lintelligence-artificielle-va-accelerer-larrivee-des-ordinateurs-quantiques/",
       "source": "Maddyness",
       "pubDate": "2026-12-24T07:00:28.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Jusqu'à 110 000 euros par an : voici trois métiers très recherchés, le premier demande peu d'études",
-      "excerpt": "Alors que le chômage progresse en France, certaines professions sont encore particulièrement demandées sur le marché du travail.",
-      "link": "https://www.journaldunet.com/management/salaire-cadres/1560693-rv1-metiers-les-plus-recherches/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-24T06:05:02.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -113,12 +113,12 @@
       "pinned": false
     },
     {
-      "title": "Kroger taps former Walmart leader for chief merchant role",
-      "excerpt": "Kroger has appointed Andrea Albright as its chief merchant officer. Albright is a former Walmart leader focused on international growth strategy. She…",
-      "link": "https://www.retailcustomerexperience.com/news/kroger-taps-former-walmart-leader-for-chief-merchant-role/",
+      "title": "Why and how retailers need to boost employee safety strategies",
+      "excerpt": "As of January 1 New York State retailers with more than 500 employees are required to provide every one with a silent response button. It's a…",
+      "link": "https://www.retailcustomerexperience.com/articles/why-and-how-retailers-need-to-boost-employee-safety-strategies/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "GRAND ANGLE",
+      "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
@@ -177,7 +177,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
