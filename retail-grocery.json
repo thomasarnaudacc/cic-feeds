@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-28T10:38:24.619Z",
+  "publishedAt": "2026-12-28T21:50:04.469Z",
   "itemsFr": [
+    {
+      "title": "Bonnes idées / Bonnes pratiques (124) : Informer simplement mais efficacement, exemple à Auchan Illkirch (67)",
+      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
+      "link": "https://www.olivierdauvers.fr/2026/12/28/bonnes-idees-bonnes-pratiques-124-informer-simplement-mais-efficacement-exemple-a-auchan-illkirch-67/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-28T13:45:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "Comment le marketing et la communication accompagnent les startups deeptech de l'innovation au marché",
       "excerpt": "Comment transformer une innovation scientifique en offre commerciale ? Pour les startups deeptech, une stratégie marketing et une communication…",
@@ -17,15 +26,6 @@
       "link": "https://www.olivierdauvers.fr/2026/12/28/retail-inside-trie-chateau-60-lincroyable-cave-dun-leclerc-rural/",
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-28T07:55:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[ EXCLU ] Recharge électrique : qui fait quoi (parmi les enseignes alimentaires) ?",
-      "excerpt": "Je continue le suivi précis des stratégies de recharge électrique des enseignes alimentaires, avec l’active collaboration de ChargeViz. Aujourd’hui …",
-      "link": "https://www.olivierdauvers.fr/2026/12/27/exclu-recharge-electrique-qui-fait-quoi-parmi-les-enseignes-alimentaires/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-27T16:17:00.000Z",
       "category": "GRAND ANGLE",
       "pinned": false
     },
@@ -95,39 +95,21 @@
   ],
   "itemsEn": [
     {
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "excerpt": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "excerpt": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to…",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-27T17:18:49.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "pubDate": "2026-12-28T20:33:01.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "excerpt": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a…",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "excerpt": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and…",
+      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
       "source": "TechCrunch",
-      "pubDate": "2026-12-26T18:25:12.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "Why and how retailers need to boost employee safety strategies",
-      "excerpt": "As of January 1 New York State retailers with more than 500 employees are required to provide every one with a silent response button. It's a…",
-      "link": "https://www.retailcustomerexperience.com/articles/why-and-how-retailers-need-to-boost-employee-safety-strategies/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "Why retailers need to rethink frontline training and communications",
-      "excerpt": "Building a proficient, efficient workforce doesn't happen by accident. Retailers depend on training and communications to build those capabilities…",
-      "link": "https://www.retailcustomerexperience.com/blogs/why-retailers-need-to-rethink-frontline-training-and-communications/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "pubDate": "2026-12-28T16:00:00.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
