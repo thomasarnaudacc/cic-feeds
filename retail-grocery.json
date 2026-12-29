@@ -1,7 +1,34 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-29T05:19:23.775Z",
+  "publishedAt": "2026-12-29T14:15:01.238Z",
   "itemsFr": [
+    {
+      "title": "Immobilier : quand les statistiques des annonces contredisent les convictions des vendeurs",
+      "excerpt": "Les statistiques des annonces immobilières révèlent parfois un décalage entre les convictions des vendeurs et les attentes réelles du marché. Encore…",
+      "link": "https://www.journaldunet.com/economie/immobilier/1561013-immobilier-quand-les-statistiques-des-annonces-contredisent-les-convictions-des-vendeurs/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-29T10:16:03.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
+      "title": "On est à combien de \"pipe\" ? : le mot que personne ne vous explique en arrivant dans le marketing B2B",
+      "excerpt": "Pipe, pipe gen, available pipe : en marketing B2B, le même mot cache des réalités différentes. Petit lexique pour comprendre, et pour que sales et…",
+      "link": "https://www.journaldunet.com/martech/1560897-on-est-a-combien-de-pipe-le-mot-que-personne-ne-vous-explique-en-arrivant-dans-le-marketing-b2b/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-29T09:46:08.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Chocolats de Noël : opération “écouler les stocks”",
+      "excerpt": "Toujours difficile d’être affirmatif sur la foi d’observations empiriques en magasin, mais suis pas bien certain que le millésime 2026 des chocolats…",
+      "link": "https://www.olivierdauvers.fr/2026/12/29/chocolats-de-noel-operation-ecouler-les-stocks/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-29T07:45:38.000Z",
+      "category": "OPÉRATIONS & SUPPLY CHAIN",
+      "pinned": false
+    },
     {
       "title": "Bonnes idées / Bonnes pratiques (124) : Informer simplement mais efficacement, exemple à Auchan Illkirch (67)",
       "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
@@ -9,33 +36,6 @@
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-28T13:45:00.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Comment le marketing et la communication accompagnent les startups deeptech de l'innovation au marché",
-      "excerpt": "Comment transformer une innovation scientifique en offre commerciale ? Pour les startups deeptech, une stratégie marketing et une communication…",
-      "link": "https://www.journaldunet.com/martech/1559985-comment-le-marketing-et-la-communication-accompagnent-les-startups-deeptech-de-l-innovation-au-marche/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-28T08:37:21.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "[ RETAIL INSIDE ] Trie Château (60) : l’incroyable cave d’un Leclerc rural",
-      "excerpt": "Sans faire offense aux Triechâtelains (les habitants de…), on est quand même un peu à la campagne à Trie-Château (et c’est un Gersois qui écrit, donc…",
-      "link": "https://www.olivierdauvers.fr/2026/12/28/retail-inside-trie-chateau-60-lincroyable-cave-dun-leclerc-rural/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-28T07:55:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Jours de congés en plus, plannings allégés : ces entreprises se surpassent pour séduire les jeunes parents",
-      "excerpt": "Avoir des enfants est un sujet sensible pour les salariés. Pour conserver leurs éléments, plusieurs entreprises mettent en place des mesures…",
-      "link": "https://www.journaldunet.com/management/ressources-humaines/1560701-rv1-mesures-jeunes-parents/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-26T06:05:02.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
       "pinned": false
     },
     {
@@ -63,15 +63,6 @@
       "source": "Ecommerce Mag",
       "pubDate": "2026-12-22T09:27:46.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "SaaSpocalypse : et si le vrai risque pour les éditeurs de logiciels était leur modèle de prix ?",
-      "excerpt": "L’article SaaSpocalypse : et si le vrai risque pour les éditeurs de logiciels était leur modèle de prix ? est apparu en premier sur Maddyness - Le…",
-      "link": "https://www.maddyness.com/2026/12/21/saas-ia-editeurs-repenser-modele-prix-facturation/",
-      "source": "Maddyness",
-      "pubDate": "2026-12-21T08:00:04.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
@@ -122,12 +113,12 @@
       "pinned": false
     },
     {
-      "title": "Why retailers need to rethink frontline training and communications",
-      "excerpt": "Building a proficient, efficient workforce doesn't happen by accident. Retailers depend on training and communications to build those capabilities…",
-      "link": "https://www.retailcustomerexperience.com/blogs/why-retailers-need-to-rethink-frontline-training-and-communications/",
+      "title": "Kroger taps former Walmart leader for chief merchant role",
+      "excerpt": "Kroger has appointed Andrea Albright as its chief merchant officer. Albright is a former Walmart leader focused on international growth strategy. She…",
+      "link": "https://www.retailcustomerexperience.com/news/kroger-taps-former-walmart-leader-for-chief-merchant-role/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -168,7 +159,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
