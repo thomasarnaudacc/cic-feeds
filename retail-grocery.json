@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-28T21:50:04.469Z",
+  "publishedAt": "2026-12-29T05:19:23.775Z",
   "itemsFr": [
     {
       "title": "Bonnes idées / Bonnes pratiques (124) : Informer simplement mais efficacement, exemple à Auchan Illkirch (67)",
@@ -113,6 +113,24 @@
       "pinned": false
     },
     {
+      "title": "When digital store promotions fail at checkout",
+      "excerpt": "When a customer questions a promotional price, the cashier is usually the person asked to solve it. But the problem may have started days earlier…",
+      "link": "https://www.digitalsignagetoday.com/blogs/when-digital-store-promotions-fail-at-checkout/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-28T11:00:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "Why retailers need to rethink frontline training and communications",
+      "excerpt": "Building a proficient, efficient workforce doesn't happen by accident. Retailers depend on training and communications to build those capabilities…",
+      "link": "https://www.retailcustomerexperience.com/blogs/why-retailers-need-to-rethink-frontline-training-and-communications/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-24T11:00:00.000Z",
+      "category": "COLLABORATEUR AUGMENTÉ",
+      "pinned": false
+    },
+    {
       "title": "Merry Christmas and a Happy New Year",
       "excerpt": "Everyone at Retail Technology would like to wish all who are celebrating a very merry Christmas and a happy new year.",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8833/merry-christmas-and-a-happy-new-year/",
@@ -159,7 +177,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
