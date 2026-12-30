@@ -1,7 +1,34 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-30T04:13:29.659Z",
+  "publishedAt": "2026-12-30T13:25:46.717Z",
   "itemsFr": [
+    {
+      "title": "Conflit Intermarché / Milka : ça se voit, ça se mesure !",
+      "excerpt": "Je déclare “ouverte” la saison des affiches “négos” en rayon. Sans surprise, c’est chez Intermarché qu’il faut traîner pour en apercevoir. Sans…",
+      "link": "https://www.olivierdauvers.fr/2026/12/30/conflit-intermarche-milka-ca-se-voit-ca-se-mesure/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-30T08:01:04.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "EU Chips Act : L’Europe et la France peuvent-elles revenir dans la course pour la fabrication de puces électroniques de pointe ?",
+      "excerpt": "",
+      "link": "https://www.usine-digitale.fr/electronique/eu-chips-act-leurope-et-la-france-peuvent-elles-revenir-dans-la-course-pour-la-fabrication-de-puces-electroniques-de-pointe.XFITGHAKBZHUNL75GZUQKAVWMA.html",
+      "source": "L'Usine Digitale",
+      "pubDate": "2026-12-30T06:00:00.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "Derrière les grosses levées de fonds des healthtech françaises, un marché en difficulté",
+      "excerpt": "",
+      "link": "https://www.usine-digitale.fr/biotech/derriere-les-grosses-levees-de-fonds-des-healthtech-francaises-un-marche-en-difficulte.2BP5FHB5WRH3LLS7VAPQBJ3JA4.html",
+      "source": "L'Usine Digitale",
+      "pubDate": "2026-12-29T15:30:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
     {
       "title": "Immobilier : quand les statistiques des annonces contredisent les convictions des vendeurs",
       "excerpt": "Les statistiques des annonces immobilières révèlent parfois un décalage entre les convictions des vendeurs et les attentes réelles du marché. Encore…",
@@ -27,15 +54,6 @@
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-29T07:45:38.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Bonnes idées / Bonnes pratiques (124) : Informer simplement mais efficacement, exemple à Auchan Illkirch (67)",
-      "excerpt": "Suite de ma série d’inspirations “bonnes idées / bonnes pratiques” dans le prolongement de mes ouvrages sur l’IMAGE-PRIX, le PENSER-CLIENT et la…",
-      "link": "https://www.olivierdauvers.fr/2026/12/28/bonnes-idees-bonnes-pratiques-124-informer-simplement-mais-efficacement-exemple-a-auchan-illkirch-67/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-28T13:45:00.000Z",
-      "category": "OFFRE, PRIX & MERCHANDISING",
       "pinned": false
     },
     {
@@ -86,6 +104,15 @@
   ],
   "itemsEn": [
     {
+      "title": "Your next customer might be an AI agent",
+      "excerpt": "Personal AI agents are here. Unlike AI chatbots, these new agents \"live\" on users' devices, learn about their individual preferences, and complete…",
+      "link": "https://www.retailcustomerexperience.com/blogs/your-next-customer-might-be-an-ai-agent/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-30T11:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
       "title": "We dug, we pestered, we published: our favorite scoops of 2026",
       "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
       "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
@@ -113,12 +140,12 @@
       "pinned": false
     },
     {
-      "title": "Why retailers need to rethink frontline training and communications",
-      "excerpt": "Building a proficient, efficient workforce doesn't happen by accident. Retailers depend on training and communications to build those capabilities…",
-      "link": "https://www.retailcustomerexperience.com/blogs/why-retailers-need-to-rethink-frontline-training-and-communications/",
-      "source": "Retail Customer Experience",
-      "pubDate": "2026-12-24T11:00:00.000Z",
-      "category": "COLLABORATEUR AUGMENTÉ",
+      "title": "Merry Christmas and a Happy New Year",
+      "excerpt": "Everyone at Retail Technology would like to wish all who are celebrating a very merry Christmas and a happy new year.",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8833/merry-christmas-and-a-happy-new-year/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-23T16:27:52.000Z",
+      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -150,7 +177,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
@@ -159,7 +186,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
@@ -173,6 +200,15 @@
       "source": "Retail Dive",
       "pubDate": "2026-12-22T17:08:00.000Z",
       "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
+      "title": "Carrefour adds AI agents to physical retail",
+      "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
+      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8830/carrefour-adds-ai-agents-to-physical-retail/",
+      "source": "Retail Technology",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     }
   ]
