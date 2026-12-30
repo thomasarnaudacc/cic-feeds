@@ -1,7 +1,25 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-30T13:25:46.717Z",
+  "publishedAt": "2026-12-30T20:58:42.314Z",
   "itemsFr": [
+    {
+      "title": "Le prix (supérieur) de la protéine : démonstration en rayon…",
+      "excerpt": "La protéine se paye ! Et au-delà de la réalité mesurable (de la teneur en protéine), c’est bien la promesse de protéine qui se paye (+ cher). Exemple…",
+      "link": "https://www.olivierdauvers.fr/2026/12/30/le-prix-superieur-de-la-proteine-demonstration-en-rayon/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2026-12-30T16:21:19.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
+      "title": "Cybersécurité : pendant que nous nous réunissons pour décider, l'intelligence artificielle attaque déjà",
+      "excerpt": "L'IA accélère les cyberattaques. Pour garder la main, entreprises et collectivités doivent décider dès aujourd'hui qui pourra agir en pleine nuit…",
+      "link": "https://www.journaldunet.com/cybersecurite/1561149-cybersecurite-pendant-que-nous-nous-reunissons-pour-decider-l-intelligence-artificielle-attaque-deja/",
+      "source": "Journal du Net",
+      "pubDate": "2026-12-30T15:56:58.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
     {
       "title": "Conflit Intermarché / Milka : ça se voit, ça se mesure !",
       "excerpt": "Je déclare “ouverte” la saison des affiches “négos” en rayon. Sans surprise, c’est chez Intermarché qu’il faut traîner pour en apercevoir. Sans…",
@@ -12,48 +30,12 @@
       "pinned": false
     },
     {
-      "title": "EU Chips Act : L’Europe et la France peuvent-elles revenir dans la course pour la fabrication de puces électroniques de pointe ?",
-      "excerpt": "",
-      "link": "https://www.usine-digitale.fr/electronique/eu-chips-act-leurope-et-la-france-peuvent-elles-revenir-dans-la-course-pour-la-fabrication-de-puces-electroniques-de-pointe.XFITGHAKBZHUNL75GZUQKAVWMA.html",
-      "source": "L'Usine Digitale",
-      "pubDate": "2026-12-30T06:00:00.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "Derrière les grosses levées de fonds des healthtech françaises, un marché en difficulté",
-      "excerpt": "",
-      "link": "https://www.usine-digitale.fr/biotech/derriere-les-grosses-levees-de-fonds-des-healthtech-francaises-un-marche-en-difficulte.2BP5FHB5WRH3LLS7VAPQBJ3JA4.html",
-      "source": "L'Usine Digitale",
-      "pubDate": "2026-12-29T15:30:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "Immobilier : quand les statistiques des annonces contredisent les convictions des vendeurs",
       "excerpt": "Les statistiques des annonces immobilières révèlent parfois un décalage entre les convictions des vendeurs et les attentes réelles du marché. Encore…",
       "link": "https://www.journaldunet.com/economie/immobilier/1561013-immobilier-quand-les-statistiques-des-annonces-contredisent-les-convictions-des-vendeurs/",
       "source": "Journal du Net",
       "pubDate": "2026-12-29T10:16:03.000Z",
       "category": "COLLABORATEUR AUGMENTÉ",
-      "pinned": false
-    },
-    {
-      "title": "On est à combien de \"pipe\" ? : le mot que personne ne vous explique en arrivant dans le marketing B2B",
-      "excerpt": "Pipe, pipe gen, available pipe : en marketing B2B, le même mot cache des réalités différentes. Petit lexique pour comprendre, et pour que sales et…",
-      "link": "https://www.journaldunet.com/martech/1560897-on-est-a-combien-de-pipe-le-mot-que-personne-ne-vous-explique-en-arrivant-dans-le-marketing-b2b/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-29T09:46:08.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Chocolats de Noël : opération “écouler les stocks”",
-      "excerpt": "Toujours difficile d’être affirmatif sur la foi d’observations empiriques en magasin, mais suis pas bien certain que le millésime 2026 des chocolats…",
-      "link": "https://www.olivierdauvers.fr/2026/12/29/chocolats-de-noel-operation-ecouler-les-stocks/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-29T07:45:38.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -104,30 +86,30 @@
   ],
   "itemsEn": [
     {
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "excerpt": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-30T15:43:18.000Z",
+      "category": "CONFIANCE & RETAIL RESPONSABLE",
+      "pinned": false
+    },
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "excerpt": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-30T15:27:00.000Z",
+      "category": "MAGASIN & EXPÉRIENCE",
+      "pinned": false
+    },
+    {
       "title": "Your next customer might be an AI agent",
       "excerpt": "Personal AI agents are here. Unlike AI chatbots, these new agents \"live\" on users' devices, learn about their individual preferences, and complete…",
       "link": "https://www.retailcustomerexperience.com/blogs/your-next-customer-might-be-an-ai-agent/",
       "source": "Retail Customer Experience",
       "pubDate": "2026-12-30T11:00:00.000Z",
       "category": "CLIENT & COMMERCE AGENTIQUE",
-      "pinned": false
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "excerpt": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-29T23:23:56.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
-      "pinned": false
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "excerpt": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its…",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch",
-      "pubDate": "2026-12-29T20:15:00.000Z",
-      "category": "OPÉRATIONS & SUPPLY CHAIN",
       "pinned": false
     },
     {
@@ -177,7 +159,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
@@ -186,7 +168,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
