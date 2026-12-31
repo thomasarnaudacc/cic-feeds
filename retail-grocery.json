@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2026-12-30T20:58:42.314Z",
+  "publishedAt": "2026-12-31T01:30:24.619Z",
   "itemsFr": [
     {
       "title": "Le prix (supérieur) de la protéine : démonstration en rayon…",
@@ -86,6 +86,15 @@
   ],
   "itemsEn": [
     {
+      "title": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
+      "excerpt": "A year ago, the retailers hoped their combination would be a boon as GLP-1 drugs disrupted the market, but by mid-2026 DXL had second thoughts.",
+      "link": "https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809/",
+      "source": "Retail Dive",
+      "pubDate": "2026-12-30T22:14:00.000Z",
+      "category": "GRAND ANGLE",
+      "pinned": false
+    },
+    {
       "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
       "excerpt": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
       "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
@@ -122,15 +131,6 @@
       "pinned": false
     },
     {
-      "title": "Merry Christmas and a Happy New Year",
-      "excerpt": "Everyone at Retail Technology would like to wish all who are celebrating a very merry Christmas and a happy new year.",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8833/merry-christmas-and-a-happy-new-year/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-23T16:27:52.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
       "title": "Week of Christmas playing ‘outsized role’ this holiday season",
       "excerpt": "More than half of shoppers told Circana they wouldn’t finish shopping for the holidays until the month of December.",
       "link": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413/",
@@ -159,7 +159,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
@@ -168,29 +168,11 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
       "category": "OPÉRATIONS & SUPPLY CHAIN",
-      "pinned": false
-    },
-    {
-      "title": "Amazon finds an outside shopping bot it can live with",
-      "excerpt": "In a surprise move, the e-commerce giant has partnered with AI agent platform Instinct, though customers have to check out via Alexa for Shopping.",
-      "link": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546/",
-      "source": "Retail Dive",
-      "pubDate": "2026-12-22T17:08:00.000Z",
-      "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Carrefour adds AI agents to physical retail",
-      "excerpt": "Carrefour’s franchise operator in Israel, the France-Israel Group, has deployed Lumana’s AI video intelligence platform powered by NVIDIA across more…",
-      "link": "https://www.retailtechnology.co.uk/rss.xml/news/8830/carrefour-adds-ai-agents-to-physical-retail/",
-      "source": "Retail Technology",
-      "pubDate": "2026-12-21T00:00:00.000Z",
-      "category": "CLIENT & COMMERCE AGENTIQUE",
       "pinned": false
     }
   ]
