@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2027-01-01T01:44:55.210Z",
+  "publishedAt": "2027-01-01T10:29:09.833Z",
   "itemsFr": [
+    {
+      "title": "Prix du tabac : les nouveaux tarifs depuis le 1er janvier 2027",
+      "excerpt": "Le prix du tabac en France a changé au 1er janvier 2027. Le prix du tabac à rouler et celui du paquet de cigarettes ont augmenté chez de nombreuses…",
+      "link": "https://www.journaldunet.com/patrimoine/guide-des-finances-personnelles/1421603-prix-du-tabac-les-nouveaux-tarifs-depuis-le-1er-janvier-2027/",
+      "source": "Journal du Net",
+      "pubDate": "2027-01-01T05:20:08.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "Ehpad : Les familles vont enfin savoir où leurs aînés mettent les pieds",
       "excerpt": "Les gestionnaires des Ehpad doivent donner de nouvelles informations aux retraités résidents et à leur famille avant de leur faire payer une place…",
@@ -18,15 +27,6 @@
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-30T16:21:19.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Cybersécurité : pendant que nous nous réunissons pour décider, l'intelligence artificielle attaque déjà",
-      "excerpt": "L'IA accélère les cyberattaques. Pour garder la main, entreprises et collectivités doivent décider dès aujourd'hui qui pourra agir en pleine nuit…",
-      "link": "https://www.journaldunet.com/cybersecurite/1561149-cybersecurite-pendant-que-nous-nous-reunissons-pour-decider-l-intelligence-artificielle-attaque-deja/",
-      "source": "Journal du Net",
-      "pubDate": "2026-12-30T15:56:58.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     },
     {
@@ -72,15 +72,6 @@
       "source": "FrenchWeb",
       "pubDate": "2026-12-18T15:59:45.000Z",
       "category": "GRAND ANGLE",
-      "pinned": false
-    },
-    {
-      "title": "Amazon veut conquérir le marché des courses alimentaires en France",
-      "excerpt": "En lançant sa propre offre de produits frais en Île-de-France, Amazon accélère sa diversification dans l'alimentaire. Une offensive qui traduit les…",
-      "link": "https://www.ecommercemag.fr/retail-1220/amazon-veut-conquerir-le-marche-des-courses-alimentaires-en-france-61817",
-      "source": "Ecommerce Mag",
-      "pubDate": "2026-12-18T09:37:11.000Z",
-      "category": "CONFIANCE & RETAIL RESPONSABLE",
       "pinned": false
     }
   ],
@@ -177,7 +168,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
