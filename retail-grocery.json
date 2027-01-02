@@ -1,6 +1,6 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2027-01-01T19:14:52.617Z",
+  "publishedAt": "2027-01-02T01:45:48.515Z",
   "itemsFr": [
     {
       "title": "Prix du tabac : les nouveaux tarifs depuis le 1er janvier 2027",
@@ -95,6 +95,24 @@
       "pinned": false
     },
     {
+      "title": "Your next customer might be an AI agent",
+      "excerpt": "Personal AI agents are here. Unlike AI chatbots, these new agents \"live\" on users' devices, learn about their individual preferences, and complete…",
+      "link": "https://www.retailcustomerexperience.com/blogs/your-next-customer-might-be-an-ai-agent/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-30T11:00:00.000Z",
+      "category": "CLIENT & COMMERCE AGENTIQUE",
+      "pinned": false
+    },
+    {
+      "title": "When digital store promotions fail at checkout",
+      "excerpt": "When a customer questions a promotional price, the cashier is usually the person asked to solve it. But the problem may have started days earlier…",
+      "link": "https://www.digitalsignagetoday.com/blogs/when-digital-store-promotions-fail-at-checkout/",
+      "source": "Retail Customer Experience",
+      "pubDate": "2026-12-28T11:00:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
+    {
       "title": "Merry Christmas and a Happy New Year",
       "excerpt": "Everyone at Retail Technology would like to wish all who are celebrating a very merry Christmas and a happy new year.",
       "link": "https://www.retailtechnology.co.uk/rss.xml/news/8833/merry-christmas-and-a-happy-new-year/",
@@ -132,7 +150,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
