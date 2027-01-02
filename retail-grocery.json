@@ -1,7 +1,16 @@
 {
   "destination": "retail-grocery",
-  "publishedAt": "2027-01-02T09:45:41.936Z",
+  "publishedAt": "2027-01-02T17:42:02.582Z",
   "itemsFr": [
+    {
+      "title": "[ PENSER-CLIENT ] Prix des galettes des Rois : encore un effort Carrefour… !",
+      "excerpt": "Dans quelques jours, la date “officielle” de la galette des Rois (même si les produits sont présents en rayon depuis fin octobre pour les magasins…",
+      "link": "https://www.olivierdauvers.fr/2027/01/02/penser-client-prix-des-galettes-des-rois-encore-un-effort-carrefour/",
+      "source": "Olivier Dauvers",
+      "pubDate": "2027-01-02T11:39:00.000Z",
+      "category": "OFFRE, PRIX & MERCHANDISING",
+      "pinned": false
+    },
     {
       "title": "Prix du tabac : les nouveaux tarifs depuis le 1er janvier 2027",
       "excerpt": "Le prix du tabac en France a changé au 1er janvier 2027. Le prix du tabac à rouler et celui du paquet de cigarettes ont augmenté chez de nombreuses…",
@@ -27,15 +36,6 @@
       "source": "Olivier Dauvers",
       "pubDate": "2026-12-30T16:21:19.000Z",
       "category": "OFFRE, PRIX & MERCHANDISING",
-      "pinned": false
-    },
-    {
-      "title": "Conflit Intermarché / Milka : ça se voit, ça se mesure !",
-      "excerpt": "Je déclare “ouverte” la saison des affiches “négos” en rayon. Sans surprise, c’est chez Intermarché qu’il faut traîner pour en apercevoir. Sans…",
-      "link": "https://www.olivierdauvers.fr/2026/12/30/conflit-intermarche-milka-ca-se-voit-ca-se-mesure/",
-      "source": "Olivier Dauvers",
-      "pubDate": "2026-12-30T08:01:04.000Z",
-      "category": "GRAND ANGLE",
       "pinned": false
     },
     {
@@ -150,7 +150,7 @@
     },
     {
       "title": "How grocers navigated a challenging year in pharmacy sales",
-      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, supermarkets with pharmacies grappled with…",
+      "excerpt": "From the impacts of the federal Inflation Reduction Act to liabilities linked to the opioid epidemic, retailers with pharmacies grappled with…",
       "link": "https://www.grocerydive.com/news/grocery-pharmacy-sales-glp1s-health-wellness/886628/",
       "source": "Grocery Dive",
       "pubDate": "2026-12-23T14:00:00.000Z",
@@ -159,7 +159,7 @@
     },
     {
       "title": "Bellring to pay $50M to settle claims it misled investors on protein demand",
-      "excerpt": "Shareholders claim the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
+      "excerpt": "Shareholders allege the Premier Protein maker artificially inflated its stock price by concealing consumption declines, which the company denies.",
       "link": "https://www.fooddive.com/news/premier-protein-bellring-brands-class-action-settlement/886635/",
       "source": "Food Dive",
       "pubDate": "2026-12-22T20:19:00.000Z",
